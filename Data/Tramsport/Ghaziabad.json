@@ -1,0 +1,2923 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-26T02:34:27Z",
+    "timestamp_areas_base": "2026-11-26T02:17:08Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 571763990,
+      "lat": 28.6743756,
+      "lon": 77.4377864,
+      "tags": {
+        "internet_access": "no",
+        "name": "Naya Ghaziabad",
+        "name:hi": "नया गाज़ियाबाद",
+        "name:ur": "نیا غازی آباد",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "GZN",
+        "train": "yes",
+        "wikidata": "Q12435051",
+        "wikipedia": "en:New Ghaziabad railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 902351341,
+      "lat": 28.6742784,
+      "lon": 77.3644349,
+      "tags": {
+        "internet_access": "no",
+        "name": "Sahibabad Junction",
+        "name:hi": "साहिबाबाद जंक्शन",
+        "name:ur": "صاحب آباد جنکشن",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SBB",
+        "train": "yes",
+        "wikidata": "Q12456764"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1153087430,
+      "lat": 28.6389958,
+      "lon": 77.3785367,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Shipra for IGI bus"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1665773472,
+      "lat": 28.7443269,
+      "lon": 77.3096295,
+      "tags": {
+        "internet_access": "no",
+        "name": "Noli",
+        "name:ur": "نولی",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "NOLI",
+        "train": "yes",
+        "wikidata": "Q66744384"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1988693379,
+      "lat": 28.6631056,
+      "lon": 77.331206,
+      "tags": {
+        "internet_access": "no",
+        "name": "Chandra Nagar Halt",
+        "name:en": "Chandra Nagar Halt",
+        "name:hi": "चंद्र नगर हॉल्ट",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "CNJ",
+        "train": "yes",
+        "wikidata": "Q63370766"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3018912136,
+      "lat": 28.7202123,
+      "lon": 77.3036492,
+      "tags": {
+        "internet_access": "no",
+        "name": "Behta Hazipur",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "BHHZ",
+        "train": "yes",
+        "wikidata": "Q63361546"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3018912139,
+      "lat": 28.7752776,
+      "lon": 77.3074756,
+      "tags": {
+        "internet_access": "no",
+        "name": "Nusratabad Kharkhari",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "NTG",
+        "train": "yes",
+        "wikidata": "Q63356820"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3405440318,
+      "lat": 28.7597071,
+      "lon": 77.5073761,
+      "tags": {
+        "addr:city": "Muradnagar",
+        "addr:city:ur": "مراد نگر",
+        "internet_access": "no",
+        "name": "Murad Nagar",
+        "name:fa": "مرادنگر",
+        "name:hi": "मुरादनगर",
+        "name:ks": "مراد نگر",
+        "name:ur": "مراد نگر",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MUD",
+        "train": "yes",
+        "wikidata": "Q63356746"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4951104873,
+      "lat": 28.6734288,
+      "lon": 77.4065374,
+      "tags": {
+        "name": "Hindon River",
+        "name:fa": "رودخانه هندن",
+        "name:hi": "हिंडन रिवर",
+        "name:ru": "Река Хиндон",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q29467145",
+        "wikipedia": "en:Hindon River metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5049369446,
+      "lat": 28.7037921,
+      "lon": 77.4555218,
+      "tags": {
+        "internet_access": "no",
+        "name": "Guldhar",
+        "name:hi": "गुलधर",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "GUH",
+        "train": "yes",
+        "wikidata": "Q31295726"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5534305170,
+      "lat": 28.666349,
+      "lon": 77.32161,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Surya Nagar",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5737210341,
+      "lat": 28.8287033,
+      "lon": 77.5723498,
+      "tags": {
+        "internet_access": "no",
+        "name": "Modi Nagar",
+        "name:fa": "مودینگر",
+        "name:ja": "モディナガー",
+        "name:ks": "مودی نگر",
+        "name:pnb": "مودی نگر",
+        "name:ur": "مودی نگر",
+        "network": "IR",
+        "old_name": "بیگم آباد",
+        "old_name:ks": "بیگم آباد",
+        "old_name:ur": "بیگم آباد",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MDNR",
+        "wikidata": "Q12447910",
+        "wikipedia": "en:Modinagar railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5818161567,
+      "lat": 28.6607171,
+      "lon": 77.3202284,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ramprastha Crossing",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5818161660,
+      "lat": 28.6629196,
+      "lon": 77.3204325,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ramprastha Mandir",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5880868530,
+      "lat": 28.6336163,
+      "lon": 77.3603526,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6049373292,
+      "lat": 28.7128806,
+      "lon": 77.2901293,
+      "tags": {
+        "name": "Johri Enclave",
+        "name:fa": "جوهری انکلاو",
+        "name:hi": "जौहरी एनक्लेव",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "JIEE",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q28172729",
+        "wikipedia": "en:Johri Enclave metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6202830654,
+      "lat": 28.7298257,
+      "lon": 77.4797282,
+      "tags": {
+        "internet_access": "no",
+        "name": "Duhai",
+        "name:hi": "दुहाई",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "halt",
+        "ref": "DXH",
+        "train": "yes",
+        "wikidata": "Q31294186"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6354576362,
+      "lat": 28.6733543,
+      "lon": 77.3253446,
+      "tags": {
+        "internet_access": "no",
+        "name": "Delhi Shahadara 'A' Panel",
+        "network": "IR",
+        "operator": "NR",
+        "railway": "technical_station",
+        "ref": "DSAP"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6354716753,
+      "lat": 28.6528563,
+      "lon": 77.4282442,
+      "tags": {
+        "image": "https://img.freepik.com/free-photo/people-watching-as-train-approaches_1353-227.jpg",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "name": "Ghaziabad Junction",
+        "name:hi": "ग़ाज़ियाबाद जंक्शन",
+        "name:ja": "ガーズィヤーバード",
+        "name:ur": "غازی آباد جنکشن",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "GZB",
+        "train": "yes",
+        "wikidata": "Q12423514",
+        "wikipedia": "en:Ghaziabad Junction railway station",
+        "wikipedia:ur": "غازی آباد ریلوے اسٹیشن"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6360773538,
+      "lat": 28.6660539,
+      "lon": 77.3350553,
+      "tags": {
+        "internet_access": "no",
+        "name": "Delhi Shahdara 'B' Panel",
+        "network": "IR",
+        "operator": "NR",
+        "railway": "technical_station",
+        "ref": "DSBP"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6397652315,
+      "lat": 28.676999,
+      "lon": 77.3918919,
+      "tags": {
+        "name": "Arthala",
+        "name:fa": "آرتالا",
+        "name:hi": "अर्थला",
+        "name:ru": "Артала",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ATHA",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q29467143",
+        "wikipedia": "en:Arthala metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6397652316,
+      "lat": 28.6766619,
+      "lon": 77.3339154,
+      "tags": {
+        "name": "Shaheed Nagar",
+        "name:fa": "شهید نگر",
+        "name:hi": "शहीद नगर",
+        "name:ru": "Шахид-Нагар",
+        "name:ur": "شہید نگر",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q29025782",
+        "wikipedia": "en:Shahid Nagar metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6397652318,
+      "lat": 28.6785372,
+      "lon": 77.3840026,
+      "tags": {
+        "name": "Mohan Nagar",
+        "name:fa": "موهن نگر",
+        "name:hi": "मोहन नगर",
+        "name:ru": "Мохан-Нагар",
+        "name:ur": "موہن نگر",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q29025805",
+        "wikipedia": "en:Mohan Nagar metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6397652319,
+      "lat": 28.6782281,
+      "lon": 77.3706454,
+      "tags": {
+        "name": "Shyam Park",
+        "name:fa": "شیام پارک",
+        "name:hi": "श्याम पार्क",
+        "name:ru": "Шьям Парк",
+        "name:ur": "شیام پارک",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q29025803",
+        "wikipedia": "en:Shyam Park metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6397652320,
+      "lat": 28.6776112,
+      "lon": 77.3581426,
+      "tags": {
+        "name": "Rajendra Nagar",
+        "name:fa": "سرگرد موهیت شارما راجندرا نگر",
+        "name:hi": "राजेंद्र नगर",
+        "name:ru": "Майор Мохит Шарма Раджендра Нагар",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "official_name": "Major Mohit Sharma Rajendra Nagar",
+        "official_name:hi": "मेजर मोहित शर्मा राजेंद्र नगर",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6397652321,
+      "lat": 28.6770876,
+      "lon": 77.3468279,
+      "tags": {
+        "name": "Raj Bagh",
+        "name:fa": "راج باغ",
+        "name:hi": "राज बाग",
+        "name:ru": "Радж Баг",
+        "name:ur": "راج باغ",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q29025799",
+        "wikipedia": "en:Raj Bagh metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6512751619,
+      "lat": 28.6854865,
+      "lon": 77.3315077,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Seemapuri Depot",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7477176629,
+      "lat": 28.693684,
+      "lon": 77.5446152,
+      "tags": {
+        "name": "Dasna",
+        "network": "IR",
+        "operator": "NR",
+        "railway": "station",
+        "ref": "DS",
+        "wikidata": "Q31292861"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9144051094,
+      "lat": 28.6706449,
+      "lon": 77.4154736,
+      "tags": {
+        "alt_name": "New Bus Adda metro station",
+        "name": "Shaheed Sthal",
+        "name:fa": "شهید ستال",
+        "name:hi": "शहीद स्थल न्यू बस अड्डा",
+        "name:ru": "Шахид Стал",
+        "name:ur": "شہید ستھل",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q29467146",
+        "wikipedia": "en:Shaheed Sthal metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9887713354,
+      "lat": 28.6326079,
+      "lon": 77.366648,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Shipra Mall, Indirapuram",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9887713355,
+      "lat": 28.6326385,
+      "lon": 77.361002,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kala Patthar",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9887713362,
+      "lat": 28.632542,
+      "lon": 77.3722525,
+      "tags": {
+        "bench": "no",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10314380322,
+      "lat": 28.6496701,
+      "lon": 77.339575,
+      "tags": {
+        "alt_name": "Dainik Jagran Vaishali",
+        "name": "Vaishali",
+        "name:fa": "ویشالی",
+        "name:hi": "वैशाली",
+        "name:kn": "ಜಾಗ್ರಾಣ ವೈಶಾಲಿ",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "public_transport:version": "2",
+        "railway": "station",
+        "ref": "VASI",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q12523622",
+        "wikipedia": "en:Vaishali metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10314380323,
+      "lat": 28.6452857,
+      "lon": 77.3243429,
+      "tags": {
+        "name": "Kaushambi",
+        "name:fa": "کوشامبی",
+        "name:hi": "कौशाम्बी",
+        "name:kn": "ಕೌಶಂಬಿ",
+        "name:ur": "کوشامبی",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "public_transport:version": "2",
+        "railway": "station",
+        "ref": "KSHI",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q6378945",
+        "wikipedia": "en:Kaushambi metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10700089579,
+      "lat": 28.8177287,
+      "lon": 77.5567409,
+      "tags": {
+        "name": "Modinagar South",
+        "name:hi": "मोदीनगर दक्षिण",
+        "name:ru": "Модинагар Юг",
+        "network": "RapidX",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2024/05/18)",
+        "operator": "National Capital Region Transport Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "A08",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes",
+        "wikidata": "Q124749453"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10700089584,
+      "lat": 28.7703816,
+      "lon": 77.5107041,
+      "tags": {
+        "name": "Murad Nagar",
+        "name:hi": "मुराद नगर",
+        "name:ru": "Мурад-Нагар",
+        "name:ur": "مراد نگر",
+        "network": "RapidX",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2024/05/18)",
+        "operator": "National Capital Region Transport Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "A07",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q124749452"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10700089587,
+      "lat": 28.8434879,
+      "lon": 77.5831957,
+      "tags": {
+        "name": "Modinagar North",
+        "name:hi": "मोदीनगर उत्तर",
+        "name:ru": "Модинагар Северный",
+        "name:ur": "مودی نگر اُتّر",
+        "network": "RapidX",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2024/05/18)",
+        "operator": "National Capital Region Transport Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "A09",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes",
+        "wikidata": "Q124749454"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11293126096,
+      "lat": 28.7422822,
+      "lon": 77.4676413,
+      "tags": {
+        "internet_access": "wlan",
+        "name": "Duhai Depot Station",
+        "name:hi": "दुहाई डिपो स्टेशन",
+        "network": "RapidX",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2024/05/18)",
+        "operator": "National Capital Region Transport Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "AS2",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11293126097,
+      "lat": 28.7270172,
+      "lon": 77.4714071,
+      "tags": {
+        "internet_access": "wlan",
+        "name": "Duhai",
+        "name:hi": "दुहाई",
+        "name:ru": "Духай",
+        "network": "RapidX",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2024/05/18)",
+        "operator": "National Capital Region Transport Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "A06",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11293189742,
+      "lat": 28.6725546,
+      "lon": 77.4137315,
+      "tags": {
+        "internet_access": "wlan",
+        "layer": "2",
+        "name": "Ghaziabad",
+        "name:hi": "ग़ाज़ियाबाद",
+        "name:ru": "Газиабад",
+        "network": "RapidX",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2024/05/18)",
+        "operator": "National Capital Region Transport Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "A04",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes",
+        "wikidata": "Q118125061",
+        "wikipedia": "en:Ghaziabad RRTS station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11294005967,
+      "lat": 28.6995434,
+      "lon": 77.4457502,
+      "tags": {
+        "internet_access": "wlan",
+        "name": "Guldhar",
+        "name:hi": "गुलधर",
+        "name:ru": "Гулдхар",
+        "network": "RapidX",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2024/05/18)",
+        "operator": "National Capital Region Transport Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "A05",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12595808618,
+      "lat": 28.692158,
+      "lon": 77.4902669,
+      "tags": {
+        "bus": "yes",
+        "departures_board": "yes",
+        "highway": "bus_stop",
+        "name": "govindpuram bus stand",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13129991450,
+      "lat": 28.6956336,
+      "lon": 77.3304171,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13529079148,
+      "lat": 28.6467216,
+      "lon": 77.3596233,
+      "tags": {
+        "name": "Agrasen Chowk",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13529079151,
+      "lat": 28.6455552,
+      "lon": 77.3244086,
+      "tags": {
+        "name": "Kaushambi",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13529079152,
+      "lat": 28.6437521,
+      "lon": 77.3599693,
+      "tags": {
+        "name": "Shri Hari Chowk",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13529079154,
+      "lat": 28.6470123,
+      "lon": 77.3598151,
+      "tags": {
+        "name": "Agrasen Chowk",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13529079155,
+      "lat": 28.6437503,
+      "lon": 77.3597065,
+      "tags": {
+        "name": "Shri Hari Chowk",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13529079156,
+      "lat": 28.6390876,
+      "lon": 77.3598821,
+      "tags": {
+        "name": "Aditya Mall",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13529079157,
+      "lat": 28.6391112,
+      "lon": 77.3601423,
+      "tags": {
+        "name": "Aditya Mall",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76561067,
+      "center": {
+        "lat": 28.6737534,
+        "lon": 77.3644813
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Sahibabad",
+        "name:hi": "साहिबाबाद",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "4;5",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 196482544,
+      "center": {
+        "lat": 28.6457845,
+        "lon": 77.3211715
+      },
+      "tags": {
+        "name": "Maharajpur Auto Stand",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 517435698,
+      "center": {
+        "lat": 28.7044347,
+        "lon": 77.4565571
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 517435699,
+      "center": {
+        "lat": 28.7036243,
+        "lon": 77.4554828
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 662571585,
+      "center": {
+        "lat": 28.730184,
+        "lon": 77.4801909
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 799466975,
+      "center": {
+        "lat": 28.6741526,
+        "lon": 77.3642806
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Sahibabad",
+        "name:hi": "साहिबाबाद",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 799466976,
+      "center": {
+        "lat": 28.6739114,
+        "lon": 77.3635835
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Sahibabad",
+        "name:hi": "साहिबाबाद",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2;3",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 799497111,
+      "center": {
+        "lat": 28.6937043,
+        "lon": 77.5459068
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 799497112,
+      "center": {
+        "lat": 28.6937299,
+        "lon": 77.545031
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 799497129,
+      "center": {
+        "lat": 28.6533975,
+        "lon": 77.4280375
+      },
+      "tags": {
+        "area": "yes",
+        "bicycle": "permissive",
+        "foot": "yes",
+        "horse": "no",
+        "motor_vehicle": "permit",
+        "name": "Platform 1-2",
+        "network": "Northern Railway",
+        "operator": "Indian Railway",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1;2",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 799497131,
+      "center": {
+        "lat": 28.6542845,
+        "lon": 77.4262425
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 5-6",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "5;6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 799497134,
+      "center": {
+        "lat": 28.653301,
+        "lon": 77.4277568
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 3-4",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "3;4"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1036372975,
+      "center": {
+        "lat": 28.6719668,
+        "lon": 77.4139802
+      },
+      "tags": {
+        "name": "Ghaziabad RRTS",
+        "opening_date": "2024-01-01",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "A04",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1144312132,
+      "center": {
+        "lat": 28.6676391,
+        "lon": 77.3681322
+      },
+      "tags": {
+        "building": "train_station",
+        "internet_access": "wlan",
+        "layer": "2",
+        "name": "Sahibabad",
+        "name:hi": "साहिबाबाद",
+        "network": "RapidX",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2024/05/18)",
+        "operator": "National Capital Region Transport Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "A03",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes",
+        "wikidata": "Q118121120",
+        "wikipedia": "en:Sahibabad RRTS station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1186143068,
+      "center": {
+        "lat": 28.8286398,
+        "lon": 77.5726741
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "name": "Modi Nagar",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "MDNR",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1186143069,
+      "center": {
+        "lat": 28.8288392,
+        "lon": 77.5725061
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "name": "Modi Nagar",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "MDNR",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1221395395,
+      "center": {
+        "lat": 28.6739701,
+        "lon": 77.4383809
+      },
+      "tags": {
+        "network": "Indian Railway",
+        "operator": "Northern Railways",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1234027259,
+      "center": {
+        "lat": 28.6702687,
+        "lon": 77.4162418
+      },
+      "tags": {
+        "name": "Shaheed Sthal (New Bus Adda)",
+        "operator": "DMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1234027260,
+      "center": {
+        "lat": 28.6705104,
+        "lon": 77.4156995
+      },
+      "tags": {
+        "departures_board": "realtime",
+        "level": "1",
+        "network": "Red Line",
+        "operator": "Delhi Metro",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1234563263,
+      "center": {
+        "lat": 28.6534981,
+        "lon": 77.4278846
+      },
+      "tags": {
+        "operator": "Indian Railway",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "Platform 2",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1234590745,
+      "center": {
+        "lat": 28.653255,
+        "lon": 77.4277801
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "Platform 4",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1234590749,
+      "center": {
+        "lat": 28.6532798,
+        "lon": 77.4278079
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "Platform 3",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1234590751,
+      "center": {
+        "lat": 28.6533897,
+        "lon": 77.4280736
+      },
+      "tags": {
+        "operator": "Indian Railways",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "Platform 1",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1234590752,
+      "center": {
+        "lat": 28.6536646,
+        "lon": 77.42681
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "Platform 6",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1234590756,
+      "center": {
+        "lat": 28.653652,
+        "lon": 77.426928
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "Platform 5",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1319740112,
+      "center": {
+        "lat": 28.6619177,
+        "lon": 77.3300919
+      },
+      "tags": {
+        "name": "Chander Nagar",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1319740113,
+      "center": {
+        "lat": 28.6625218,
+        "lon": 77.3306598
+      },
+      "tags": {
+        "name": "Chander Nagar",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1360692396,
+      "center": {
+        "lat": 28.6772906,
+        "lon": 77.3464276
+      },
+      "tags": {
+        "name": "Raj Bagh",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1377169559,
+      "center": {
+        "lat": 28.6735032,
+        "lon": 77.4879705
+      },
+      "tags": {
+        "public_transport": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1377169560,
+      "center": {
+        "lat": 28.6736741,
+        "lon": 77.4878401
+      },
+      "tags": {
+        "public_transport": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1450796648,
+      "center": {
+        "lat": 28.6327293,
+        "lon": 77.3392532
+      },
+      "tags": {
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1450796650,
+      "center": {
+        "lat": 28.6347283,
+        "lon": 77.3895405
+      },
+      "tags": {
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1461493474,
+      "center": {
+        "lat": 28.8436867,
+        "lon": 77.5833607
+      },
+      "tags": {
+        "building": "yes",
+        "layer": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465389457,
+      "center": {
+        "lat": 28.7421666,
+        "lon": 77.4676848
+      },
+      "tags": {
+        "layer": "1",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465389463,
+      "center": {
+        "lat": 28.7422386,
+        "lon": 77.4677879
+      },
+      "tags": {
+        "layer": "1",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465614783,
+      "center": {
+        "lat": 28.6498044,
+        "lon": 77.3396109
+      },
+      "tags": {
+        "building": "yes",
+        "layer": "2",
+        "name": "Vaishali",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465614784,
+      "center": {
+        "lat": 28.6497618,
+        "lon": 77.3396423
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465614785,
+      "center": {
+        "lat": 28.6498416,
+        "lon": 77.3395809
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465631082,
+      "center": {
+        "lat": 28.7703637,
+        "lon": 77.5107015
+      },
+      "tags": {
+        "building": "yes",
+        "layer": "2",
+        "name": "Murad Nagar",
+        "operator": "NCRTC",
+        "public_transport": "station",
+        "railway": "station",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465631097,
+      "center": {
+        "lat": 28.7703268,
+        "lon": 77.5107536
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465631098,
+      "center": {
+        "lat": 28.7703968,
+        "lon": 77.5106545
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1472006159,
+      "center": {
+        "lat": 28.8578397,
+        "lon": 77.6386107
+      },
+      "tags": {
+        "building": "yes",
+        "name": "New Mohiuddinpur",
+        "operator": "DFCCIL",
+        "public_transport": "station",
+        "railway": "station",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1472006161,
+      "center": {
+        "lat": 28.8579077,
+        "lon": 77.6386937
+      },
+      "tags": {
+        "operator": "DFCCIL",
+        "public_transport": "platform",
+        "railway": "platform",
+        "surface": "concrete",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1472106519,
+      "center": {
+        "lat": 28.7645965,
+        "lon": 77.6775669
+      },
+      "tags": {
+        "building": "yes",
+        "name": "New Pilkhuwa",
+        "operator": "DFCCIL",
+        "public_transport": "station",
+        "railway": "station",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1472106520,
+      "center": {
+        "lat": 28.7646399,
+        "lon": 77.6777704
+      },
+      "tags": {
+        "operator": "DFCCIL",
+        "public_transport": "platform",
+        "railway": "platform",
+        "surface": "concrete",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 447214,
+      "center": {
+        "lat": 28.6932561,
+        "lon": 77.2612756
+      },
+      "tags": {
+        "colour": "#FF4040",
+        "duration": "01:00",
+        "from": "Rithala",
+        "name": "Red Line (Rithala → Shaheed Sthal)",
+        "network": "Delhi Metro",
+        "network:wikidata": "Q271195",
+        "network:wikipedia": "hi:दिल्ली मेट्रो",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "operator:wikidata": "Q1029339",
+        "operator:wikipedia": "en:Delhi Metro Rail Corporation",
+        "public_transport:version": "2",
+        "ref": "1",
+        "route": "subway",
+        "to": "Shaheed Sthal",
+        "type": "route",
+        "wikidata": "Q3278367"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 2535795,
+      "center": {
+        "lat": 28.636536,
+        "lon": 77.3037285
+      },
+      "tags": {
+        "colour": "#4169e1",
+        "name": "Blue Line (Yamuna Bank → Vaishali)",
+        "network": "Delhi Metro",
+        "network:wikidata": "Q271195",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "operator:wikidata": "Q1029339",
+        "public_transport:version": "2",
+        "ref": "4",
+        "route": "subway",
+        "type": "route",
+        "wikidata": "Q1029921",
+        "wikipedia": "en:Blue Line (Delhi Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 2765996,
+      "center": {
+        "lat": 25.6206186,
+        "lon": 82.8074302
+      },
+      "tags": {
+        "from": "Sealdah",
+        "name": "Train 12313: Sealdah Rajdhani Express",
+        "operator": "Eastern Railways",
+        "public_transport:version": "2",
+        "ref": "12313",
+        "route": "train",
+        "to": "New Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 8037670,
+      "center": {
+        "lat": 28.6364556,
+        "lon": 77.3036348
+      },
+      "tags": {
+        "colour": "#4169E1",
+        "name": "Blue Line (Vaishali → Yamuna Bank)",
+        "network": "Delhi Metro",
+        "network:wikidata": "Q271195",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "operator:wikidata": "Q1029339",
+        "public_transport:version": "2",
+        "ref": "4",
+        "route": "subway",
+        "type": "route",
+        "wikidata": "Q1029921",
+        "wikipedia": "en:Blue Line (Delhi Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 8037718,
+      "center": {
+        "lat": 28.6932069,
+        "lon": 77.2612414
+      },
+      "tags": {
+        "colour": "#FF4040",
+        "from": "Shaheed Sthal",
+        "name": "Red Line (Shaheed Sthal → Rithala)",
+        "network": "Delhi Metro",
+        "network:wikidata": "Q271195",
+        "network:wikipedia": "hi:दिल्ली मेट्रो",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "operator:wikidata": "Q1029339",
+        "operator:wikipedia": "en:Delhi Metro Rail Corporation",
+        "public_transport:version": "2",
+        "ref": "1",
+        "route": "subway",
+        "to": "Rithala",
+        "type": "route",
+        "wikidata": "Q3278367"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 8062453,
+      "center": {
+        "lat": 28.6248737,
+        "lon": 77.1999024
+      },
+      "tags": {
+        "name": "(+) Outer Mudrika Service: Uttam Nagar Terminal",
+        "name:hi": "(+) बाहरी मुद्रिका सेवा",
+        "note": "Often, this route only runs a half version - e.g. Uttam Nagar -> Anand Vihar, then Anand Vihar -> Uttam Nagar",
+        "public_transport:version": "2",
+        "ref": "(+) OMS",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 8082254,
+      "center": {
+        "lat": 28.6200974,
+        "lon": 77.1988578
+      },
+      "tags": {
+        "fixme": "Route incomplete",
+        "fixme_1": "Route surveyed from Munirka to Saket Crossing; rest deduced from stops and needs to be surveyed",
+        "name": "(-) Outer Mudrika Service: Uttam Nagar Terminal",
+        "name:hi": "(-) बाहरी मुद्रिका सेवा",
+        "public_transport:version": "2",
+        "ref": "(-) OMS",
+        "roundtrip": "yes",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 8241298,
+      "center": {
+        "lat": 28.6485106,
+        "lon": 77.220467
+      },
+      "tags": {
+        "colour": "#FC8EAC",
+        "from": "Shiv Vihar",
+        "name": "Pink Line (Shiv Vihar → Maujpur - Babarpur)",
+        "network": "Delhi Metro",
+        "network:wikidata": "Q271195",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "operator:wikidata": "Q1029339",
+        "public_transport:version": "2",
+        "ref": "7",
+        "route": "subway",
+        "to": "Maujpur - Babarpur",
+        "type": "route",
+        "wikidata": "Q19891094",
+        "wikipedia": "en:Pink Line (Delhi Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 8242437,
+      "center": {
+        "lat": 28.6485237,
+        "lon": 77.2204686
+      },
+      "tags": {
+        "colour": "#FC8EAC",
+        "from": "Maujpur - Babarpur",
+        "name": "Pink Line (Maujpur - Babarpur → Shiv Vihar)",
+        "network": "Delhi Metro",
+        "network:wikidata": "Q271195",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "operator:wikidata": "Q1029339",
+        "public_transport:version": "2",
+        "ref": "7",
+        "route": "subway",
+        "to": "Mayur Vihar Pocket 1",
+        "type": "route",
+        "wikidata": "Q19891094",
+        "wikipedia": "en:Pink Line (Delhi Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 8433669,
+      "center": {
+        "lat": 28.6591039,
+        "lon": 77.2781342
+      },
+      "tags": {
+        "name": "(-) Yamuna Mudrika Service: Mori Gate Terminal",
+        "name:hi": "(-) यमुना मुद्रिका सेवा: मोरी गेट टर्मिनल",
+        "public_transport:version": "2",
+        "ref": "(-) YMS",
+        "roundtrip": "yes",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 8528260,
+      "center": {
+        "lat": 28.6295362,
+        "lon": 77.4381649
+      },
+      "tags": {
+        "designation": "Crossing Republic ",
+        "name": "Crossing Republic Entry",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 10164600,
+      "center": {
+        "lat": 28.6554768,
+        "lon": 77.3175836
+      },
+      "tags": {
+        "from": "Anand Vihar ISBT",
+        "name": "Bus 165A: Anand Vihar ISBT -> Shahbad Dairy",
+        "public_transport:version": "2",
+        "ref": "165A",
+        "route": "bus",
+        "to": "Shahbad Dairy",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 10477121,
+      "center": {
+        "lat": 27.8314139,
+        "lon": 79.0720238
+      },
+      "tags": {
+        "from": "Lucknow Junction",
+        "name": "Lucknow Mail: Lucknow Junction -> New Delhi",
+        "operator": "Northern Railways",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12229",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 10477122,
+      "center": {
+        "lat": 27.8314139,
+        "lon": 79.0720238
+      },
+      "tags": {
+        "from": "New Delhi",
+        "name": "Lucknow Mail: New Delhi -> Lucknow Junction",
+        "operator": "Northern Railways",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12230",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Lucknow Junction",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11160449,
+      "center": {
+        "lat": 25.6288744,
+        "lon": 82.781416
+      },
+      "tags": {
+        "alt_name": "Howrah Rajdhani Express (via Patna);Kolkata Rajdhani Express (via Patna)",
+        "check_date": "2024-08-26",
+        "duration": "19:25",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 12306: New Delhi → Howrah (via Patna)",
+        "network": "Rajdhani Express",
+        "operator": "Eastern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12306",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Howrah Junction",
+        "type": "route",
+        "via": "Patna Junction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11160959,
+      "center": {
+        "lat": 25.6287038,
+        "lon": 82.7808514
+      },
+      "tags": {
+        "alt_name": "Howrah Rajdhani Express (via Gaya);Kolkata Rajdhani Express (via Gaya)",
+        "check_date": "2024-08-26",
+        "duration": "17:15",
+        "from": "Howrah Junction",
+        "name": "Train Rajdhani Express 12301: Howrah → New Delhi (via Gaya)",
+        "network": "Rajdhani Express",
+        "operator": "Eastern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12301",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Gaya Junction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13010811,
+      "center": {
+        "lat": 24.4689635,
+        "lon": 82.3035584
+      },
+      "tags": {
+        "alt_name": "Bhubaneswar Tejas Rajdhani Express (via Adra)",
+        "check_date": "2024-09-24",
+        "duration": "23:20",
+        "from": "Bhubaneshwar",
+        "name": "Train Rajdhani Express 22811: Bhubaneswar → New Delhi (via Adra)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "East Coast Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "22811",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Adra"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13011099,
+      "center": {
+        "lat": 26.8860491,
+        "lon": 86.286517
+      },
+      "tags": {
+        "from": "Dibrugarh Town",
+        "name": "Dibrugarh Town Rajdhani Express (via Danapur)",
+        "operator": "Indian Railway",
+        "public_transport:version": "2",
+        "ref": "12423",
+        "route": "train",
+        "to": "New Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13014031,
+      "center": {
+        "lat": 27.1085269,
+        "lon": 86.078887
+      },
+      "tags": {
+        "from": "Dibrugarh Town",
+        "name": "Dibrugarh Town Rajdhani Express (via Lucknow)",
+        "operator": "Indian Railway",
+        "public_transport:version": "2",
+        "ref": "20505",
+        "route": "train",
+        "to": "New Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13014128,
+      "center": {
+        "lat": 26.0114734,
+        "lon": 81.6925975
+      },
+      "tags": {
+        "alt_name": "Ranchi Rajdhani Express (via Bokaro Steel City)",
+        "check_date": "2024-09-23",
+        "duration": "17:00",
+        "from": "Ranchi Junction",
+        "name": "Train Rajdhani Express 20839: Ranchi → New Delhi (via Bokaro Steel City)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "South Eastern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20839",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Bokaro Steel City"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13014327,
+      "center": {
+        "lat": 27.1085269,
+        "lon": 86.078887
+      },
+      "tags": {
+        "from": "Dibrugarh",
+        "name": "Dibrugarh Town Rajdhani Express (via Samastipur)",
+        "operator": "Indian Railway",
+        "public_transport:version": "2",
+        "ref": "20503",
+        "route": "train",
+        "to": "New Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13014939,
+      "center": {
+        "lat": 24.4689635,
+        "lon": 82.3036606
+      },
+      "tags": {
+        "alt_name": "Bhubaneswar Tejas Rajdhani Express (via Tatanagar)",
+        "check_date": "2024-09-24",
+        "duration": "24:25",
+        "from": "Bhubaneshwar",
+        "name": "Train Rajdhani Express 22823: Bhubaneswar → New Delhi (via Tatanagar)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "East Coast Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "22823",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Tatanagar"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13015011,
+      "center": {
+        "lat": 24.4689635,
+        "lon": 81.8935362
+      },
+      "tags": {
+        "alt_name": "Bhubaneswar Tejas Rajdhani Express (via Sambalpur City)",
+        "check_date": "2024-09-24",
+        "duration": "26:40",
+        "from": "Bhubaneshwar",
+        "name": "Train Rajdhani Express 20817: Bhubaneswar → New Delhi (via Sambalpur City)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "East Coast Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20817",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Sambalpur City"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13015358,
+      "center": {
+        "lat": 26.0010225,
+        "lon": 81.2800665
+      },
+      "tags": {
+        "alt_name": "Ranchi Rajdhani Express (via Chopan)",
+        "check_date": "2024-09-23",
+        "duration": "17:55",
+        "from": "Ranchi Junction",
+        "name": "Train Rajdhani Express 12453: Ranchi → New Delhi (via Chopan)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12453",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Chopan"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13015426,
+      "center": {
+        "lat": 26.2318062,
+        "lon": 85.2455366
+      },
+      "tags": {
+        "alt_name": "Agartala Tejas Rajdhani Express",
+        "check_date": "2024-09-25",
+        "duration": "43:40",
+        "from": "Agartala",
+        "name": "Train Rajdhani Express 20501: Agartala → Anand Vihar Terminal",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northeast Frontier Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20501",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Anand Vihar Terminal",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 16019270,
+      "center": {
+        "lat": 29.4919903,
+        "lon": 77.2820338
+      },
+      "tags": {
+        "air_conditioning": "yes",
+        "check_date": "2024-09-23",
+        "duration": "05:17",
+        "from": "Delhi Junction",
+        "name": "Train Express 14521: Delhi → Ambala Cantonment",
+        "network": "Express",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "power_supply": "yes",
+        "public_transport:version": "2",
+        "ref": "14521",
+        "route": "train",
+        "sleeping_car": "no",
+        "to": "Ambala Cantonment Junction",
+        "toilets": "yes",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 16035568,
+      "center": {
+        "lat": 25.6206926,
+        "lon": 82.8076502
+      },
+      "tags": {
+        "from": "New Delhi",
+        "name": "Train 12314: Sealdah Rajdhani Express",
+        "note": "Route is incomplete",
+        "operator": "Eastern Railways",
+        "public_transport:version": "2",
+        "ref": "12314",
+        "route": "train",
+        "to": "Sealdah",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17337287,
+      "center": {
+        "lat": 28.8260328,
+        "lon": 77.4835042
+      },
+      "tags": {
+        "alt_name": "RapidX;Regional Rapid Transit System",
+        "colour": "#F0631E",
+        "from": "Sarai Kale Khan",
+        "name": "Delhi–Meerut RRTS (Sarai Kale Khan → Modipuram)",
+        "network": "RapidX",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2024/05/18)",
+        "official_name": "Delhi-Meerut Namo Bharat",
+        "operator": "National Capital Region Transport Corporation",
+        "public_transport:version": "2",
+        "ref": "Delhi–Meerut RapidX",
+        "route": "subway",
+        "short_name": "RRTS",
+        "to": "Modipuram",
+        "type": "route",
+        "wikidata": "Q30644700",
+        "wikipedia": "en:Delhi–Meerut Regional Rapid Transit System"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17337288,
+      "center": {
+        "lat": 28.8260111,
+        "lon": 77.4834978
+      },
+      "tags": {
+        "alt_name": "RapidX;Regional Rapid Transit System",
+        "colour": "#F0631E",
+        "from": "Modipuram",
+        "name": "Delhi–Meerut RRTS (Modipuram → Sarai Kale Khan)",
+        "network": "RapidX",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2024/05/18)",
+        "official_name": "Delhi-Meerut Namo Bharat",
+        "operator": "National Capital Region Transport Corporation",
+        "public_transport:version": "2",
+        "ref": "Delhi–Meerut RapidX",
+        "route": "subway",
+        "short_name": "RRTS",
+        "to": "Sarai Kale Khan",
+        "type": "route",
+        "wikidata": "Q30644700",
+        "wikipedia": "en:Delhi–Meerut Regional Rapid Transit System"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17977458,
+      "center": {
+        "lat": 25.6288744,
+        "lon": 82.781416
+      },
+      "tags": {
+        "alt_name": "Howrah Rajdhani Express (via Gaya);Kolkata Rajdhani Express (via Gaya)",
+        "check_date": "2024-08-26",
+        "duration": "17:05",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 12302: New Delhi → Howrah (via Gaya)",
+        "network": "Rajdhani Express",
+        "operator": "Eastern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12302",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Howrah Junction",
+        "type": "route",
+        "via": "Gaya Junction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17977459,
+      "center": {
+        "lat": 25.6288004,
+        "lon": 82.7808922
+      },
+      "tags": {
+        "alt_name": "Howrah Rajdhani Express (via Patna);Kolkata Rajdhani Express (via Patna)",
+        "check_date": "2024-08-26",
+        "duration": "20:00",
+        "from": "Howrah Junction",
+        "name": "Train Rajdhani Express 12305: Howrah → New Delhi (via Patna)",
+        "network": "Rajdhani Express",
+        "operator": "Eastern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12305",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Patna Junction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18056863,
+      "center": {
+        "lat": 27.5626648,
+        "lon": 79.0710464
+      },
+      "tags": {
+        "check_date": "2024-09-18",
+        "duration": "06:45",
+        "from": "New Delhi",
+        "name": "Shatabdi Express 12004: New Delhi → Lucknow",
+        "network": "Shatabdi Express",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12004",
+        "route": "train",
+        "sleeping_car": "no",
+        "to": "Lucknow Junction",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18056864,
+      "center": {
+        "lat": 27.5625244,
+        "lon": 79.0708834
+      },
+      "tags": {
+        "check_date": "2024-09-18",
+        "duration": "06:55",
+        "from": "Lucknow Junction",
+        "name": "Shatabdi Express 12003: Lucknow → New Delhi",
+        "network": "Shatabdi Express",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12003",
+        "route": "train",
+        "sleeping_car": "no",
+        "to": "New Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18068175,
+      "center": {
+        "lat": 27.8607469,
+        "lon": 79.1173553
+      },
+      "tags": {
+        "check_date": "2024-09-19",
+        "duration": "08:00",
+        "from": "Lucknow Junction",
+        "name": "Double Decker Express 12583: Lucknow → Anand Vihar",
+        "network": "Double Decker Express",
+        "operator": "North Eastern Railway",
+        "passenger": "regional",
+        "public_transport:version": "2",
+        "ref": "12583",
+        "route": "train",
+        "sleeping_car": "no",
+        "to": "Anand Vihar Terminal",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18068180,
+      "center": {
+        "lat": 27.8607826,
+        "lon": 79.1173553
+      },
+      "tags": {
+        "check_date": "2024-09-19",
+        "duration": "08:25",
+        "from": "Anand Vihar Terminal",
+        "name": "Double Decker Express 12584: Anand Vihar → Lucknow",
+        "network": "Double Decker Express",
+        "operator": "North Eastern Railway",
+        "passenger": "regional",
+        "public_transport:version": "2",
+        "ref": "12584",
+        "route": "train",
+        "sleeping_car": "no",
+        "to": "Lucknow Junction",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18081723,
+      "center": {
+        "lat": 29.49236,
+        "lon": 77.2816185
+      },
+      "tags": {
+        "air_conditioning": "yes",
+        "check_date": "2024-09-23",
+        "duration": "05:40",
+        "from": "Ambala Cantonment Junction",
+        "name": "Train Express 14522: Ambala Cantonment → Delhi",
+        "network": "Express",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "power_supply": "yes",
+        "public_transport:version": "2",
+        "ref": "14522",
+        "route": "train",
+        "sleeping_car": "no",
+        "to": "Delhi Junction",
+        "toilets": "yes",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18082494,
+      "center": {
+        "lat": 26.0090768,
+        "lon": 81.6925676
+      },
+      "tags": {
+        "alt_name": "Ranchi Rajdhani Express (via Bokaro Steel City)",
+        "check_date": "2024-09-23",
+        "duration": "16:55",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 20840: New Delhi → Ranchi (via Bokaro Steel City)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "South Eastern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20840",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Ranchi Junction",
+        "type": "route",
+        "via": "Bokaro Steel City"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18082495,
+      "center": {
+        "lat": 26.0010964,
+        "lon": 81.2795401
+      },
+      "tags": {
+        "alt_name": "Ranchi Rajdhani Express (via Japla)",
+        "check_date": "2024-09-23",
+        "duration": "16:00",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 20408: New Delhi → Ranchi (via Japla)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20408",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Ranchi Junction",
+        "type": "route",
+        "via": "Japla"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18082496,
+      "center": {
+        "lat": 26.0010964,
+        "lon": 81.2795401
+      },
+      "tags": {
+        "alt_name": "Ranchi Rajdhani Express (via Chopan)",
+        "check_date": "2024-09-23",
+        "duration": "17:35",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 12454: New Delhi → Ranchi (via Chopan)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12454",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Ranchi Junction",
+        "type": "route",
+        "via": "Chopan"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18082497,
+      "center": {
+        "lat": 26.0010225,
+        "lon": 81.2800665
+      },
+      "tags": {
+        "alt_name": "Ranchi Rajdhani Express (via Japla)",
+        "check_date": "2024-09-23",
+        "duration": "16:45",
+        "from": "Ranchi Junction",
+        "name": "Train Rajdhani Express 20407: Ranchi → New Delhi (via Japla)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20407",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Japla"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18084235,
+      "center": {
+        "lat": 24.4681913,
+        "lon": 82.3035952
+      },
+      "tags": {
+        "alt_name": "Bhubaneswar Tejas Rajdhani Express (via Tatanagar)",
+        "check_date": "2024-09-24",
+        "duration": "24:30",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 22824: New Delhi → Bhubaneswar (via Tatanagar)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "East Coast Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "22824",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Bhubaneshwar",
+        "type": "route",
+        "via": "Tatanagar"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18084236,
+      "center": {
+        "lat": 24.4681913,
+        "lon": 82.3035952
+      },
+      "tags": {
+        "alt_name": "Bhubaneswar Tejas Rajdhani Express (via Adra)",
+        "check_date": "2024-09-24",
+        "duration": "23:15",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 22812: New Delhi → Bhubaneswar (via Adra)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "East Coast Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "22812",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Bhubaneshwar",
+        "type": "route",
+        "via": "Adra"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18084237,
+      "center": {
+        "lat": 24.4683128,
+        "lon": 81.8935362
+      },
+      "tags": {
+        "alt_name": "Bhubaneswar Tejas Rajdhani Express (via Sambalpur City)",
+        "check_date": "2024-09-24",
+        "duration": "27:10",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 20818: New Delhi → Bhubaneswar (via Sambalpur City)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "East Coast Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20818",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Bhubaneshwar",
+        "type": "route",
+        "via": "Sambalpur City"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18087010,
+      "center": {
+        "lat": 26.2318802,
+        "lon": 85.2454761
+      },
+      "tags": {
+        "alt_name": "Agartala Tejas Rajdhani Express",
+        "check_date": "2024-09-25",
+        "duration": "43:50",
+        "from": "Anand Vihar Terminal",
+        "name": "Train Rajdhani Express 20502: Anand Vihar Terminal → Agartala",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northeast Frontier Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20502",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Agartala",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19841040,
+      "center": {
+        "lat": 28.6436057,
+        "lon": 77.3252686
+      },
+      "tags": {
+        "alt_name": "GZB NDLS EMU",
+        "departures": "Mo-Su 16:50",
+        "duration": "00:50",
+        "from": "Ghaziabad",
+        "name": "Train 64433: Ghaziabad-New Delhi Local",
+        "operator": "Northern Railway",
+        "passenger": "suburban",
+        "public_transport:version": "2",
+        "ref": "64433",
+        "route": "train",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Anand Vihar;Tilak Bridge"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19844251,
+      "center": {
+        "lat": 28.6436057,
+        "lon": 77.3252686
+      },
+      "tags": {
+        "alt_name": "GZB NDLS EMU",
+        "departures": "Mo-Su 23:00",
+        "duration": "00:45",
+        "from": "Ghaziabad",
+        "name": "Train 64415: Ghaziabad-New Delhi Local",
+        "operator": "Northern Railway",
+        "passenger": "suburban",
+        "public_transport:version": "2",
+        "ref": "64415",
+        "route": "train",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Anand Vihar;Tilak Bridge"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19844252,
+      "center": {
+        "lat": 28.6436057,
+        "lon": 77.3252686
+      },
+      "tags": {
+        "alt_name": "GZB NDLS EMU",
+        "departures": "Mo-Su 17:20",
+        "duration": "00:50",
+        "from": "Ghaziabad",
+        "name": "Train 64441: Ghaziabad-New Delhi Local",
+        "operator": "Northern Railway",
+        "passenger": "suburban",
+        "public_transport:version": "2",
+        "ref": "64441",
+        "route": "train",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Anand Vihar;Tilak Bridge"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19844253,
+      "center": {
+        "lat": 28.6436057,
+        "lon": 77.3252686
+      },
+      "tags": {
+        "alt_name": "GZB NDLS EMU",
+        "departures": "Mo-Fr 16:40",
+        "duration": "00:50",
+        "from": "Ghaziabad",
+        "name": "Train 64431: Ghaziabad-New Delhi Local",
+        "operator": "Northern Railway",
+        "passenger": "suburban",
+        "public_transport:version": "2",
+        "ref": "64431",
+        "route": "train",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Anand Vihar;Tilak Bridge"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19844254,
+      "center": {
+        "lat": 28.6436057,
+        "lon": 77.3252686
+      },
+      "tags": {
+        "alt_name": "GZB NDLS EMU",
+        "departures": "Mo-Su 16:30",
+        "duration": "00:50",
+        "from": "Ghaziabad",
+        "name": "Train 64429: Ghaziabad-New Delhi Local",
+        "operator": "Northern Railway",
+        "passenger": "suburban",
+        "public_transport:version": "2",
+        "ref": "64429",
+        "route": "train",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Anand Vihar;Tilak Bridge"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19844255,
+      "center": {
+        "lat": 28.6436057,
+        "lon": 77.3252686
+      },
+      "tags": {
+        "alt_name": "GZB NDLS EMU",
+        "departures": "Mo-Su 12:40",
+        "duration": "00:50",
+        "from": "Ghaziabad",
+        "name": "Train 64425: Ghaziabad-New Delhi Local",
+        "operator": "Northern Railway",
+        "passenger": "suburban",
+        "public_transport:version": "2",
+        "ref": "64425",
+        "route": "train",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Anand Vihar;Tilak Bridge"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19844256,
+      "center": {
+        "lat": 28.6436057,
+        "lon": 77.3252686
+      },
+      "tags": {
+        "alt_name": "GZB NDLS EMU",
+        "departures": "Mo-Su 09:50",
+        "duration": "00:45",
+        "from": "Ghaziabad",
+        "name": "Train 64423: Ghaziabad-New Delhi Local",
+        "operator": "Northern Railway",
+        "passenger": "suburban",
+        "public_transport:version": "2",
+        "ref": "64423",
+        "route": "train",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Anand Vihar;Tilak Bridge"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19844257,
+      "center": {
+        "lat": 28.6436258,
+        "lon": 77.3252686
+      },
+      "tags": {
+        "alt_name": "NDLS GZB EMU",
+        "departures": "Mo-Su 13:50",
+        "duration": "00:45",
+        "from": "New Delhi",
+        "name": "Train 64432: New Delhi-Ghaziabad Local",
+        "operator": "Northern Railway",
+        "passenger": "suburban",
+        "public_transport:version": "2",
+        "ref": "64432",
+        "route": "train",
+        "to": "Ghaziabad",
+        "type": "route",
+        "via": "Tilak Bridge;Anand Vihar"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19930474,
+      "center": {
+        "lat": 27.0289385,
+        "lon": 85.5899635
+      },
+      "tags": {
+        "from": "Naharlagun",
+        "name": "Train 22411: Arunachal Express",
+        "operator": "Northern Railway",
+        "public_transport:version": "2",
+        "ref": "12411",
+        "route": "train",
+        "to": "Anand Vihar Terminal",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 20032325,
+      "center": {
+        "lat": 28.6311511,
+        "lon": 77.300815
+      },
+      "tags": {
+        "air_conditioning": "yes",
+        "from": "Akshardham Temple",
+        "name": "Bus D5401: Akshardham Temple -> ISBT Anand Vihar",
+        "public_transport:version": "2",
+        "ref": "D5401",
+        "route": "bus",
+        "to": "ISBT Anand Vihar",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 20032799,
+      "center": {
+        "lat": 28.6532795,
+        "lon": 77.3171061
+      },
+      "tags": {
+        "air_conditioning": "yes",
+        "name": "Bus D5503: Anand Vihar ISBT",
+        "public_transport:version": "2",
+        "ref": "D5503",
+        "route": "bus",
+        "to": "ISBT Anand Vihar",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 20033369,
+      "center": {
+        "lat": 24.6578495,
+        "lon": 75.2231309
+      },
+      "tags": {
+        "from": "Bandra Terminus",
+        "name": "Train 12903 Golden Temple Mail: Bandra Terminus → Amritsar",
+        "network": "Indian Railways",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12903",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Amritsar",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 20268499,
+      "center": {
+        "lat": 28.6612018,
+        "lon": 77.3671936
+      },
+      "tags": {
+        "alt_name": "RapidX;Regional Rapid Transit System",
+        "colour": "#F0631E",
+        "from": "Sarai Kale Khan",
+        "name": "Delhi–Meerut RRTS (Sarai Kale Khan → Duhai Depot)",
+        "network": "RapidX",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2024/05/18)",
+        "official_name": "Delhi-Meerut Namo Bharat",
+        "operator": "National Capital Region Transport Corporation",
+        "public_transport:version": "2",
+        "ref": "Delhi–Meerut RapidX",
+        "route": "subway",
+        "short_name": "RRTS",
+        "to": "Duhai Depot",
+        "type": "route",
+        "wikidata": "Q30644700",
+        "wikipedia": "en:Delhi–Meerut Regional Rapid Transit System"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 20268500,
+      "center": {
+        "lat": 28.6612024,
+        "lon": 77.3671868
+      },
+      "tags": {
+        "alt_name": "RapidX;Regional Rapid Transit System",
+        "colour": "#F0631E",
+        "from": "Duhai Depot",
+        "name": "Delhi–Meerut RRTS (Duhai Depot → Sarai Kale Khan)",
+        "network": "RapidX",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2024/05/18)",
+        "official_name": "Delhi-Meerut Namo Bharat",
+        "operator": "National Capital Region Transport Corporation",
+        "public_transport:version": "2",
+        "ref": "Delhi–Meerut RapidX",
+        "route": "subway",
+        "short_name": "RRTS",
+        "to": "Sarai Kale Khan",
+        "type": "route",
+        "wikidata": "Q30644700",
+        "wikipedia": "en:Delhi–Meerut Regional Rapid Transit System"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 20362904,
+      "center": {
+        "lat": 28.6436497,
+        "lon": 77.3252606
+      },
+      "tags": {
+        "alt_name": "PNP GZB EMU",
+        "from": "Panipat",
+        "name": "Train 64534: Panipat Ghaziabad MEMU",
+        "operator": "Northern Railway",
+        "passenger": "suburban",
+        "public_transport:version": "2",
+        "ref": "64534",
+        "route": "train",
+        "to": "Ghaziabad",
+        "type": "route",
+        "via": "New Delhi;Tilak Bridge;Anand Vihar"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4773 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-26T17:54:50Z",
+    "timestamp_areas_base": "2026-11-26T09:18:13Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 1012264149,
+      "lat": 26.465464,
+      "lon": 80.305789,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Mariampur Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1291414310,
+      "lat": 26.464244,
+      "lon": 80.314388,
+      "tags": {
+        "amenity": "hospital",
+        "name": "Agarwal Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1291414312,
+      "lat": 26.468763,
+      "lon": 80.318223,
+      "tags": {
+        "amenity": "hospital",
+        "name": "Rama Krishna Mission Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1296946764,
+      "lat": 26.4649615,
+      "lon": 80.2905501,
+      "tags": {
+        "addr:city": "Vijay Nagar, Kanpur",
+        "amenity": "pharmacy",
+        "dispensing": "no",
+        "healthcare": "pharmacy",
+        "name": "Aashi Medical Store"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1296946766,
+      "lat": 26.4649478,
+      "lon": 80.2904342,
+      "tags": {
+        "addr:city": "Vijay Nagar, Kanpur",
+        "amenity": "pharmacy",
+        "dispensing": "no",
+        "healthcare": "pharmacy",
+        "name": "Rama Medical Store"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1296963479,
+      "lat": 26.4635336,
+      "lon": 80.2943016,
+      "tags": {
+        "addr:city": "Vijay Nagar, Kanpur",
+        "amenity": "pharmacy",
+        "dispensing": "no",
+        "healthcare": "pharmacy",
+        "name": "New Golden Medical Store"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1301645793,
+      "lat": 26.4632986,
+      "lon": 80.2952151,
+      "tags": {
+        "addr:city": "Vijay Nagar, Kanpur",
+        "amenity": "pharmacy",
+        "dispensing": "no",
+        "healthcare": "pharmacy",
+        "name": "Sumeet Medical Store"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1301645797,
+      "lat": 26.4640528,
+      "lon": 80.294101,
+      "tags": {
+        "addr:city": "Vijay Nagar, Kanpur",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Dr Shiv Mangal Singh"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1634140077,
+      "lat": 26.4781242,
+      "lon": 80.3114319,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Swaroop Nagar",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "alt_name": "L.L.R Hospital",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "name": "Lala Lajpat Rai and Associate Hospital",
+        "name:hi": "लाला लाजपत राय अस्पताल",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2285468602,
+      "lat": 26.4727211,
+      "lon": 80.2868668,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "no",
+        "healthcare": "pharmacy",
+        "name": "Life Care Chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2285470552,
+      "lat": 26.4655048,
+      "lon": 80.3067394,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "Gurunanak Medical Store",
+        "healthcare": "pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2734619320,
+      "lat": 26.5113535,
+      "lon": 80.2365581,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4686324403,
+      "lat": 26.4712772,
+      "lon": 80.3267936,
+      "tags": {
+        "amenity": "clinic",
+        "name": "प्राथमिक स्वास्थ्य केन्द्र",
+        "name:en": "Primary Health Center",
+        "name:hi": "प्राथमिक स्वास्थ्य केन्द्र"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6149794485,
+      "lat": 26.4791725,
+      "lon": 80.3056219,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name:en": "J L Rohatgi Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7017961878,
+      "lat": 26.468316,
+      "lon": 80.3357461,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "88/327, Chaman Ganj",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Shifa Eye Research Centre(Ana Eye Hospital)",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7017979038,
+      "lat": 26.4945033,
+      "lon": 80.2790838,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "13 Lakhanpur Road",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Shekhar Rastogi Eye Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018011399,
+      "lat": 26.409045,
+      "lon": 80.3274326,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "E-32, Panki Mandir Road",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Merry Gold Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018011416,
+      "lat": 26.4527897,
+      "lon": 80.302311,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Block - 11,Govind Nagar",
+        "addr:postcode": "208006",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "R.K.Sindhi Sangh Maternity Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018056666,
+      "lat": 26.5671937,
+      "lon": 80.2208604,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Rama City, G.T.Road, Near Mandhana Railway Station",
+        "addr:postcode": "209217",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "email": "info@ramagroup.in",
+        "name": "Rama Medical College Hospital, Kanpur Nagar",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "https://ramamedicalcolleges.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018066794,
+      "lat": 26.4718516,
+      "lon": 80.3020616,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "120/503, Shivaji Nagar",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Shivani Hospital Pvt Ltd",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018342509,
+      "lat": 26.4794961,
+      "lon": 80.344069,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "14/116-A Civil Lines Civil Lines",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Tulsi Hospitals Ltd",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018342555,
+      "lat": 26.4795897,
+      "lon": 80.3106406,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Kanpur Nursing Home, Opp Hallet Hospital ,7/199 Swaroop Nagar",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Jeevani Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018342560,
+      "lat": 26.439615,
+      "lon": 80.3091238,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "127, W-1/63, Saket Nagar, (Opposite Parag Diary)",
+        "addr:postcode": "208014",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Gopal Krishna Surgical and Maternity Clinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018342582,
+      "lat": 26.4201391,
+      "lon": 80.3293204,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "128/A187, K Block,Kidwai Nagar",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "S.R Hospital and Diagnostic Point",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018342603,
+      "lat": 26.4984456,
+      "lon": 80.2374639,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Shivli Road, Kalyanpur",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Maa Durga Hospital and Research Center",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018342626,
+      "lat": 26.4721229,
+      "lon": 80.3406358,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "97/128 Talao Mahal",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Hamid Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018418041,
+      "lat": 26.4793574,
+      "lon": 80.3015634,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "A-2, Sarvodaya Nagar",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "email": "info@regencyhospital.in",
+        "healthcare": "hospital",
+        "name": "Regency Hospital",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "www.regencyhospital.in"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018521757,
+      "lat": 26.4808825,
+      "lon": 80.2994223,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "I-6, Moti Vihar, 117/K/13, Sarvodaya Nagar",
+        "addr:postcode": "208025",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ratandeep Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018539753,
+      "lat": 26.479268,
+      "lon": 80.3160292,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "113/103A, Swaroop Nagar",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Royal Cancer Institute and Research Centre",
+        "source": "OpenGovernmentData",
+        "website": "royalcancerinstitute.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018564243,
+      "lat": 26.4635912,
+      "lon": 80.359061,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "25/11 - Canal Road",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "email": "care@northstarhospital.co.in",
+        "healthcare": "hospital",
+        "name": "North Star Hospital and Joint Replacement center",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "www.northstarhospital.co.in"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018620950,
+      "lat": 26.4990376,
+      "lon": 80.2732144,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "A/1-8, Lakhanpur",
+        "addr:postcode": "208024",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "dentist",
+        "email": "info@ramagroup.in",
+        "healthcare": "dentist",
+        "name": "Rama Dental College Hospital and Research Centre",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "http://www.ramadentalcolleges.com/",
+        "wikidata": "Q30264008"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018636413,
+      "lat": 26.4309735,
+      "lon": 80.307937,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "81, W-2, Vivek Vihar, Barra",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Rama Shiv Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018666879,
+      "lat": 26.4983439,
+      "lon": 80.3117881,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "#2/344, A-Azad Nagar Kanpur,Opposite Pandit Deen Dayal Vidyalaya",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Akshi Eye Care Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018689629,
+      "lat": 26.4952396,
+      "lon": 80.269344,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "G.T Road , Awadhpuri",
+        "addr:postcode": "208024",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Madhav Eye Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018918767,
+      "lat": 26.4743257,
+      "lon": 80.350167,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "15/263, Civil Lines Civil Lines",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Bhargava Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018919705,
+      "lat": 26.4581507,
+      "lon": 80.3603929,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "63/8, Mg Marg,Mall Road",
+        "addr:postcode": "208004",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "St. Catherine's Hospital",
+        "source": "OpenGovernmentData",
+        "website": "stcatherineshospital.org.in"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018940008,
+      "lat": 26.422144,
+      "lon": 80.3196676,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "128/70 Y, Block Kidwai Nagar",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "New Shiv Raj Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018943852,
+      "lat": 26.4311536,
+      "lon": 80.4056311,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "87/73 Hindustan Tannery Compound Bypass Road Jajmau",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Nasir Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018991779,
+      "lat": 26.4841176,
+      "lon": 80.3198902,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Manu Clinic, 7/117, Swaroop Nagar",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Paliwal Eye and Retina Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7019130175,
+      "lat": 26.4137606,
+      "lon": 80.3832681,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "108-B Vinova Nagar Near Malik Guest House -Ramadevi",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Jain Hospital, Kanpur Nagar",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7019366043,
+      "lat": 26.4817924,
+      "lon": 80.3022359,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "7/223 Gutaiya Swaroop Nagar, G.T. Road",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "New G.T. Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7020160125,
+      "lat": 26.4727891,
+      "lon": 80.2927013,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "117/H-2/168-A, Pandu Nagar",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Dwivedi Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7020160150,
+      "lat": 26.4044301,
+      "lon": 80.315024,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "268 A-2, Naubasta, Hamirpur Road",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Krishnalok Hospital, Kanpur Nagar",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7020365852,
+      "lat": 26.4204133,
+      "lon": 80.3195925,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "128, Block-Y, Kidwai Nagar",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Swati Hospital and Research Center",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7020446796,
+      "lat": 26.426279,
+      "lon": 80.400032,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "12 A 3 Gaushala Defence Colony, Jajmau",
+        "addr:postcode": "208010",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Mahsa Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7020521557,
+      "lat": 26.4728672,
+      "lon": 80.3254947,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "107-264-Brahma Nagar Near Brahma Nagar Chauraha",
+        "addr:postcode": "208012",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Navyug Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7020694670,
+      "lat": 26.4387576,
+      "lon": 80.3438169,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "132/168 Babu Purwa",
+        "addr:postcode": "208023",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Huma Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7020772618,
+      "lat": 26.4807217,
+      "lon": 80.3000928,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "C- 35, Sarvodaya Nagar",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "D S Memorial Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7020787572,
+      "lat": 26.4879419,
+      "lon": 80.2893063,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "107/279,Brahama Nagar,Near Brahama Nagar Chauraha",
+        "addr:postcode": "208012",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Fortune Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7020886876,
+      "lat": 26.4788514,
+      "lon": 80.3229298,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "9/55, Arya Nagar",
+        "addr:postcode": "208012",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Ktc's Vedanta (A Hospital And Research Centre) Kanpur Ortho And Trauma Centre Pvt Ltd",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7020925911,
+      "lat": 26.4765274,
+      "lon": 80.2951455,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "117-N-65, Kaka Deo,OppositeDeoki Cinema",
+        "addr:postcode": "208025",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Suraj Medical and Diagnostics Pvt Ltd",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7020949628,
+      "lat": 26.4193612,
+      "lon": 80.3895941,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "491, Kazi Khera, Lal Bangla, Harjinder Nagar",
+        "addr:postcode": "208007",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Dey's Hospital",
+        "source": "OpenGovernmentData",
+        "website": "deyshospital.in"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7021039196,
+      "lat": 26.4694313,
+      "lon": 80.3202832,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "110/231-A/B, Jawahar Nagar",
+        "addr:postcode": "208012",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Prem Maternity Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7021097666,
+      "lat": 26.500529,
+      "lon": 80.2570769,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "C-15, New Azad Nagar, Kalyanpur",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Shyam Children and Maternity Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7021134663,
+      "lat": 26.5000165,
+      "lon": 80.3053232,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "2A/228,Azad Nagar",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Sulaxmi Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7021267994,
+      "lat": 26.3994503,
+      "lon": 80.3146715,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "A, 33/1, Awas Vikas Colony, Hanspuram, Naubasta",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Rajrani Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7022298807,
+      "lat": 26.4812162,
+      "lon": 80.3034604,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "G.S.V.M Medical College",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "L.P.S . Institute Of Cardilogy",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7022322511,
+      "lat": 26.4854512,
+      "lon": 80.325028,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "10/503 B Allenganj Tilak Nagar",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Abha Nursing Home Pvt Ltd",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7024789289,
+      "lat": 26.4152055,
+      "lon": 80.3902982,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "615 Safipur,Harjinder Nagar",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Awasthi's Nursing Home",
+        "operator": "awasthi jii",
+        "operator:type": "private",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025018109,
+      "lat": 26.5020967,
+      "lon": 80.2507339,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Panki Rd, Devkali Market",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Kanpur Trauma and Ortho. Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025046367,
+      "lat": 26.4240594,
+      "lon": 80.3202206,
+      "tags": {
+        "addr:city": "Kanpur",
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Kidwai Nagar Kidwai Nagar",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Madhulok Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025068991,
+      "lat": 26.4756865,
+      "lon": 80.3560156,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "15/201, Civil Lines Civil Lines",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Lala Amba Prasad Smarak Chikitsalaya",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025148897,
+      "lat": 26.4795518,
+      "lon": 80.3175304,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "#113/121A, Swaroop Nagar",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "check_date": "2026-07-28",
+        "emergency": "yes",
+        "name": "Madhuraj Multi Speciality Hospital",
+        "operator:type": "private",
+        "phone": "+91 78979 93161",
+        "source": "OpenGovernmentData",
+        "website": "https://madhuraj.org"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025215026,
+      "lat": 26.2938312,
+      "lon": 80.4829238,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Sarsaul",
+        "addr:postcode": "209402",
+        "addr:state": "Uttar Pradesh",
+        "healthcare": "centre",
+        "name": "CHC, Sarsaul",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025269444,
+      "lat": 26.4693047,
+      "lon": 80.3149804,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "119/22 - A Nasimabad,Gumti No.5",
+        "addr:postcode": "208012",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Jolly Nursing Home and Research Centre (P) Ltd",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025340457,
+      "lat": 26.4629904,
+      "lon": 80.3057024,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "121/625, Shastri Nagar, (Near Vijay Nagar Crossing)",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "C L Memorail Hospital and Maternity Home Pvt Ltd",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025481522,
+      "lat": 26.4819618,
+      "lon": 80.3172376,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "113 / 157, Swaroop Nagar",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "email": "suprabhadubey@rkdevi.com",
+        "name": "R K Devi Eye Research Institute",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "https://www.rkdevi.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025501353,
+      "lat": 26.4799462,
+      "lon": 80.3040625,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "117/17, Sarvodaya Nagar",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Bimal Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025610756,
+      "lat": 26.4796137,
+      "lon": 80.3437733,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Civil Lines 14/116 'C' - 1 Civil Lines",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "New Leelamani Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025765332,
+      "lat": 26.4602956,
+      "lon": 80.2594098,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "931/4 Kalpi Road Panki",
+        "addr:postcode": "208020",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Shri Baba Hospital and Trauma Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025968842,
+      "lat": 26.4396126,
+      "lon": 80.3244178,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "127/214, Barah Devi Chauraha Juhi",
+        "addr:postcode": "208014",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Santosh Hospital, Kanpur Nagar",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7026504632,
+      "lat": 26.413784,
+      "lon": 80.3150207,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "14A(Ii)-C, Baba Nagar, Naubasta, Near Chaturvedi Bulding",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Utkarsh Hospital and Maternity Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027159784,
+      "lat": 26.4289487,
+      "lon": 80.3065369,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Near Barra By Pass",
+        "addr:postcode": "208019",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Shanti Surgical Clinic and Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027572496,
+      "lat": 26.4381365,
+      "lon": 80.327277,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "30-E 'O' Block, Kidwai Nagar",
+        "addr:postcode": "208023",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Bhargava Medical And Trauma Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027605931,
+      "lat": 26.441433,
+      "lon": 80.3266427,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "133/190, Juhi Hamirpur Road, Near Baradevi",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "S D Hospital, Kanpur Nagar",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027605975,
+      "lat": 26.4252711,
+      "lon": 80.3092469,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "128,W-2 Block, Damodar Nagar",
+        "addr:postcode": "208023",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "The Orient Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027606285,
+      "lat": 26.4829828,
+      "lon": 80.313289,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "7/190 D-1, 2, 3, Swaroop Nagar,Khalasi Line, Old Sales Tax Road",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "The Gastro Liver Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027726616,
+      "lat": 26.4945687,
+      "lon": 80.2792176,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "13, Lekhanpur Road",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Shubh Netra Kendra",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027743598,
+      "lat": 26.4625053,
+      "lon": 80.243741,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "76-E Block, Panki,Kanpur,Near Railway Station",
+        "addr:postcode": "208020",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Mahaveer Hospital And Trauma Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027743613,
+      "lat": 26.4714566,
+      "lon": 80.2940364,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "117/H-2/28,Pandunagar",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "health_facility:type": "dispensary",
+        "healthcare": "centre",
+        "name": "CGHS Dispensary, Pandunagar",
+        "operator:type": "government",
+        "source": "OpenGovernmentData",
+        "website": "http://nb.bsf.gov.in/CGHS%20DIspenseries.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027783656,
+      "lat": 26.4824454,
+      "lon": 80.3145647,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "113/340, Swaroop Nagar ( Near Kanpur Vidya Mandir), Khalasi Line",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Sharma Nursing Home, Kanpur Nagar",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027822933,
+      "lat": 26.4758744,
+      "lon": 80.2943628,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "117/N/33, Avon Market, Kakadeo, Kanpur, Uttar Pradesh",
+        "addr:postcode": "208025",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "email": "helpline@globushospital.com",
+        "healthcare": "hospital",
+        "name": "Globus Hospital for Joint Replacement",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "https://www.globushospital.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027932245,
+      "lat": 26.4351094,
+      "lon": 80.3350957,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "128/46 Y Block Kidwai Nagar",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Sanya Surgical Clinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027932283,
+      "lat": 26.3958316,
+      "lon": 80.3241523,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "A9, Hanspuram, Hamirpur Road, Naubasta Bamba, Near Bamba Sabji Mandi",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Famity Hospital and Research Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7028089716,
+      "lat": 26.4453476,
+      "lon": 80.2900936,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "150, 157, Ratan Lal Nagar, Chikitsalaya Sampurna, Manavta Se Paripurna",
+        "addr:postcode": "208022",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Laxmi Devi Kishanchand Memorial Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7028096712,
+      "lat": 26.4921475,
+      "lon": 80.2837479,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "No. 10 A, Lakanpur, Gt Road, Near Palace Cross",
+        "addr:postcode": "208024",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Metro Hospital, Kanpur Nagar",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7028096752,
+      "lat": 26.4878566,
+      "lon": 80.3206587,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "112, 202, near Utkarsh Academy,Swaroop Nagar",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "email": "contact@mahendraeyeinstitute.com",
+        "name": "Khairabad Eye Hospital",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "www.mahendraeyeinstitute.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7028196929,
+      "lat": 26.4231234,
+      "lon": 80.3551532,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "105/568, Anand Bagh, Kanpur(Near Sangeet Cinema)",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Mother and Child Care Centre, Kanpur Nagar",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7028345701,
+      "lat": 26.5010511,
+      "lon": 80.2575342,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "C-46-50, Kalyanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Spm Hospital Research and Trauma Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7028347032,
+      "lat": 26.4727615,
+      "lon": 80.3232202,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "B R Stone Clinic, 111/456, Harsh Nagar",
+        "addr:postcode": "208012",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Kanpur Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7028737942,
+      "lat": 26.4142909,
+      "lon": 80.3936067,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "475, Vayu Vihar , Harjinder Nagar",
+        "addr:postcode": "208007",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Sugandha Maternity and Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7028968156,
+      "lat": 26.4805524,
+      "lon": 80.2997737,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "C- 35, Sarvodaya Nagar",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Angel Eyes Lasik Center",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7029200262,
+      "lat": 26.4493968,
+      "lon": 80.2986109,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "195, Lal Quarters (Opp Natraj Cinema), Govind Nagar",
+        "addr:postcode": "208006",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "D. T Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7029313876,
+      "lat": 26.4402574,
+      "lon": 80.3094497,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "127/ W-1/1/41, Saket Nagar",
+        "addr:postcode": "208012",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Dr. S.K Nigam Surgical and Laparoscopy Clinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7029338982,
+      "lat": 26.4728846,
+      "lon": 80.3205447,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "111/399, Ashok Nagar,(Harsh Nagar Main Road )",
+        "addr:postcode": "208012",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Mehrotra Ear , Nose, Throat Hospital and Research Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7029614607,
+      "lat": 26.4788118,
+      "lon": 80.3056209,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Association For The Prevention 0f Blindness, G.T.Road, Sarvodaya Nagar",
+        "addr:postcode": "208020",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "email": "jlrhospital@hotmail.com",
+        "healthcare": "hospital",
+        "name": "J.L.Rohatgi Hospital and Jawaharlal Rohatagi Smarak Netra Chikitsalaya",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "http://www.jlrohatgihospital.org/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7030449549,
+      "lat": 26.4919941,
+      "lon": 80.2473673,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "76A, Krishna Vihar, Panki Road, Kalyanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Saubhagya Hospital, Kanpur Nagar",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7030526529,
+      "lat": 26.4294214,
+      "lon": 80.301827,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "C 1/15, H.I.G. World Bank Colony Barra",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Raj Hospital, Kanpur Nagar",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7030526560,
+      "lat": 26.473014,
+      "lon": 80.3235877,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "111/456, Harsh Nagar",
+        "addr:postcode": "208012",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "B.R. Stone Clinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7030575129,
+      "lat": 26.4757531,
+      "lon": 80.3248114,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "171/A/5, Harsh Nagar",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Kanika Hospital Pvt Ltd",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7030846777,
+      "lat": 26.4857146,
+      "lon": 80.2759342,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "H. NO. 78 'O' Block, Keshavpuram Awas Vikas Colony, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "email": "info@prachetaclinic.com",
+        "healthcare": "clinic",
+        "name": "Pracheta Ayurvedic Clinic and Panchakarma Center",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "https://www.prachetaclinic.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7030904674,
+      "lat": 26.4795707,
+      "lon": 80.2935573,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "117/N/8, Kakadeo",
+        "addr:postcode": "208025",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "email": "info@kulwantihospitals.com",
+        "healthcare": "hospital",
+        "name": "Kulwanti Hospitals",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "https://www.kulwantihospitals.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7031006644,
+      "lat": 26.4828719,
+      "lon": 80.33714,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "14/5, Civil Lines, Gwaltoli, Opposite Victoria Mill",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Swaroops Surgical Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7031186353,
+      "lat": 26.4599666,
+      "lon": 80.247132,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Kalpi Road",
+        "addr:postcode": "208020",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Raja Ram Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7031435061,
+      "lat": 26.4352451,
+      "lon": 80.3177847,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "974, 14-1, Saket Nager, Near Kedwani Nagar,Thana",
+        "addr:postcode": "208014",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sushila General Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7033196402,
+      "lat": 26.4392169,
+      "lon": 80.2926692,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Double Road,Hig 1/3 Barra-06",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Satya Trauma and Maternity Center",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7033196407,
+      "lat": 26.4677746,
+      "lon": 80.3070136,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "(Managed By K R V Hoapital Pvt Ltd) 120/192(105) Lajpat Nagar",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Guru Teg Bhadur Charitable Hospital, Kanpur Nagar",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7034673913,
+      "lat": 26.4760088,
+      "lon": 80.3465098,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "15/45 (AandB) Civil Lines",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "health_facility:type": "dispensary",
+        "healthcare": "centre",
+        "name": "CGHS Dispensary, Civil Lines",
+        "operator:type": "government",
+        "source": "OpenGovernmentData",
+        "website": "http://nb.bsf.gov.in/CGHS%20DIspenseries.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7034694090,
+      "lat": 26.4104791,
+      "lon": 80.3783557,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "89, Gandhi Gram",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "health_facility:type": "dispensary",
+        "healthcare": "centre",
+        "name": "CGHS Dispensary, Gandhi Gram",
+        "operator:type": "government",
+        "source": "OpenGovernmentData",
+        "website": "http://nb.bsf.gov.in/CGHS%20DIspenseries.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7035003246,
+      "lat": 26.407704,
+      "lon": 80.3314365,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Bajrang Chourah, Yashoda Nagar",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "email": "hospitalsofkabeer@gmail.com",
+        "name": "Kabeer Hospital",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "https://www.kabeerhospital.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7035025468,
+      "lat": 26.4689307,
+      "lon": 80.3303629,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "88.593, Near Sisamau Post Office",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Prashant Nursing Home, Kanpur Nagar",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7035114997,
+      "lat": 26.4796845,
+      "lon": 80.3224813,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "9/60, Arya Nagar",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "email": "chandnihospital@gmail.com",
+        "name": "Chandni Hospital",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "https://www.chandnihospital.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7035164726,
+      "lat": 26.4201982,
+      "lon": 80.328964,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Kidwai Nagar,kapur",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Shree Ram Nursing Home Pvt Ltd",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7035329343,
+      "lat": 26.4304314,
+      "lon": 80.2998844,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "D-25 & 30, Barra Bye Pass Road, Barra World Bank",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Priya Hospital, Kanpur Nagar",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7035452782,
+      "lat": 26.4957485,
+      "lon": 80.2880752,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "29-A, Garderianpurwa, Zoo Road,Vikas Nagar",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "R.P. Medical Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7035491603,
+      "lat": 26.4665567,
+      "lon": 80.3367707,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "88/455, Humayun Bagh",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Manama Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7035713912,
+      "lat": 26.4633734,
+      "lon": 80.2436337,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "94-E, Panki, Near Panki Police Station",
+        "addr:postcode": "208020",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "email": "mail@bmchospital.in",
+        "healthcare": "hospital",
+        "name": "Brij Medical Centre",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "https://bmchospital.in/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7036094644,
+      "lat": 26.4095507,
+      "lon": 80.3285672,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "S-123, Yashoda Nagar",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Annapurna Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7037362571,
+      "lat": 26.4810191,
+      "lon": 80.3075287,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "National Highway 91, Swaroop Nagar",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "G.S.V.M. Medical College",
+        "source": "OpenGovernmentData;local knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7037707478,
+      "lat": 26.4478043,
+      "lon": 80.303913,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "117/52, Sarvodaya Nagar,Near Bhoot Nath Mandhir",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr. Jawaharlal Rohatgi Smarak Netra Chikitsalaya",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7037751998,
+      "lat": 26.4230462,
+      "lon": 80.3882737,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "OppositeThana Chakeri, Lal Bangla",
+        "addr:postcode": "208007",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "email": "info@saralnursinghome.com",
+        "name": "Saral Nursing Home",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "www.saralnursinghome.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7037994532,
+      "lat": 26.4795045,
+      "lon": 80.314271,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "113/58 B, Swaroop Nagar",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Dr Lalchandani E N T and Laser Center",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7038310632,
+      "lat": 26.4706637,
+      "lon": 80.3196408,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "110/31, R.K.Nagar",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "health_facility:type": "dispensary",
+        "healthcare": "centre",
+        "name": "CGHS Dispensary, R.K.Nagar",
+        "operator:type": "government",
+        "source": "OpenGovernmentData",
+        "website": "http://nb.bsf.gov.in/CGHS%20DIspenseries.pdf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7038714304,
+      "lat": 26.4805512,
+      "lon": 80.3372837,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "14/138, Chunni Ganj",
+        "addr:postcode": "208020",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "email": "contact@excelhospitals.in",
+        "name": "Excel Hospital",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "www.excelhospitals.in"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7039962697,
+      "lat": 26.4840275,
+      "lon": 80.2497008,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "117/P-1/1040, 120 Feet Road, Near Namak Factory Xing, Kakadeo",
+        "addr:postcode": "208025",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Apex Hospital and Research Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7039962989,
+      "lat": 26.4792296,
+      "lon": 80.3140309,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "113/57, Mall Rd, Next to Allahabad Bank, Opposite Motijheel, Swaroop Nagar",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Eye-Q Super Speciality Eye Hospitals",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "https://eyeqindia.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7157043232,
+      "lat": 26.3042681,
+      "lon": 80.3153157,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Majhawan -1, Majhawan -1 PHC",
+        "addr:postcode": "209214",
+        "addr:state": "Uttar Pradesh",
+        "addr:subdistrict": "Kanpur",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "Primary Health Center Majhawan",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7164793661,
+      "lat": 26.4656652,
+      "lon": 80.3583947,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "UPHC KPM Hospitals, Birahana Road Kanpur",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "addr:subdistrict": "Kanpur",
+        "description": "Urban Health Posts",
+        "healthcare": "centre",
+        "name": "KPM Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7168013271,
+      "lat": 26.4496487,
+      "lon": 80.3088891,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "UPHC Jageswar Hospital Govind Nagar Kanpur",
+        "addr:postcode": "208006",
+        "addr:state": "Uttar Pradesh",
+        "addr:subdistrict": "Kanpur",
+        "description": "Urban Health Posts",
+        "healthcare": "centre",
+        "name": "Jageshwar Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7169962228,
+      "lat": 26.3183178,
+      "lon": 80.2732332,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:state": "Uttar Pradesh",
+        "addr:subdistrict": "Kanpur",
+        "description": "Community Health Centre",
+        "healthcare": "centre",
+        "name": "CHC,Bidhnu",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7184011469,
+      "lat": 26.4144909,
+      "lon": 80.3815126,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "NEAR CMO OFFICE, G T ROAD, G.T. ROAD, KASHIRAM HOSPITAL",
+        "addr:postcode": "208007",
+        "addr:state": "Uttar Pradesh",
+        "addr:subdistrict": "Kanpur",
+        "amenity": "hospital",
+        "description": "District Hospital",
+        "name": "MANYAWAR KASHIRAM HOSPITAL",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7184837507,
+      "lat": 26.4213129,
+      "lon": 80.3920779,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Smt. Balwant kaur Anand State Elopatic Hospitals and UHPC Harjandra Nagar Kanpur 208007, Smt. Balwant kaur Anand State Elopatic Hospitals and UHPC Harjandra Nagar Kanpur",
+        "addr:postcode": "208007",
+        "addr:state": "Uttar Pradesh",
+        "addr:subdistrict": "Kanpur",
+        "amenity": "hospital",
+        "name": "Government hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7187781217,
+      "lat": 26.3041816,
+      "lon": 80.2346013,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Kathara , Kathara - 1, Kathara - 1 phc",
+        "addr:postcode": "209214",
+        "addr:state": "Uttar Pradesh",
+        "addr:subdistrict": "Kanpur",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "PHC,Kathara - 1",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7187945518,
+      "lat": 26.4727543,
+      "lon": 80.3489359,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "OPP. HOTEL LANDMARK, BADA CHURAHA, UHM HOSPITAL",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "addr:subdistrict": "Kanpur",
+        "amenity": "hospital",
+        "description": "District Hospital",
+        "name": "UHM MALE HOSPITAL",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7187945657,
+      "lat": 26.442366,
+      "lon": 80.3400142,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "132/432 B.N. Bhalla Hospital Babupurwa Kanpur Nagar",
+        "addr:postcode": "208023",
+        "addr:state": "Uttar Pradesh",
+        "addr:subdistrict": "Kanpur",
+        "description": "Urban Health Posts",
+        "healthcare": "centre",
+        "name": "BLBhalla Hospital Babupur",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7188330852,
+      "lat": 26.4593477,
+      "lon": 80.3439979,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "UPHC Chacha Nehru Hospitals 85/42 Cooparganj Kanpur",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "addr:subdistrict": "Kanpur",
+        "description": "Urban Health Posts",
+        "healthcare": "centre",
+        "name": "Chacha Nehru Hospital Koparganj",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7188331110,
+      "lat": 26.4476386,
+      "lon": 80.1934268,
+      "tags": {
+        "addr:block": "Kalyanpur",
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "BHAUTI PHC",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "addr:subdistrict": "Kanpur",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "Primary Health Center Bhauti",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7190751874,
+      "lat": 26.4982894,
+      "lon": 80.2381258,
+      "tags": {
+        "addr:block": "Kalyanpur",
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "NEAR KALYANPUR RLY STATION, KALYANPUR, KALYANPUR HOSPITAL",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "addr:subdistrict": "Kanpur",
+        "description": "Community Health Centre",
+        "healthcare": "centre",
+        "name": "KALYANPUR CHC",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7192974620,
+      "lat": 26.4296597,
+      "lon": 80.1857623,
+      "tags": {
+        "addr:block": "Kalyanpur",
+        "addr:district": "Kanpur Nagar",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "addr:subdistrict": "Kanpur",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "PHC SACHENDI",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7200970114,
+      "lat": 26.4403367,
+      "lon": 80.3403676,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "UPHC Babupurwa 130/571 Murga Market bakar Ganj Babupurwa",
+        "addr:postcode": "208023",
+        "addr:state": "Uttar Pradesh",
+        "addr:subdistrict": "Kanpur",
+        "description": "Urban Health Posts",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Babupurwa",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7203302410,
+      "lat": 26.514778,
+      "lon": 80.2553462,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Kalyanpur Purani, Patel Vihar Bairi Bithoor Road",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "addr:subdistrict": "Kanpur",
+        "description": "Urban Health Posts",
+        "healthcare": "centre",
+        "name": "NPHC Kalyanpur Purani",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7205453355,
+      "lat": 26.3317576,
+      "lon": 80.4595207,
+      "tags": {
+        "addr:block": "Sersoul",
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "BEHIND MAHARAJPUR POLICE STATION, Hathipur",
+        "addr:postcode": "209402",
+        "addr:state": "Uttar Pradesh",
+        "addr:subdistrict": "Kanpur",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "Hathipur",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643185,
+      "lat": 26.4348052,
+      "lon": 80.3015697,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Barra 2, Barra World Bank, Barra, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ganesh Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643186,
+      "lat": 26.41613,
+      "lon": 80.2969922,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Subham Complex, Main Road, Jarauli Phase 1, Karrahi, Damodar Nagar, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ram Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643187,
+      "lat": 26.4211347,
+      "lon": 80.3180405,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Vasant Vihar, Naubasta, Kanpur",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Dhanvantri Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643188,
+      "lat": 26.4809198,
+      "lon": 80.2459457,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Jvs Tower, Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Galaxy Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643189,
+      "lat": 26.4965306,
+      "lon": 80.2535283,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Aadarsh Street, Keshavpuram, Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Narayan Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643190,
+      "lat": 26.446065,
+      "lon": 80.292013,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "High Income Group, Ratan Lal Nagar, Kanpur",
+        "addr:postcode": "208022",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Reenadeep Woman & Child Care Centre",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643191,
+      "lat": 26.4520246,
+      "lon": 80.3068255,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Govind Nagar Road, N Block, B Block, Govind Nagar, Kanpur",
+        "addr:postcode": "208006",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sai Eye Hospital, Govind Nagar",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643192,
+      "lat": 26.4235699,
+      "lon": 80.3201424,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Y Block, Kidwai Nagar, Kanpur",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Royal Children's Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643193,
+      "lat": 26.4789036,
+      "lon": 80.304545,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Sarvodaya Nagar, Near Rto Office, Adjacent To Baba Bhootnath Ashram, Kanpur",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Mahendru Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643194,
+      "lat": 26.4908616,
+      "lon": 80.2508829,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Kailash Vihar, Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Abhinav Nursing Home Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643195,
+      "lat": 26.4643404,
+      "lon": 80.3024695,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Shastri Nagar, Post Office Road, Chain Factory Chauraha, Kanpur",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Asg Eye Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643196,
+      "lat": 26.4292042,
+      "lon": 80.3021013,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Vishwa Bank Colony, Barra World Bank, Barra, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Chandra Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643197,
+      "lat": 26.467618,
+      "lon": 80.2487713,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Panki Thana Road, Near Sbi, Shahpur, Panki, Kanpur",
+        "addr:postcode": "208020",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Arogya Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643198,
+      "lat": 26.490033,
+      "lon": 80.246573,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Panki Road, Awas Vikas Ambedkar Puram, Kharanja, Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Tirupati Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643199,
+      "lat": 26.4363234,
+      "lon": 80.3039944,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Barra Main Road, Barra World Bank, Barra, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Drishti Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643200,
+      "lat": 26.4420488,
+      "lon": 80.2977356,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Barra World Bank, Barra, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Kabira Hospital",
+        "source": "Local Knowledge;local knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643201,
+      "lat": 26.4412092,
+      "lon": 80.2931634,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Neemeshwar Mahamandir Society, Barra World Bank, Barra, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Shraddha Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643202,
+      "lat": 26.4082916,
+      "lon": 80.3226006,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Machhariya Road, Macharia, Naubasta, Kanpur",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Raunak Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643203,
+      "lat": 26.425111,
+      "lon": 80.3263608,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Kidwai Nagar, Kanpur",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "ESI Hospital, Kanpur",
+        "operator": "Employees' State Insurance",
+        "operator:short": "ESI",
+        "operator:type": "public",
+        "operator:wikidata": "Q3595726",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643204,
+      "lat": 26.4226298,
+      "lon": 80.302848,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Karrahi Road, Karrhi, Barra World Bank, Damodar Nagar, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Mandakini Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643205,
+      "lat": 26.4762302,
+      "lon": 80.2868425,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Kalyanpur - Vijay Nagar Road, Navin Nagar, Kakadeo, Kanpur",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Swaraj Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643206,
+      "lat": 26.428073,
+      "lon": 80.3208681,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Hamirpur Road, K Block, Kidwai Nagar, Kanpur",
+        "addr:postcode": "208014",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Amogh Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643207,
+      "lat": 26.4407734,
+      "lon": 80.29936,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Barra-II Main Road, Barra World Bank, Barra, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Aashvi Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643208,
+      "lat": 26.4341246,
+      "lon": 80.3016336,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Subji Mandi Road, Barra 2, Near Barra World Bank, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Jeewan Jyoti Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643209,
+      "lat": 26.4779926,
+      "lon": 80.244155,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Panki, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Samarpan Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643210,
+      "lat": 26.4844728,
+      "lon": 80.2508067,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Panki Road, Awas Vikas Ambedkar Puram, Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Apex Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643212,
+      "lat": 26.4840826,
+      "lon": 80.2446146,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "H2O Life Care Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643213,
+      "lat": 26.396746,
+      "lon": 80.323418,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Water Park Road Awas Vikasnaubasta, Hanspuram, Naubasta, Kanpur",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Jagrati Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643214,
+      "lat": 26.496557,
+      "lon": 80.2436952,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "New Shivli Road, Gautam Vihar, Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Kanha Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643215,
+      "lat": 26.4395556,
+      "lon": 80.3108157,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Dr.Ram Manohar Lohia Pg College Campus, Kalyanpur, Kanpur",
+        "addr:postcode": "208006",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Bmg Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643216,
+      "lat": 26.4354633,
+      "lon": 80.2874106,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Near Kargil Fuel Pump, Kanpur - Jhansi Highway, Barra 8, Barra, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Shri Jairam Hospital & Trauma Centre",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643217,
+      "lat": 26.4793556,
+      "lon": 80.3160697,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Swaroop Nagar, Opposite Motijheel, Kanpur",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Regency Renal Sciences Centre",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643218,
+      "lat": 26.4947458,
+      "lon": 80.2547548,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Keshav Puram Bagia Crossing, Indira Nagar Road, Awas Vikas, Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Maa Jwala Hospital and Trauma Centre",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643219,
+      "lat": 26.4927666,
+      "lon": 80.2527644,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Keshavpuram, Kailash Vihar, Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ansh Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643220,
+      "lat": 26.4939082,
+      "lon": 80.2490212,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Panki Road, Awas Vikas, Kharanja, Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Shiv Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643221,
+      "lat": 26.4848634,
+      "lon": 80.2562763,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Awas Vikas Ambedkar Puram, Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sis Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643222,
+      "lat": 26.4980692,
+      "lon": 80.2405193,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "New Shivali Road, Near Mahila Hotel, Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Shaurya Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643223,
+      "lat": 26.4655444,
+      "lon": 80.2619627,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Armapur Estate, Kanpur",
+        "addr:postcode": "208022",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ofc Hospital Armapur",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643224,
+      "lat": 26.4380686,
+      "lon": 80.2714112,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Gujaini Bypass Road, Ambedkar Nagar, Gujaini, Kanpur",
+        "addr:postcode": "208022",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Maa Vindhyeshwari Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643225,
+      "lat": 26.471595,
+      "lon": 80.242583,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Panki Road, Panki, Kanpur",
+        "addr:postcode": "208020",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Merigold Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643226,
+      "lat": 26.4966226,
+      "lon": 80.2529902,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Keshavpuram, Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Krishna Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643227,
+      "lat": 26.4668348,
+      "lon": 80.3065835,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Laxmi Ratan Colony, Lajpat Nagar, Shastri Nagar, Kanpur",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Guru Nanak Hospital",
+        "name:etymology:wikidata": "Q83322",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643228,
+      "lat": 26.435452,
+      "lon": 80.3089165,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Barra Bypass Road, Parag Milk Dairy, Juhi Kalan, Saket Nagar, Kanpur",
+        "addr:postcode": "208014",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ppm Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643229,
+      "lat": 26.4271922,
+      "lon": 80.3350672,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Kidwainagar Road, Babu Purva Colony, Kidwai Nagar, Kanpur",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "New Angel Hospital & Research Centre",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643230,
+      "lat": 26.473978,
+      "lon": 80.293236,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "L-Block, Kakadeo Between Neercheer Chauraha & Double Pulia, Kanpur",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "The Panacea Hospital, Kanpur",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643231,
+      "lat": 26.4506626,
+      "lon": 80.3063278,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Govind Nagar, Kanpur",
+        "addr:postcode": "208006",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sagh Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643232,
+      "lat": 26.4151589,
+      "lon": 80.319435,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Ghari Purva, Kidwai Nagar, Kanpur",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Anuradha Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643233,
+      "lat": 26.4811998,
+      "lon": 80.3436045,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Opposite Chamber Of Commerce, Green Park Civil Lines, Green Park, Permat, Kanpur",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "McRobert Memorial Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643234,
+      "lat": 26.4486148,
+      "lon": 80.3090486,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Govind Nagar Road, Nand Lal Chauraha, Govind Nagar, Kanpur",
+        "addr:postcode": "208006",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Regency Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643235,
+      "lat": 26.4298594,
+      "lon": 80.2898738,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Varun Vihar Road,Rooma Road, F Block, Hal Market, Barra, Kanpur",
+        "addr:postcode": "208007",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ma Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643236,
+      "lat": 26.4820398,
+      "lon": 80.30321,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Rawatpur, Near Gol Chauraha, Sarvodaya Nagar, Kanpur",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Dr. Murari Lal Chest Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643237,
+      "lat": 26.436185,
+      "lon": 80.2730833,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Ambedkar Nagar, Gujaini Gaon, Ravidas Puram, Kanpur",
+        "addr:postcode": "208022",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Nostrum Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643238,
+      "lat": 26.424901,
+      "lon": 80.303751,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Shastri Nagar, Barra World Bank, Barra, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "SPM Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643239,
+      "lat": 26.4647984,
+      "lon": 80.3060965,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Ranjeet Nagar, Shastri Nagar, Kanpur",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "ESI Hospital",
+        "operator": "Employees' State Insurance",
+        "operator:short": "ESI",
+        "operator:type": "public",
+        "operator:wikidata": "Q3595726",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643240,
+      "lat": 26.413303,
+      "lon": 80.2988164,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Karrahi Main Road ,Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "South City Hospital & Trauma Centre",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643241,
+      "lat": 26.3970138,
+      "lon": 80.3286391,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Awas Vikas Road, Hanspuram, Naubasta, Kanpur",
+        "addr:postcode": "208023",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Shifa Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643242,
+      "lat": 26.4960542,
+      "lon": 80.2521237,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Keshavpuram, Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Vatsalya Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643243,
+      "lat": 26.3929574,
+      "lon": 80.3171224,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Hanspuram, Naubasta, Kanpur",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ramraj Hospital and Trauma Centre",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643244,
+      "lat": 26.4405956,
+      "lon": 80.2812601,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Yadav Market, Near Gujaini Police Chowki, Ratan Lal Nagar, Gujaini, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Indian Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643246,
+      "lat": 26.4782262,
+      "lon": 80.3486214,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Green Park, Civil Lines, Kanpur",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Amba Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643247,
+      "lat": 26.4334214,
+      "lon": 80.3145196,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Juhi Kalan, Saket Nagar, Kanpur",
+        "addr:postcode": "208014",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Angel Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643248,
+      "lat": 26.3881898,
+      "lon": 80.3095276,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Singhbihar Road, Naubasta, Kanpur",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Mannat Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643249,
+      "lat": 26.4345552,
+      "lon": 80.3027312,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Barra Main Road, Sabji Mandi, Bypass Chauraha, Barra World Bank, Barra, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Mansrovar Medical Centre Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643250,
+      "lat": 26.432604,
+      "lon": 80.297997,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Hig, Barra World Bank, Barra, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Khushi Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643251,
+      "lat": 26.4294583,
+      "lon": 80.3300111,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Kidwai Nagar, Kanpur",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Emerald Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643252,
+      "lat": 26.4434516,
+      "lon": 80.2864849,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Neemeshwar Mahamandir Society, Ratan Lal Nagar, Kanpur",
+        "addr:postcode": "208022",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "City Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643253,
+      "lat": 26.4423466,
+      "lon": 80.2938076,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Barra 3 Road, Near Shastri Chowk, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "South Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643254,
+      "lat": 26.3943803,
+      "lon": 80.3128923,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Awas Vikas Road, Hamirpur Road, Hanspuram, Kanpur",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "S. S. Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643255,
+      "lat": 26.440292,
+      "lon": 80.2796814,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Gujaini, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Chandra Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643256,
+      "lat": 26.4842178,
+      "lon": 80.256,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Ambedaker Puram, Awas Vikas, No .3, Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sis Hospital & Research Centre",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643257,
+      "lat": 26.412936,
+      "lon": 80.3246691,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Pashupati Nagar, Yashoda Nagar, Kanpur",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Shanti Mission Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643258,
+      "lat": 26.4412496,
+      "lon": 80.3208933,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Juhi - 2, Vinoba Nagar, Kanpur",
+        "addr:postcode": "208014",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Vimal Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643259,
+      "lat": 26.4637792,
+      "lon": 80.2966156,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Fazalganj Industrial Estate, Fazalganj, Shastri Nagar, Kanpur",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "C L Memorial Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643260,
+      "lat": 26.4041953,
+      "lon": 80.3033404,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "New Basti Arra, Naubasta, Kanpur",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Jaigurudev Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643262,
+      "lat": 26.4633274,
+      "lon": 80.2435715,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Panki Station Road, Panki Power House, Panki, Kanpur",
+        "addr:postcode": "208020",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Shivansh Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643263,
+      "lat": 26.4382968,
+      "lon": 80.3333814,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Naya Purwa, Marble Market, Kidwai Nagar, Kanpur",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Gaytri Nursing Home",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643264,
+      "lat": 26.4949552,
+      "lon": 80.2495592,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Panki Road, Avas Vikar 1st, Near Oriental Bank, Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Pulse Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643265,
+      "lat": 26.411717,
+      "lon": 80.332896,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Shankaracharya Nagar, Deoki Nagar, Yashoda Nagar, Kanpur",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "J K Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643266,
+      "lat": 26.3939435,
+      "lon": 80.3118793,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Naubasta, Kanpur",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sahyog Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643267,
+      "lat": 26.485006,
+      "lon": 80.2489416,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Awas Vikas Ambedkar Puram, Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sunrise Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643268,
+      "lat": 26.429673,
+      "lon": 80.3012719,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Barra Bypass Road, Vishwa Bank Colony, Barra World Bank, Barra, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ganga Devi Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643269,
+      "lat": 26.4731026,
+      "lon": 80.2959961,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Esplanade Road, A.S.I Hospital, Near Gurudwara, Model Town, Pandu Nagar, Kanpur",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Bima Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643270,
+      "lat": 26.4298823,
+      "lon": 80.2901908,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Barra 8 Road, B Block, Barra World Bank, Barra, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Bliss Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643271,
+      "lat": 26.388799,
+      "lon": 80.31303,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Hanshpuram Naubasat, Kanpur",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Uttam Hospital and Trauma Centre",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643273,
+      "lat": 26.4373156,
+      "lon": 80.2826888,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Neemeshwar Mahamandir Society, Ratan Lal Nagar, Kanpur",
+        "addr:postcode": "208022",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "New City Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643274,
+      "lat": 26.4826868,
+      "lon": 80.2811825,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Ranapratap Nagar, Rajivpuram, Kanpur",
+        "addr:postcode": "208019",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Chanda Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643275,
+      "lat": 26.489764,
+      "lon": 80.265679,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Awas Vikas, Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Saine Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643276,
+      "lat": 26.4753348,
+      "lon": 80.2860444,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Vijay Nagar, Kanpur Road, P Block, Navin Nagar, Kakadeo, Kanpur",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Dr. Ram Shankar Smarak Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643277,
+      "lat": 26.3902964,
+      "lon": 80.3116336,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Hamirpur Road, Opp. Mandi Samithi Main Gate, Hanspuram, Naubasta, Kanpur",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Krishna Hospital, Kanpur",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643278,
+      "lat": 26.4622903,
+      "lon": 80.244649,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Panki Road, Shahpur, Panki, Kanpur",
+        "addr:postcode": "208020",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Merrygold Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643279,
+      "lat": 26.4758309,
+      "lon": 80.3005286,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Model Town, Sarvodaya Nagar, Kanpur",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "E S I Hospital",
+        "operator": "Employees' State Insurance",
+        "operator:short": "ESI",
+        "operator:type": "public",
+        "operator:wikidata": "Q3595726",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643280,
+      "lat": 26.4773044,
+      "lon": 80.2725991,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Shaneshwar Mandir Chauraha, Near Petrol Pump, Rawat Pur, Kanpur",
+        "addr:postcode": "208019",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Shrey Hospital & Trauma Centre",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643281,
+      "lat": 26.4164054,
+      "lon": 80.3281649,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Kidwai Nagar, Bypass Road, Dhansinghpur, Kanpur",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Swastik Surgical and Maternity Centre",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643282,
+      "lat": 26.4742698,
+      "lon": 80.2837909,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "M Block, Kakadeo, Kanpur",
+        "addr:postcode": "208019",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Delight Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643283,
+      "lat": 26.3998309,
+      "lon": 80.3146522,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Hanspuram, Naubasta, Kanpur",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Satya Eye Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643284,
+      "lat": 26.3948501,
+      "lon": 80.3131154,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Awas Vikas, Naubasta, Kanpur",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "The Expert Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643285,
+      "lat": 26.4512764,
+      "lon": 80.3004194,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Opposite Ram Leela Ground, Govind Nagar, Kanpur",
+        "addr:postcode": "208006",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Hari Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643286,
+      "lat": 26.4832658,
+      "lon": 80.2875474,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Sharda Nagar Road, Near Chhapera Pulia, Sharda Nagar, Kanpur",
+        "addr:postcode": "208025",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Anurag Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643287,
+      "lat": 26.3972276,
+      "lon": 80.3146814,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Awas Vikas Road, Hanspuram, Naubasta, Kanpur",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Anil Memorial Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643288,
+      "lat": 26.4298416,
+      "lon": 80.2921882,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Barra, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sanjeevani Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643289,
+      "lat": 26.4723152,
+      "lon": 80.3505315,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Meston Road, Shiwala, Parade, Kanpur",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Ursala Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643290,
+      "lat": 26.4363952,
+      "lon": 80.2863142,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Kanpur - Jhansi Highway, Barra 7, Sector - A, Barra World Bank, Barra, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Parivar Kalyan Seva Sanstha Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643291,
+      "lat": 26.418948,
+      "lon": 80.3133719,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Vasant Vihar, Naubasta, Kanpur",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "R.U. Charitable Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643292,
+      "lat": 26.4313268,
+      "lon": 80.2969058,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Barra World Bank, Barra, Kanpur",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Seva Chandra Prabha Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643293,
+      "lat": 26.4883816,
+      "lon": 80.246312,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Kalyanpur, Kanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sakshi Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7506643294,
+      "lat": 26.414795,
+      "lon": 80.3005119,
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Naubasta Road, Jarauli Phase 1, Ramaipur, Naubasta, Kanpur",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Udai Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7666557114,
+      "lat": 26.4753148,
+      "lon": 80.2860992,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7846326980,
+      "lat": 26.4767315,
+      "lon": 80.3282922,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Benajhawar",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Benajhawar",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7846371042,
+      "lat": 26.4631777,
+      "lon": 80.3207566,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Darshanpurwa",
+        "addr:postcode": "208003",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Darshanpurwa",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7846373487,
+      "lat": 26.4192939,
+      "lon": 80.3222371,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Dhansinghpur",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Dhansinghpur",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7848151284,
+      "lat": 26.4386336,
+      "lon": 80.3171262,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Juhi Lal Colony",
+        "addr:postcode": "208014",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Juhi Lal Colony",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7848155132,
+      "lat": 26.4493773,
+      "lon": 80.3573486,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Faithfulganj",
+        "addr:postcode": "208004",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Faithfulganj",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7848211317,
+      "lat": 26.4851037,
+      "lon": 80.2622174,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Maswanpur",
+        "addr:postcode": "208017",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Maswanpur",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7848339799,
+      "lat": 26.4722201,
+      "lon": 80.3241388,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Nehru Nagar",
+        "addr:postcode": "208012",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Nehru Nagar",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7848357933,
+      "lat": 26.4336407,
+      "lon": 80.3534923,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Sujatganj",
+        "addr:postcode": "208013",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Sujatganj",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7848368667,
+      "lat": 26.4280264,
+      "lon": 80.3155678,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Usmanpur",
+        "addr:postcode": "208014",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Usmanpur",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7848401755,
+      "lat": 26.4641033,
+      "lon": 80.2892594,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Dhobhihat",
+        "addr:postcode": "208005",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Dhobhighat",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7848420732,
+      "lat": 26.421675,
+      "lon": 80.2903927,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Jarouli",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Jarouli",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7848432598,
+      "lat": 26.5052853,
+      "lon": 80.3003101,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Khyora",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Khyora",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7848541167,
+      "lat": 26.4871712,
+      "lon": 80.3307331,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Gwaltoli",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Gwaltoli",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7848587655,
+      "lat": 26.4625552,
+      "lon": 80.3296417,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "raipurwa",
+        "addr:postcode": "208003",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Raipurwa",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7848616090,
+      "lat": 26.456932,
+      "lon": 80.3279892,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Anwar Ganj",
+        "addr:postcode": "208003",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Anwar Ganj",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7848661611,
+      "lat": 26.4400269,
+      "lon": 80.2826987,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Gujaini",
+        "addr:postcode": "208022",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Gujaini",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7849604040,
+      "lat": 26.4264147,
+      "lon": 80.3305158,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Kidwai Nagar",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Kidwai Nagar",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7849606935,
+      "lat": 26.4957155,
+      "lon": 80.3112709,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "nawabganj",
+        "addr:postcode": "208002",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Nawabganj",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7849739600,
+      "lat": 26.469465,
+      "lon": 80.3366038,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Humayunbagh",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Humayunbagh",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7849773468,
+      "lat": 26.3974737,
+      "lon": 80.3393369,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Gangapur",
+        "addr:postcode": "208011",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Gangapur",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7849775475,
+      "lat": 26.4280624,
+      "lon": 80.3002793,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Barra",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Barra",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7849826735,
+      "lat": 26.4348272,
+      "lon": 80.2992547,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Jaiprakash Nagar",
+        "addr:postcode": "208027",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Jaiprakash Nagar",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7849852246,
+      "lat": 26.4305568,
+      "lon": 80.4008929,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Jajmau",
+        "addr:postcode": "208007",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Jajmau",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7849919088,
+      "lat": 26.4179908,
+      "lon": 80.3141369,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Naubasta",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Naubasta",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7849945691,
+      "lat": 26.4677038,
+      "lon": 80.330151,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Premnagar",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Premnagar",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7851764035,
+      "lat": 26.476483,
+      "lon": 80.2812597,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Rawatpur Gaon",
+        "addr:postcode": "208019",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Rawatpur Gaon",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7851790189,
+      "lat": 26.385658,
+      "lon": 80.3798497,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Sajari",
+        "addr:postcode": "208015",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Sajari",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7851807916,
+      "lat": 26.4698179,
+      "lon": 80.3278577,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Sisamau",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Sisamau",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7882558877,
+      "lat": 26.2684587,
+      "lon": 80.4014334,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Palhepur",
+        "addr:postcode": "209401",
+        "addr:state": "Uttar Pradesh",
+        "description": "SubCentre",
+        "healthcare": "centre",
+        "name": "SubCentre, Palhepur",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7979577053,
+      "lat": 26.3406806,
+      "lon": 80.4273878,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Subhauli",
+        "addr:postcode": "209402",
+        "addr:state": "Uttar Pradesh",
+        "description": "SubCentre",
+        "healthcare": "centre",
+        "name": "SubCentre, Subhauli",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8002927968,
+      "lat": 26.3770419,
+      "lon": 80.2976252,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Senpaschim Para",
+        "addr:postcode": "208021",
+        "addr:state": "Uttar Pradesh",
+        "description": "SubCentre",
+        "healthcare": "centre",
+        "name": "SubCentre, Senpaschim Para",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8008852002,
+      "lat": 26.2641509,
+      "lon": 80.4656683,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Hathigaon",
+        "addr:postcode": "209402",
+        "addr:state": "Uttar Pradesh",
+        "description": "SubCentre",
+        "healthcare": "centre",
+        "name": "SubCentre, Hathigaon",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8009775251,
+      "lat": 26.4654371,
+      "lon": 80.2288494,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Panki",
+        "addr:postcode": "208020",
+        "addr:state": "Uttar Pradesh",
+        "description": "SubCentre",
+        "healthcare": "centre",
+        "name": "SubCentre, Panki",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8061732147,
+      "lat": 26.2354797,
+      "lon": 80.4310222,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Narwal",
+        "addr:postcode": "209401",
+        "addr:state": "Uttar Pradesh",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "Primary Health Centre, Narwal",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8062333593,
+      "lat": 26.4103254,
+      "lon": 80.2131236,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Sona",
+        "addr:postcode": "208020",
+        "addr:state": "Uttar Pradesh",
+        "description": "SubCentre",
+        "healthcare": "centre",
+        "name": "SubCentre, Sona",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8067683355,
+      "lat": 26.3016352,
+      "lon": 80.449107,
+      "tags": {
+        "addr:district": "Kanpur Nagar",
+        "addr:full": "Phuphuwarsuithok",
+        "addr:postcode": "209401",
+        "addr:state": "Uttar Pradesh",
+        "description": "SubCentre",
+        "healthcare": "centre",
+        "name": "SubCentre, Phuphuwarsuithok",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9961469617,
+      "lat": 26.5493938,
+      "lon": 80.2590829,
+      "tags": {
+        "amenity": "hospital",
+        "name:en": "Paras Yash kothari memorial hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10537331488,
+      "lat": 26.5050752,
+      "lon": 80.2332455,
+      "tags": {
+        "addr:city": "Kanpur",
+        "addr:postcode": "208016",
+        "amenity": "pharmacy",
+        "brand": "Tata 1MG",
+        "brand:wikidata": "Q62562612",
+        "check_date": "2026-05-31",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Tata 1MG Pharmacy",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10921507966,
+      "lat": 26.4802958,
+      "lon": 80.2376196,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general",
+        "name": "UPRVUNL Dispensary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10959672148,
+      "lat": 26.4236203,
+      "lon": 80.3201758,
+      "tags": {
+        "addr:city": "Kanpur",
+        "addr:postcode": "209206",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Good Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10959672190,
+      "lat": 26.4217223,
+      "lon": 80.3194895,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "New Shivraj Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11690461082,
+      "lat": 26.464995,
+      "lon": 80.3059435,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "mariampur hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13645862471,
+      "lat": 26.5117507,
+      "lon": 80.2640495,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sushrut Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13654148617,
+      "lat": 26.4954425,
+      "lon": 80.2870887,
+      "tags": {
+        "addr:floor": "G",
+        "amenity": "pharmacy",
+        "check_date": "2026-03-16",
+        "healthcare": "pharmacy",
+        "level": "0",
+        "name": "Baba Bhuteswar Medical Store",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13654148622,
+      "lat": 26.4934148,
+      "lon": 80.2865408,
+      "tags": {
+        "addr:floor": "G",
+        "amenity": "pharmacy",
+        "check_date": "2026-03-16",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "level": "0",
+        "name": "Kohli Chemist",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13654148623,
+      "lat": 26.493372,
+      "lon": 80.286908,
+      "tags": {
+        "addr:floor": "G",
+        "amenity": "pharmacy",
+        "check_date": "2026-03-16",
+        "healthcare": "pharmacy",
+        "level": "0",
+        "name": "Kumar Chemist",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13947537531,
+      "lat": 26.4808782,
+      "lon": 80.3219459,
+      "tags": {
+        "amenity": "doctors",
+        "check_date": "2026-06-17",
+        "healthcare": "doctor",
+        "healthcare:speciality": "ophthalmology",
+        "name": "Navdrishti Eye Clinic",
+        "phone": "+91 90051 89529"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14006596451,
+      "lat": 26.4404738,
+      "lon": 80.3101828,
+      "tags": {
+        "addr": "Deep Plaza",
+        "amenity": "dentist",
+        "check_date": "2026-07-11",
+        "healthcare": "dentist",
+        "name": "Elite Dental And Cosmetic Care"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14006605532,
+      "lat": 26.4667971,
+      "lon": 80.3055051,
+      "tags": {
+        "amenity": "doctors",
+        "check_date": "2026-07-11",
+        "healthcare": "doctor",
+        "healthcare:speciality": "cardiology",
+        "name": "Smiling Hearts Dr Abhinit Gupta",
+        "phone": "+91 84004 00333",
+        "website": "https://smilingheartscardiaccentre.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14006605533,
+      "lat": 26.4668493,
+      "lon": 80.3055483,
+      "tags": {
+        "amenity": "clinic",
+        "check_date": "2026-07-11",
+        "healthcare": "clinic",
+        "name": "Matrashree Clijic"
+      }
+    },
+    {
+      "type": "way",
+      "id": 259781081,
+      "center": {
+        "lat": 26.5053109,
+        "lon": 80.2336663
+      },
+      "tags": {
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Health Centre"
+      }
+    },
+    {
+      "type": "way",
+      "id": 682695218,
+      "center": {
+        "lat": 26.5060411,
+        "lon": 80.2357053
+      },
+      "tags": {
+        "addr:city": "Kanpur",
+        "addr:housenumber": "503 Type 5",
+        "addr:place": "IIT Kanpur",
+        "addr:postcode": "208016",
+        "building": "yes",
+        "healthcare": "counselling",
+        "name": "Counselling Service",
+        "operator": "IIT Kanpur",
+        "website": "https://www.iitk.ac.in/counsel/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 902908263,
+      "center": {
+        "lat": 26.4473919,
+        "lon": 80.3774628
+      },
+      "tags": {
+        "addr:district": "Kanpur",
+        "addr:full": "Cantonment, Gale Road, Kanpur",
+        "addr:postcode": "208001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "7 Air Force Hospital",
+        "source": "Local Knowledge"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4185 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-26T02:52:39Z",
+    "timestamp_areas_base": "2026-11-26T02:17:08Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 322770856,
+      "lat": 23.0854097,
+      "lon": 72.6580946,
+      "tags": {
+        "internet_access": "no",
+        "name": "Naroda",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "NRD",
+        "train": "yes",
+        "wikidata": "Q63358132"
+      }
+    },
+    {
+      "type": "node",
+      "id": 322983346,
+      "lat": 23.0079064,
+      "lon": 72.5174367,
+      "tags": {
+        "internet_access": "no",
+        "name": "Vastrapur",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "VTP",
+        "train": "yes",
+        "wikidata": "Q63357815"
+      }
+    },
+    {
+      "type": "node",
+      "id": 323120091,
+      "lat": 22.9986596,
+      "lon": 72.6114013,
+      "tags": {
+        "internet_access": "no",
+        "name": "Maninagar",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MAN",
+        "train": "yes",
+        "wikidata": "Q6749778",
+        "wikipedia": "en:Maninagar railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 323189766,
+      "lat": 23.0770712,
+      "lon": 72.5890677,
+      "tags": {
+        "historic:ref": "SBI",
+        "internet_access": "no",
+        "name": "Sabarmati BG",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SBIB",
+        "train": "yes",
+        "wikidata": "Q7395913",
+        "wikipedia": "en:Sabarmati Junction railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 566222693,
+      "lat": 23.0440925,
+      "lon": 72.6132157,
+      "tags": {
+        "internet_access": "no",
+        "name": "Asarva",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ASV",
+        "train": "yes",
+        "wikidata": "Q24949933"
+      }
+    },
+    {
+      "type": "node",
+      "id": 566223451,
+      "lat": 23.0715012,
+      "lon": 72.6424393,
+      "tags": {
+        "internet_access": "no",
+        "name": "Sardargram",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SDGM",
+        "train": "yes",
+        "wikidata": "Q63357017"
+      }
+    },
+    {
+      "type": "node",
+      "id": 611572689,
+      "lat": 23.0987428,
+      "lon": 72.5883112,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Acher"
+      }
+    },
+    {
+      "type": "node",
+      "id": 611572692,
+      "lat": 23.0945534,
+      "lon": 72.5951643,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Gujarat Stadium (Motera)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 611572694,
+      "lat": 23.1104959,
+      "lon": 72.584599,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Shiv Shakti Nagar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 611572695,
+      "lat": 23.1151091,
+      "lon": 72.5832285,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Chandkheda Bus Depo"
+      }
+    },
+    {
+      "type": "node",
+      "id": 611572696,
+      "lat": 23.1071309,
+      "lon": 72.5856397,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Janta Nagar (Parshwanath Nagar)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 611572697,
+      "lat": 23.1036376,
+      "lon": 72.5867663,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "ONGC Bus Depo"
+      }
+    },
+    {
+      "type": "node",
+      "id": 611573336,
+      "lat": 23.0563204,
+      "lon": 72.5884185,
+      "tags": {
+        "bench": "yes",
+        "highway": "bus_stop",
+        "name": "Police Stadium",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 611573340,
+      "lat": 23.0655502,
+      "lon": 72.5837193,
+      "tags": {
+        "highway": "bus_stop",
+        "layer": "1",
+        "name": "Subhash Bridge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 611573343,
+      "lat": 23.0684819,
+      "lon": 72.5808869,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "RTO Circle"
+      }
+    },
+    {
+      "type": "node",
+      "id": 611573366,
+      "lat": 23.0527171,
+      "lon": 72.5904999,
+      "tags": {
+        "bench": "no",
+        "highway": "bus_stop",
+        "layer": "1",
+        "name": "Shahibaug Underbridge",
+        "shelter": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 631801190,
+      "lat": 23.0119174,
+      "lon": 72.5689346,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 713294758,
+      "lat": 23.1276285,
+      "lon": 72.053493,
+      "tags": {
+        "internet_access": "no",
+        "name": "Viramgam Junction",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "VG",
+        "train": "yes",
+        "wikidata": "Q17100202",
+        "wikipedia": "en:Viramgam railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1349429257,
+      "lat": 23.0980898,
+      "lon": 72.5780885,
+      "tags": {
+        "internet_access": "no",
+        "name": "Kali Road",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KLRD",
+        "wikidata": "Q63356483"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1517258904,
+      "lat": 22.6271131,
+      "lon": 72.3006679,
+      "tags": {
+        "internet_access": "no",
+        "name": "Koth Gangad",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KTGD",
+        "train": "yes",
+        "wikidata": "Q63356563"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1517908650,
+      "lat": 22.8335871,
+      "lon": 72.3647449,
+      "tags": {
+        "internet_access": "no",
+        "name": "Bavla",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "VLA",
+        "train": "yes",
+        "wikidata": "Q25549233"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1545721824,
+      "lat": 22.9821021,
+      "lon": 72.4975186,
+      "tags": {
+        "internet_access": "no",
+        "name": "Sarkhej",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SEJ",
+        "train": "yes",
+        "wikidata": "Q63357047"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1545874634,
+      "lat": 22.5814229,
+      "lon": 72.267784,
+      "tags": {
+        "internet_access": "no",
+        "name": "Arnej",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "AEJ",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1952514121,
+      "lat": 23.0682646,
+      "lon": 72.5624497,
+      "tags": {
+        "highway": "bus_stop",
+        "local_ref": "BUS TERMINUS",
+        "name": "Nava-Vadaj"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2068421652,
+      "lat": 23.4061031,
+      "lon": 72.243664,
+      "tags": {
+        "internet_access": "no",
+        "name": "Katosan Road Junction",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KTRD",
+        "train": "yes",
+        "wikidata": "Q63358058"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2068422100,
+      "lat": 23.3610646,
+      "lon": 72.234314,
+      "tags": {
+        "internet_access": "no",
+        "name": "Bhoyani",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "BHAN",
+        "train": "yes",
+        "wikidata": "Q63357714"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2068743668,
+      "lat": 23.1607179,
+      "lon": 71.9341583,
+      "tags": {
+        "internet_access": "no",
+        "name": "Jhund Junction",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "JN",
+        "train": "yes",
+        "wikidata": "Q63355376"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2211705413,
+      "lat": 23.0844751,
+      "lon": 72.5661042,
+      "tags": {
+        "designation": "AMTS Bus Stop",
+        "highway": "bus_stop",
+        "local_ref": "GST Crossing",
+        "name": "GST Crossing 1 (AMTS)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265925488,
+      "lat": 23.0397128,
+      "lon": 72.5386288,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "GMDC"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265925489,
+      "lat": 23.0230285,
+      "lon": 72.53633,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Bimanagar / Jhansi Ki Rani",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265925490,
+      "lat": 23.0225299,
+      "lon": 72.5416944,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Nehru Nagar",
+        "operator": "Ahmedabad Janmarg Limited",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "source": "http://www.ahmedabadbrts.com/web/index.html",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265925491,
+      "lat": 23.0346324,
+      "lon": 72.5360081,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "IIM",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265925492,
+      "lat": 23.0242856,
+      "lon": 72.5312229,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265925493,
+      "lat": 23.0297528,
+      "lon": 72.532414,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Himmatlal Park"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265926056,
+      "lat": 23.0183103,
+      "lon": 72.5440487,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Manek Baug",
+        "operator": "Ahmedabad Janmarg Ltd.",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "source": "http://www.ahmedabadbrts.com/web/index.html"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265953631,
+      "lat": 23.003723,
+      "lon": 72.5538743,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Anjali Cross Road",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265953635,
+      "lat": 22.9999238,
+      "lon": 72.6006692,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Rambaug",
+        "operator": "BRTS , Ahmedabad",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265953636,
+      "lat": 23.0013898,
+      "lon": 72.5870103,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Amarkunj /Swaminarayan College",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265953637,
+      "lat": 22.995457,
+      "lon": 72.5990646,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Bhairavnath",
+        "operator": "BRTS , Ahmedabad",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265953638,
+      "lat": 22.9948853,
+      "lon": 72.6117044,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Swaminarayan Mandir",
+        "operator": "BRTS , Ahmedabad",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265953639,
+      "lat": 22.9998665,
+      "lon": 72.5829655,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Shah Alam",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265953642,
+      "lat": 22.9951368,
+      "lon": 72.6050988,
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Jawahar Chowk",
+        "operator": "BRTS , Ahmedabad",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265953643,
+      "lat": 22.9972369,
+      "lon": 72.6064312,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Maninagar",
+        "operator": "BRTS , Ahmedabad",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265953644,
+      "lat": 22.9955236,
+      "lon": 72.570209,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "National Cloth Factory",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265953647,
+      "lat": 22.9990894,
+      "lon": 72.5932198,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Gokulnath Chowk /Meera Cinema Char Rasta",
+        "operator": "BRTS , Ahmedabad",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265953648,
+      "lat": 23.0031799,
+      "lon": 72.5990158,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kankaria Lake",
+        "operator": "BRTS , Ahmedabad",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265953649,
+      "lat": 22.9978049,
+      "lon": 72.6113755,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Maninagar Railway Station",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265953650,
+      "lat": 23.0024169,
+      "lon": 72.5928227,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kankaria Telephone Exchange",
+        "name:ko": "우다이푸르 사설정류장",
+        "operator": "BRTS , Ahmedabad",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265953651,
+      "lat": 23.0082114,
+      "lon": 72.5492824,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Dharnidhar",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265953652,
+      "lat": 22.9997529,
+      "lon": 72.5580988,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Chandranagar BRT",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2265953653,
+      "lat": 22.9964913,
+      "lon": 72.5774026,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Dani Limda",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2288824667,
+      "lat": 23.0660707,
+      "lon": 72.5321646,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "AMTS"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2288824668,
+      "lat": 23.0631171,
+      "lon": 72.5255748,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Gulab Tower"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2376612715,
+      "lat": 23.0535306,
+      "lon": 72.4934085,
+      "tags": {
+        "internet_access": "no",
+        "name": "Ambli Road",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ABD",
+        "train": "yes",
+        "wikidata": "Q63355331"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2668715940,
+      "lat": 22.7315548,
+      "lon": 72.4344198,
+      "tags": {
+        "internet_access": "no",
+        "name": "Dholka",
+        "name:ja": "ドールカー",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "DOK",
+        "train": "yes",
+        "wikidata": "Q31293692"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2669084968,
+      "lat": 23.0263312,
+      "lon": 72.601,
+      "tags": {
+        "addr:postcode": "380001",
+        "addr:street": "Station Road",
+        "alt_name": "Kalupur Railway Station",
+        "historic:ref": "ADIJ",
+        "internet_access": "wlan",
+        "name": "Ahmedabad Junction",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ADI",
+        "train": "yes",
+        "wikidata": "Q4696124",
+        "wikipedia": "en:Ahmedabad Junction railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3231323519,
+      "lat": 23.0813883,
+      "lon": 72.6167476,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Airport Circle bus stop",
+        "operator": "AMTS"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3306683481,
+      "lat": 23.0197907,
+      "lon": 72.5860412,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "kerb": "raised",
+        "kerb:approach_aid": "yes",
+        "lit": "yes",
+        "name": "Municipal Corporation Office",
+        "operator": "BRTS",
+        "passenger_information_display": "yes",
+        "passenger_information_display:speech_output": "no",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3316875855,
+      "lat": 23.0220727,
+      "lon": 72.579101,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3333960611,
+      "lat": 22.9739626,
+      "lon": 72.5953013,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3333960612,
+      "lat": 22.9740487,
+      "lon": 72.5952484,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3333960613,
+      "lat": 22.9761795,
+      "lon": 72.6023816,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3333960614,
+      "lat": 22.9762426,
+      "lon": 72.6023401,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3333960615,
+      "lat": 22.9784932,
+      "lon": 72.6101868,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3333960616,
+      "lat": 22.9785615,
+      "lon": 72.610175,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3393851425,
+      "lat": 23.0594578,
+      "lon": 72.6180264,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "local_ref": "AMTS",
+        "name": "Meghaninagar",
+        "public_transport": "platform",
+        "route_ref": "AMTS Bus No. 50, 17, 28, 31, 33/1, 38, 70/1, 90"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3415672552,
+      "lat": 23.0397496,
+      "lon": 72.5385489,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "GMDC"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3415672553,
+      "lat": 23.0455534,
+      "lon": 72.5424176,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Memnagar",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3415672554,
+      "lat": 23.0455543,
+      "lon": 72.5424739,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Memnagar",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4079869343,
+      "lat": 22.6447945,
+      "lon": 72.2054925,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4210649810,
+      "lat": 23.0676729,
+      "lon": 72.5756845,
+      "tags": {
+        "bench": "yes",
+        "covered": "yes",
+        "highway": "bus_stop",
+        "name": "Bhavsar Hostel",
+        "name:en": "Ranip BRTS",
+        "operator": "Ahmedabad BRTS",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4376679089,
+      "lat": 23.0530366,
+      "lon": 72.5258779,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Bus stop Riverside School",
+        "name:en": "Bus stop Riverside School",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4398457021,
+      "lat": 22.9589978,
+      "lon": 72.6297981,
+      "tags": {
+        "addr:city": "Nr.Vatva GIDC",
+        "addr:street": "Vatva phase -2 road",
+        "internet_access": "no",
+        "name": "Vatva",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "VTA",
+        "train": "yes",
+        "wikidata": "Q24948676",
+        "wikipedia": "en:Vatva railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4455252300,
+      "lat": 23.1292655,
+      "lon": 72.0492023,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Viramgam bus stop",
+        "name:en": "Viramgam bus stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4456612194,
+      "lat": 22.6408431,
+      "lon": 72.1973594,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Bagodra bus stop",
+        "name:en": "Bagodra bus stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4460015489,
+      "lat": 23.0544365,
+      "lon": 72.61801,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Meghaninagar Char Rasta",
+        "name:en": "Meghaninagar Char Rasta"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4481510492,
+      "lat": 23.0847663,
+      "lon": 72.6800838,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Hanspura Bus stop",
+        "name:en": "Hanspura Bus stop",
+        "name:hi": "हसपुरा बस स्टॉप"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4485407989,
+      "lat": 23.0315615,
+      "lon": 72.5085005,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Iscon ST bus stop",
+        "name:en": "Iscon ST bus stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4486398588,
+      "lat": 23.0712603,
+      "lon": 72.5870272,
+      "tags": {
+        "internet_access": "no",
+        "name": "Sabarmati Junction",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SBT",
+        "train": "yes",
+        "wikidata": "Q7395913",
+        "wikipedia": "en:Sabarmati Junction railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4515049690,
+      "lat": 22.8953959,
+      "lon": 72.6771064,
+      "tags": {
+        "internet_access": "no",
+        "name": "Barejadi Nandej",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "BJD",
+        "train": "yes",
+        "wikidata": "Q25549185",
+        "wikipedia": "en:Barejadi Nandej railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4525895498,
+      "lat": 22.9168572,
+      "lon": 72.6551837,
+      "tags": {
+        "internet_access": "no",
+        "name": "Geratpur",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "GER",
+        "train": "yes",
+        "wikidata": "Q28174005",
+        "wikipedia": "en:Geratpur railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4585304001,
+      "lat": 23.0847978,
+      "lon": 72.5512141,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Chandlodiya",
+        "name:en": "Chandlodiya"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4585304002,
+      "lat": 23.0670122,
+      "lon": 72.5620316,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "JUNA VADAJ",
+        "name:en": "JUNA VADAJ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4588982754,
+      "lat": 23.025739,
+      "lon": 72.5252397,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Pvt travels Sahjanand Travels",
+        "operator": "pvt",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4588990189,
+      "lat": 23.02562,
+      "lon": 72.525333,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Shree Sahjanand Travels",
+        "name:en": "Shree Sahjanand Travels",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4590687293,
+      "lat": 23.0060914,
+      "lon": 72.5310458,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kadambari Society",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4702938189,
+      "lat": 23.0655907,
+      "lon": 72.643304,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Bus to Udaipur",
+        "name:en": "Bus to Udaipur",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4794246527,
+      "lat": 23.081039,
+      "lon": 72.5771961,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Ranip Bus stop",
+        "name:en": "Ranip Bus stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5327118488,
+      "lat": 23.0243207,
+      "lon": 72.531215,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5327118489,
+      "lat": 23.0243186,
+      "lon": 72.5313857,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5327118490,
+      "lat": 23.0242849,
+      "lon": 72.5313961,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Shivranjani",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5445054647,
+      "lat": 22.9977864,
+      "lon": 72.6113064,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Maninagar Railway stop",
+        "operator": "BRTS , Ahmedabad",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5445054648,
+      "lat": 22.9979864,
+      "lon": 72.6104161,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Lala LAjpat marg",
+        "operator": "BRTS , Ahmedabad",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5445054650,
+      "lat": 22.9989051,
+      "lon": 72.6013622,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Rambaug Post office",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5540117734,
+      "lat": 22.9978087,
+      "lon": 72.6113901,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Maninagr Railway Station",
+        "operator": "BRTS , Ahmedabad",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5540117735,
+      "lat": 22.9972438,
+      "lon": 72.606434,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Maninagar Cross Road",
+        "operator": "BRTS , Ahmedabad",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5540117736,
+      "lat": 22.9999248,
+      "lon": 72.6006742,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Rambaug",
+        "operator": "BRTS, Ahmedabad",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5545191206,
+      "lat": 23.027686,
+      "lon": 72.5177376,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "ISRO , Ahmedabad",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5545191207,
+      "lat": 23.0275153,
+      "lon": 72.5126258,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ramdev Nagar",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5545191837,
+      "lat": 23.0274858,
+      "lon": 72.5049454,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "ISKCON Mandir",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5545191838,
+      "lat": 23.0277628,
+      "lon": 72.5009162,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Antariksh Colony",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5711617727,
+      "lat": 23.0320762,
+      "lon": 72.4596133,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Little Wings BRTS stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5725638703,
+      "lat": 23.0751633,
+      "lon": 72.5440359,
+      "tags": {
+        "internet_access": "no",
+        "name": "Chandlodiya",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CLDY",
+        "train": "yes",
+        "wikidata": "Q62005675"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5725639222,
+      "lat": 23.038673,
+      "lon": 72.4517314,
+      "tags": {
+        "internet_access": "no",
+        "name": "Gora Ghuma",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "GGM",
+        "train": "yes",
+        "wikidata": "Q31295488"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5725639271,
+      "lat": 23.0238876,
+      "lon": 72.3851475,
+      "tags": {
+        "internet_access": "no",
+        "name": "Sanand",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SAU",
+        "train": "yes",
+        "wikidata": "Q60569472"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5725639283,
+      "lat": 23.0393458,
+      "lon": 72.2748933,
+      "tags": {
+        "internet_access": "no",
+        "name": "Chharodi",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CE",
+        "train": "yes",
+        "wikidata": "Q31291926"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5725639292,
+      "lat": 23.0649138,
+      "lon": 72.2215612,
+      "tags": {
+        "internet_access": "no",
+        "name": "Virochannagar",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "VCN",
+        "train": "yes",
+        "wikidata": "Q63355321"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5725639293,
+      "lat": 23.0843576,
+      "lon": 72.1553051,
+      "tags": {
+        "internet_access": "no",
+        "name": "Jakhvada",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "JKA",
+        "train": "yes",
+        "wikidata": "Q31297158"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5725639432,
+      "lat": 23.0939093,
+      "lon": 72.0026027,
+      "tags": {
+        "internet_access": "no",
+        "name": "Vani Road",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "VNRD",
+        "train": "yes",
+        "wikidata": "Q63360874"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5745061855,
+      "lat": 23.0370241,
+      "lon": 71.9558158,
+      "tags": {
+        "internet_access": "no",
+        "name": "Sabli Road",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SR",
+        "train": "yes",
+        "wikidata": "Q63357613"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6419314971,
+      "lat": 23.1020824,
+      "lon": 72.5708291,
+      "tags": {
+        "internet_access": "no",
+        "name": "Sabarmati 'D' cabin",
+        "network": "IR",
+        "operator": "WR",
+        "railway": "technical_station",
+        "ref": "SBID",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6564864665,
+      "lat": 23.0652172,
+      "lon": 72.6360457,
+      "tags": {
+        "internet_access": "no",
+        "name": "Sahijpur",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "SAHP",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6565051131,
+      "lat": 23.066205,
+      "lon": 72.5886336,
+      "tags": {
+        "internet_access": "no",
+        "name": "Sabarmati Bridge Cabin",
+        "network": "WR",
+        "operator": "ADI",
+        "railway": "technical_station",
+        "ref": "SBIC",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6565051132,
+      "lat": 23.0602645,
+      "lon": 72.5899174,
+      "tags": {
+        "internet_access": "no",
+        "name": "Sabarmati South Bridge Cabin",
+        "network": "IR",
+        "operator": "WR",
+        "railway": "technical_station",
+        "ref": "SBIS"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6571836455,
+      "lat": 23.3400361,
+      "lon": 72.1844358,
+      "tags": {
+        "internet_access": "no",
+        "name": "Detroj",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "DTJ",
+        "train": "yes",
+        "wikidata": "Q31293179",
+        "wikipedia": "en:Detroj railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6571849133,
+      "lat": 23.3675649,
+      "lon": 72.2092395,
+      "tags": {
+        "name": "Ghelda",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "GLD",
+        "train": "yes",
+        "wikidata": "Q63356270"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6571849177,
+      "lat": 23.1974863,
+      "lon": 72.0985192,
+      "tags": {
+        "internet_access": "no",
+        "name": "Jaksi",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "JKS",
+        "train": "yes",
+        "wikidata": "Q31297154"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6571860282,
+      "lat": 23.2704312,
+      "lon": 72.128399,
+      "tags": {
+        "internet_access": "no",
+        "name": "Bhankoda",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "BKD",
+        "train": "yes",
+        "wikidata": "Q25549312"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6571867204,
+      "lat": 23.304982,
+      "lon": 72.154792,
+      "tags": {
+        "internet_access": "no",
+        "name": "Kanjh",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KNU",
+        "train": "yes",
+        "wikidata": "Q63369181"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6727081432,
+      "lat": 23.086253,
+      "lon": 72.5715343,
+      "tags": {
+        "internet_access": "no",
+        "name": "Sabarmati 'F' Cabin",
+        "network": "IR",
+        "operator": "WR",
+        "railway": "technical_station",
+        "ref": "SBTF"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6727553050,
+      "lat": 23.0252667,
+      "lon": 72.3363409,
+      "tags": {
+        "internet_access": "no",
+        "name": "Vasan Iyava",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "WSE",
+        "train": "yes",
+        "wikidata": "Q63355328"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6727610645,
+      "lat": 23.0981869,
+      "lon": 72.1052332,
+      "tags": {
+        "internet_access": "no",
+        "name": "Sokali",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "XSK",
+        "train": "yes",
+        "wikidata": "Q63355319"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6728705523,
+      "lat": 23.1438836,
+      "lon": 72.0363489,
+      "tags": {
+        "internet_access": "no",
+        "name": "Viramgam 'D' Cabin",
+        "network": "IR",
+        "operator": "WR",
+        "railway": "technical_station",
+        "ref": "VGDC"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6728806680,
+      "lat": 23.0642682,
+      "lon": 71.982919,
+      "tags": {
+        "internet_access": "no",
+        "name": "Khareshwar Road",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KHRS",
+        "train": "yes",
+        "wikidata": "Q63357452"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6738428335,
+      "lat": 23.0807984,
+      "lon": 72.5408184,
+      "tags": {
+        "internet_access": "no",
+        "name": "Chandlodiya 'B'",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CLDB",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6758793148,
+      "lat": 22.9645191,
+      "lon": 72.4704112,
+      "tags": {
+        "internet_access": "no",
+        "name": "Sanathal",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SNTL",
+        "train": "yes",
+        "wikidata": "Q104699511"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6759274176,
+      "lat": 22.9306513,
+      "lon": 72.4407996,
+      "tags": {
+        "internet_access": "no",
+        "name": "Moraiya",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MORA",
+        "train": "yes",
+        "wikidata": "Q63355276"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6759428796,
+      "lat": 22.8838171,
+      "lon": 72.3995579,
+      "tags": {
+        "internet_access": "no",
+        "name": "Matoda",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MQA",
+        "train": "yes",
+        "wikidata": "Q63357141"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6759458893,
+      "lat": 22.7847862,
+      "lon": 72.3977349,
+      "tags": {
+        "internet_access": "no",
+        "name": "Saljida",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SJD",
+        "train": "yes",
+        "wikidata": "Q104699514"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6759461164,
+      "lat": 22.5537636,
+      "lon": 72.2240773,
+      "tags": {
+        "internet_access": "no",
+        "name": "Lothal Bhurkhi",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "LHBK",
+        "train": "yes",
+        "wikidata": "Q63356615"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6759467645,
+      "lat": 22.5128858,
+      "lon": 72.1677295,
+      "tags": {
+        "internet_access": "no",
+        "name": "Loliya",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "LO",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6759472646,
+      "lat": 22.6827169,
+      "lon": 72.3700695,
+      "tags": {
+        "internet_access": "no",
+        "name": "Godhaneshwar",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "GS",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6759490755,
+      "lat": 22.4209023,
+      "lon": 72.0353466,
+      "tags": {
+        "internet_access": "no",
+        "name": "Rayaka",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "RY",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6759527039,
+      "lat": 22.3849802,
+      "lon": 71.9765847,
+      "tags": {
+        "historic:name": "Dhan Dhuka City",
+        "historic:ref": "DDQ",
+        "internet_access": "no",
+        "name": "Dhandhuka",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "DCK",
+        "train": "yes",
+        "wikidata": "Q31293408"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6759527369,
+      "lat": 22.2963499,
+      "lon": 71.948129,
+      "tags": {
+        "internet_access": "no",
+        "name": "Tagdi",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TID",
+        "train": "yes",
+        "wikidata": "Q63357646"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7556326461,
+      "lat": 23.1103339,
+      "lon": 72.5637712,
+      "tags": {
+        "name": "Chandkheda Road",
+        "network": "IR",
+        "operator": "WR",
+        "railway": "station",
+        "ref": "CDK"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944287415,
+      "lat": 23.0246913,
+      "lon": 72.6031447,
+      "tags": {
+        "name": "Kalupur Railway Station",
+        "name:gu": "કાલુપુર રેલ્વે સ્ટેશન",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q114400466"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944287418,
+      "lat": 23.0154573,
+      "lon": 72.6070016,
+      "tags": {
+        "name": "Kankaria East",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q114400460"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944287421,
+      "lat": 23.0392105,
+      "lon": 72.5810327,
+      "tags": {
+        "name": "Shahpur Station",
+        "name:gu": "શાહપુર",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944287424,
+      "lat": 23.028794,
+      "lon": 72.5867752,
+      "tags": {
+        "name": "Gheekanta",
+        "name:gu": "ઘીકાંટા",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8153486313,
+      "lat": 22.3471227,
+      "lon": 72.0362629,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Rojka Bus station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8157583232,
+      "lat": 23.0340068,
+      "lon": 72.4640698,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Bopal gam"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10177919684,
+      "lat": 23.0161011,
+      "lon": 72.4656001,
+      "tags": {
+        "description": "BRTS Terminal",
+        "highway": "bus_stop",
+        "name": "South Bopal BRTS Terminal"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11974676614,
+      "lat": 22.5641936,
+      "lon": 72.2939325,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11974676615,
+      "lat": 22.5635128,
+      "lon": 72.2938708,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12196641348,
+      "lat": 23.1141999,
+      "lon": 72.6083864,
+      "tags": {
+        "name": "Vishwakarma College",
+        "name:gu": "વિશ્વકર્મા કોલેજ",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2024-09-17",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12196641349,
+      "lat": 23.1031114,
+      "lon": 72.6021329,
+      "tags": {
+        "name": "Koteshwar Road",
+        "name:gu": "કોટેશ્વર રોડ",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2024-09-17",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12196641362,
+      "lat": 23.0751088,
+      "lon": 72.593291,
+      "tags": {
+        "name": "AEC",
+        "name:gu": "એ ઇ સી",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q114427225"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12196641364,
+      "lat": 23.0856303,
+      "lon": 72.592206,
+      "tags": {
+        "name": "Sabarmati",
+        "name:en": "Sabarmati",
+        "name:gu": "સાબરમતી",
+        "name:hi": "साबरमती",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q114427233"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12196641366,
+      "lat": 23.0967726,
+      "lon": 72.596692,
+      "tags": {
+        "name": "Motera Stadium",
+        "name:gu": "મોટેરા સ્ટેડિયમ",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q114427229"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12406995811,
+      "lat": 23.049748,
+      "lon": 72.5160152,
+      "tags": {
+        "name": "Thaltej",
+        "name:gu": "થલતેજ",
+        "network": "Ahmedabad Metro",
+        "network:wikidata": "Q1895288",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q114400494"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12408894281,
+      "lat": 23.0502062,
+      "lon": 72.5070123,
+      "tags": {
+        "name": "Thaltej Gam",
+        "name:gu": "થલતેજ",
+        "network": "Ahmedabad Metro",
+        "network:wikidata": "Q1895288",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q131418464"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12912651330,
+      "lat": 23.0523056,
+      "lon": 72.6100622,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12912651331,
+      "lat": 23.0521516,
+      "lon": 72.6101214,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13081325157,
+      "lat": 23.0528796,
+      "lon": 72.5952154,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Mahapragnaji Bridge Approach",
+        "network": "Sarangpur circular route- 106",
+        "operator": "AMTS",
+        "public_transport": "platform",
+        "ref": "5",
+        "shelter": "no",
+        "trolleybus": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639910,
+      "lat": 23.0642483,
+      "lon": 72.6429675,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Naroda S.T. Workshop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639911,
+      "lat": 23.0598077,
+      "lon": 72.6429405,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Dhanush Dhari Mandir",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639912,
+      "lat": 23.0549301,
+      "lon": 72.6424602,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Nada Chiloda",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639913,
+      "lat": 23.0513889,
+      "lon": 72.6418538,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Vijay Park",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639914,
+      "lat": 23.0456662,
+      "lon": 72.6409989,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Hirawadi",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639915,
+      "lat": 23.0412083,
+      "lon": 72.640553,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Thakkar Nagar Approach",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639916,
+      "lat": 23.0369762,
+      "lon": 72.6400507,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Lilanagar",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639917,
+      "lat": 23.0326239,
+      "lon": 72.6392784,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Bapunagar Approach",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639918,
+      "lat": 23.0275605,
+      "lon": 72.6388022,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Viratnagar",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639919,
+      "lat": 23.0205533,
+      "lon": 72.6384382,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Soni ni Chali",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639920,
+      "lat": 23.0174077,
+      "lon": 72.6384534,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Geeta Gauri Cinema",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639921,
+      "lat": 23.0136638,
+      "lon": 72.6384727,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Rameshwar Park",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639922,
+      "lat": 23.0080678,
+      "lon": 72.6381291,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ram Rajya Nagar",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639923,
+      "lat": 23.0043839,
+      "lon": 72.6369046,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Rabari Colony",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639924,
+      "lat": 23.0005139,
+      "lon": 72.6356334,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Jogeshwari Society",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639925,
+      "lat": 22.9961731,
+      "lon": 72.6342048,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Purvdeep Society",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639926,
+      "lat": 22.9913284,
+      "lon": 72.6317678,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "CTM Cross Road",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639927,
+      "lat": 22.9873084,
+      "lon": 72.6276786,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Express Highway Junction",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639928,
+      "lat": 22.983866,
+      "lon": 72.6239988,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Jashodanagar Char Rasta",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639929,
+      "lat": 22.9785228,
+      "lon": 72.6101796,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ghodasar",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639930,
+      "lat": 22.976216,
+      "lon": 72.6023849,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Isanpur",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639931,
+      "lat": 22.9740123,
+      "lon": 72.5953065,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Mukesh Industries",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639932,
+      "lat": 22.9729765,
+      "lon": 72.5895984,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Narol",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639933,
+      "lat": 22.9768712,
+      "lon": 72.5867831,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kashiram Textiles",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639934,
+      "lat": 22.9821643,
+      "lon": 72.5857084,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Chandola Octroi Naka",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639935,
+      "lat": 22.9864945,
+      "lon": 72.5826202,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Chandola Lake",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639936,
+      "lat": 22.9915528,
+      "lon": 72.5816699,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Chhipa Society",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13324639937,
+      "lat": 22.9961364,
+      "lon": 72.5791374,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Danilimda Road",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13582340756,
+      "lat": 23.1091079,
+      "lon": 72.5909683,
+      "tags": {
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Sakar School Bus Stop",
+        "public_transport": "platform",
+        "shelter": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13582340757,
+      "lat": 23.1092205,
+      "lon": 72.5910153,
+      "tags": {
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Sakar School Bus Stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13582340758,
+      "lat": 23.1093569,
+      "lon": 72.5927065,
+      "tags": {
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Swagat Bungalows Bus Stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13582340759,
+      "lat": 23.1091859,
+      "lon": 72.5929077,
+      "tags": {
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Swagat Bungalows Bus Stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13831008601,
+      "lat": 23.0651818,
+      "lon": 72.52929,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Sola bridge BRTS"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13831023302,
+      "lat": 23.0830981,
+      "lon": 72.4951871,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Bhadaj circle BRTS"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13971550301,
+      "lat": 23.060079,
+      "lon": 72.643691,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Krishnanagar bus stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14065371938,
+      "lat": 23.0918799,
+      "lon": 72.5901624,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14065371939,
+      "lat": 23.0920986,
+      "lon": 72.5900854,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14065371944,
+      "lat": 23.0975286,
+      "lon": 72.5885243,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14065378501,
+      "lat": 23.0972869,
+      "lon": 72.588619,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14065537947,
+      "lat": 23.1034258,
+      "lon": 72.5866936,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14065537984,
+      "lat": 23.0861655,
+      "lon": 72.5918272,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14065537993,
+      "lat": 23.1083631,
+      "lon": 72.5851226,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14065559352,
+      "lat": 23.0859657,
+      "lon": 72.5919337,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14065559355,
+      "lat": 23.103616,
+      "lon": 72.5866105,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14065559360,
+      "lat": 23.1081536,
+      "lon": 72.5852064,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14065592772,
+      "lat": 23.0206839,
+      "lon": 72.5605965,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14065980175,
+      "lat": 23.0621384,
+      "lon": 72.5951415,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14066805529,
+      "lat": 23.0239489,
+      "lon": 72.5589352,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14066805535,
+      "lat": 23.0237239,
+      "lon": 72.5703788,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "layer": "1",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14066805548,
+      "lat": 23.023699,
+      "lon": 72.5701678,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "layer": "1",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14066805549,
+      "lat": 23.023959,
+      "lon": 72.5591535,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14067660536,
+      "lat": 23.0196415,
+      "lon": 72.5862309,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "kerb": "raised",
+        "kerb:approach_aid": "yes",
+        "lit": "yes",
+        "name": "Municipal Corporation Office",
+        "operator": "BRTS",
+        "passenger_information_display": "yes",
+        "passenger_information_display:speech_output": "no",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14067896007,
+      "lat": 23.018649,
+      "lon": 72.5884581,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14067896008,
+      "lat": 23.0185902,
+      "lon": 72.5886857,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14067896010,
+      "lat": 23.0217848,
+      "lon": 72.5807193,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14067896014,
+      "lat": 23.0219756,
+      "lon": 72.580265,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14067896024,
+      "lat": 23.0219706,
+      "lon": 72.5804717,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14067896029,
+      "lat": 23.0499103,
+      "lon": 72.5711271,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14068187984,
+      "lat": 23.0273329,
+      "lon": 72.5786126,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14068187990,
+      "lat": 23.0215573,
+      "lon": 72.5661335,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14068187993,
+      "lat": 23.0249562,
+      "lon": 72.5711213,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 456784607,
+      "center": {
+        "lat": 23.0263337,
+        "lon": 72.6022261
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 8-9",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "8;9"
+      }
+    },
+    {
+      "type": "way",
+      "id": 456784615,
+      "center": {
+        "lat": 23.0257067,
+        "lon": 72.6010805
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 1",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "way",
+      "id": 456784617,
+      "center": {
+        "lat": 23.0262404,
+        "lon": 72.6014522
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 2-2A-3",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2;2A;3"
+      }
+    },
+    {
+      "type": "way",
+      "id": 456784624,
+      "center": {
+        "lat": 23.0246835,
+        "lon": 72.6026586
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 12",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "12"
+      }
+    },
+    {
+      "type": "way",
+      "id": 456784626,
+      "center": {
+        "lat": 23.0255241,
+        "lon": 72.6024441
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 10-11",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "10;11"
+      }
+    },
+    {
+      "type": "way",
+      "id": 456784629,
+      "center": {
+        "lat": 23.0250872,
+        "lon": 72.6020256
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 6-7",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "6;7"
+      }
+    },
+    {
+      "type": "way",
+      "id": 456784631,
+      "center": {
+        "lat": 23.0264109,
+        "lon": 72.6018983
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 4-5",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "4;5"
+      }
+    },
+    {
+      "type": "way",
+      "id": 487641400,
+      "center": {
+        "lat": 23.0773754,
+        "lon": 72.588715
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 1",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "way",
+      "id": 487641402,
+      "center": {
+        "lat": 23.0776757,
+        "lon": 72.5881357
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 2-3",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2;3"
+      }
+    },
+    {
+      "type": "way",
+      "id": 487641405,
+      "center": {
+        "lat": 23.0776066,
+        "lon": 72.5879111
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 4-5",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "4;5"
+      }
+    },
+    {
+      "type": "way",
+      "id": 519828737,
+      "center": {
+        "lat": 22.9169268,
+        "lon": 72.6553593
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 519828738,
+      "center": {
+        "lat": 22.9172269,
+        "lon": 72.6557861
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 519839569,
+      "center": {
+        "lat": 22.9595202,
+        "lon": 72.6292308
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 519839570,
+      "center": {
+        "lat": 22.9587316,
+        "lon": 72.6293794
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 520116814,
+      "center": {
+        "lat": 22.9984282,
+        "lon": 72.6117486
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 520116817,
+      "center": {
+        "lat": 22.9975269,
+        "lon": 72.6119832
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 559508822,
+      "center": {
+        "lat": 23.1573751,
+        "lon": 72.5470685
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 602995032,
+      "center": {
+        "lat": 23.0540231,
+        "lon": 72.4936867
+      },
+      "tags": {
+        "bench": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 602995033,
+      "center": {
+        "lat": 23.0536018,
+        "lon": 72.4932104
+      },
+      "tags": {
+        "bench": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 602995041,
+      "center": {
+        "lat": 23.0242899,
+        "lon": 72.3856099
+      },
+      "tags": {
+        "bench": "yes",
+        "lit": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 602995042,
+      "center": {
+        "lat": 23.0240767,
+        "lon": 72.3856591
+      },
+      "tags": {
+        "bench": "yes",
+        "lit": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 602995057,
+      "center": {
+        "lat": 23.129096,
+        "lon": 72.0526088
+      },
+      "tags": {
+        "name": "Platform 2-3",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2;3",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 602995058,
+      "center": {
+        "lat": 23.1290618,
+        "lon": 72.0522922
+      },
+      "tags": {
+        "name": "Platform 1",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 602995059,
+      "center": {
+        "lat": 23.1292374,
+        "lon": 72.0526816
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 605818578,
+      "center": {
+        "lat": 23.0373658,
+        "lon": 71.955484
+      },
+      "tags": {
+        "bench": "yes",
+        "lit": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 605818579,
+      "center": {
+        "lat": 23.0371832,
+        "lon": 71.9557752
+      },
+      "tags": {
+        "bench": "yes",
+        "lit": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1006315615,
+      "center": {
+        "lat": 23.02518,
+        "lon": 72.5273974
+      },
+      "tags": {
+        "addr:city": "Ahmedabad",
+        "addr:postcode": "380015",
+        "addr:street": "Satellite Road",
+        "bench": "yes",
+        "building": "yes",
+        "highway": "platform",
+        "junction": "yes",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1006319273,
+      "center": {
+        "lat": 23.0261688,
+        "lon": 72.5241717
+      },
+      "tags": {
+        "bench": "yes",
+        "building": "yes",
+        "highway": "platform",
+        "name": "BRTS Star Bazar",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1006803615,
+      "center": {
+        "lat": 23.0458807,
+        "lon": 72.6147309
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1006803616,
+      "center": {
+        "lat": 23.0456265,
+        "lon": 72.6147447
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1101028012,
+      "center": {
+        "lat": 22.9977445,
+        "lon": 72.5371222
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "3",
+        "name": "APMC",
+        "name:gu": "એ પી એમ સી",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1101058047,
+      "center": {
+        "lat": 23.0676741,
+        "lon": 72.5740838
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "3",
+        "name": "Ranip",
+        "name:gu": "રાણીપ",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1101058050,
+      "center": {
+        "lat": 23.0135977,
+        "lon": 72.5492225
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "3",
+        "name": "Shreyas",
+        "name:gu": "શ્રેયસ",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1101058051,
+      "center": {
+        "lat": 23.0097229,
+        "lon": 72.5367523
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "3",
+        "name": "Rajiv Nagar",
+        "name:gu": "રાજીવ નગર",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1101058052,
+      "center": {
+        "lat": 23.0054989,
+        "lon": 72.5334928
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "3",
+        "name": "Jivraj Park",
+        "name:gu": "જીવરાજ પાર્ક",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1107146505,
+      "center": {
+        "lat": 23.0270955,
+        "lon": 72.5690238
+      },
+      "tags": {
+        "addr:city": "Ahmedabad",
+        "addr:postcode": "380006",
+        "building": "train_station",
+        "information": "yes",
+        "internet_access": "no",
+        "layer": "3",
+        "name": "Gandhigram",
+        "name:gu": "ગાંધીગ્રામ",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "GG",
+        "station": "subway",
+        "subway": "yes",
+        "tourism": "information",
+        "train": "yes",
+        "wheelchair": "limited",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1198134736,
+      "center": {
+        "lat": 23.0398414,
+        "lon": 72.5616768
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "1",
+        "name": "Stadium",
+        "name:gu": "સ્ટેડિયમ",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1198134737,
+      "center": {
+        "lat": 23.0407013,
+        "lon": 72.552973
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "1",
+        "name": "Commerce Sixth Road",
+        "name:gu": "કોમર્સ છ રસ્તા",
+        "network": "Ahmedabad Metro",
+        "network:wikidata": "Q1895288",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1198134738,
+      "center": {
+        "lat": 23.0458829,
+        "lon": 72.5348734
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "1",
+        "name": "Gurukul Road",
+        "name:gu": "ગુરુકુલ રોડ",
+        "network": "Ahmedabad Metro",
+        "network:wikidata": "Q1895288",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1198134739,
+      "center": {
+        "lat": 23.0481764,
+        "lon": 72.5244209
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "1",
+        "name": "Doordarshan Kendra",
+        "name:gu": "દૂરદર્શન કેન્દ્ર",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1198134744,
+      "center": {
+        "lat": 23.0676671,
+        "lon": 72.5657588
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "3",
+        "name": "Vadaj",
+        "name:gu": "વાડજ",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1198134745,
+      "center": {
+        "lat": 23.0561913,
+        "lon": 72.5623389
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "3",
+        "name": "Vijay Nagar",
+        "name:gu": "વિજય નગર",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1198134747,
+      "center": {
+        "lat": 23.0458371,
+        "lon": 72.564982
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "3",
+        "name": "Usmanpura",
+        "name:gu": "ઉસ્માનપુરા",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1198134751,
+      "center": {
+        "lat": 23.0448477,
+        "lon": 72.5435296
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "1",
+        "name": "Gujarat University Station",
+        "name:gu": "ગુજરાત યુનિવર્સિટી સ્ટેશન",
+        "network": "Ahmedabad Metro",
+        "network:wikidata": "Q1895288",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1198134752,
+      "center": {
+        "lat": 23.0372892,
+        "lon": 72.5672065
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "3",
+        "name": "Old High Court",
+        "name:gu": "જૂની હાઇ કોર્ટ",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1198140890,
+      "center": {
+        "lat": 22.9971397,
+        "lon": 72.667391
+      },
+      "tags": {
+        "air_conditioning": "yes",
+        "building": "train_station",
+        "ele": "2",
+        "internet_access": "yes",
+        "layer": "1",
+        "name": "Vastral Gam",
+        "name:gu": "વસ્ત્રાલ ગામ",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1198140891,
+      "center": {
+        "lat": 22.9997169,
+        "lon": 72.658889
+      },
+      "tags": {
+        "air_conditioning": "yes",
+        "building": "train_station",
+        "ele": "2",
+        "internet_access": "yes",
+        "layer": "1",
+        "name": "Nirant Cross Roads",
+        "name:gu": "નિરંત ક્રોસ રોડ",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1198140892,
+      "center": {
+        "lat": 23.0035988,
+        "lon": 72.6475942
+      },
+      "tags": {
+        "addr:city": "Ahmedabad",
+        "addr:street": "Vastral",
+        "air_conditioning": "yes",
+        "building": "train_station",
+        "ele": "2",
+        "internet_access": "yes",
+        "layer": "1",
+        "name": "Vastral",
+        "name:gu": "વસ્ત્રાલ",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1198140893,
+      "center": {
+        "lat": 23.0054703,
+        "lon": 72.6354063
+      },
+      "tags": {
+        "air_conditioning": "yes",
+        "building": "train_station",
+        "ele": "2",
+        "internet_access": "yes",
+        "layer": "1",
+        "name": "Rabari Colony",
+        "name:gu": "રબારી કોલોની",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1198140894,
+      "center": {
+        "lat": 23.0076672,
+        "lon": 72.6287279
+      },
+      "tags": {
+        "air_conditioning": "yes",
+        "building": "train_station",
+        "ele": "2",
+        "internet_access": "yes",
+        "layer": "2",
+        "name": "Amraiwadi",
+        "name:gu": "અમરીવાડી",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2019-05-18",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q1895288",
+        "wikipedia": "en:Ahmedabad Metro"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1198140895,
+      "center": {
+        "lat": 23.0106696,
+        "lon": 72.6180098
+      },
+      "tags": {
+        "air_conditioning": "yes",
+        "building": "train_station",
+        "ele": "2",
+        "internet_access": "yes",
+        "layer": "1",
+        "name": "Apparel Park",
+        "name:gu": "એપરલ પાર્ક",
+        "network": "Ahmedabad Metro",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1198140896,
+      "center": {
+        "lat": 23.0185053,
+        "lon": 72.5624076
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "3",
+        "name": "Paldi",
+        "name:gu": "પાલડી",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "operator:wikidata": "Q113158873",
+        "operator:wikipedia": "en:Gujarat Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikipedia": "en:List of Ahmedabad Metro stations"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1288731476,
+      "center": {
+        "lat": 23.0815189,
+        "lon": 72.5933647
+      },
+      "tags": {
+        "building": "transportation",
+        "bus": "yes",
+        "name": "Sabarmati Swimming Pool BRTS Stand",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1418561379,
+      "center": {
+        "lat": 23.0349572,
+        "lon": 72.5488773
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bus": "yes",
+        "covered": "yes",
+        "highway": "platform",
+        "name": "LD Engineering College",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "yes",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 2235713,
+      "center": {
+        "lat": 23.0140984,
+        "lon": 72.5646098
+      },
+      "tags": {
+        "name": "Paldi",
+        "operator": "AMTS",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 2249977,
+      "center": {
+        "lat": 23.0213378,
+        "lon": 72.5866896
+      },
+      "tags": {
+        "name": "BRTS",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 2249978,
+      "center": {
+        "lat": 23.028659,
+        "lon": 72.5922438
+      },
+      "tags": {
+        "name": "BRTS",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 2830398,
+      "center": {
+        "lat": 23.088928,
+        "lon": 72.5654746
+      },
+      "tags": {
+        "name": "79 Kalupur - Chenpur",
+        "network": "AMTS",
+        "operator": "AMTS",
+        "ref": "AMTS",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 8312433,
+      "center": {
+        "lat": 23.0238404,
+        "lon": 72.5872485
+      },
+      "tags": {
+        "alt_name": "East-West Corridor",
+        "colour": "blue",
+        "duration": "00:45:33",
+        "from": "Vastral Gam",
+        "interval": "00:18:00",
+        "name": "Blue Line: Vastral Gam → Thaltej Gam",
+        "name:gu": "પૂર્વ-પશ્ચિમ કોરિડોર: વસ્ત્રાલ ગામ → થલતેજ",
+        "network": "Ahmedabad Metro",
+        "network:wikidata": "Q1895288",
+        "opening_hours": "06:20-22:00",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "public_transport:version": "2",
+        "ref": "1",
+        "route": "subway",
+        "source:interval": "https://www.gujaratmetrorail.com/passenger-information/time-table/",
+        "to": "Thaltej Gam",
+        "type": "route",
+        "wikidata": "Q61990549",
+        "wikipedia": "en:Blue Line (Ahmedabad Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 8312443,
+      "center": {
+        "lat": 23.0472939,
+        "lon": 72.5644587
+      },
+      "tags": {
+        "alt_name": "Line 2",
+        "colour": "red",
+        "from": "APMC",
+        "name": "Red Line: APMC → Motera Stadium",
+        "network": "Ahmedabad Metro",
+        "network:wikidata": "Q1895288",
+        "public_transport:version": "2",
+        "ref": "2",
+        "route": "subway",
+        "source:interval": "https://www.gujaratmetrorail.com/passenger-information/time-table/",
+        "to": "Motera Stadium",
+        "type": "route",
+        "wikidata": "Q65081142",
+        "wikipedia": "en:Red Line (Ahmedabad Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 9521935,
+      "center": {
+        "lat": 23.0237846,
+        "lon": 72.5872361
+      },
+      "tags": {
+        "alt_name": "East-West Corridor",
+        "colour": "blue",
+        "duration": "00:43:46",
+        "from": "Thaltej Gam",
+        "interval": "00:18:00",
+        "name": "Blue Line: Thaltej Gam → Vastral Gam",
+        "name:gu": "પૂર્વ-પશ્ચિમ કોરિડોર: થલતેજ → વસ્ત્રાલ ગામ",
+        "network": "Ahmedabad Metro",
+        "network:wikidata": "Q1895288",
+        "opening_hours": "06:20-22:00",
+        "operator": "Gujarat Metro Rail Corporation Limited",
+        "public_transport:version": "2",
+        "ref": "1",
+        "route": "subway",
+        "source:interval": "https://www.gujaratmetrorail.com/passenger-information/time-table/",
+        "to": "Vastral Gam",
+        "type": "route",
+        "wikidata": "Q61990549",
+        "wikipedia": "en:Blue Line (Ahmedabad Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11141189,
+      "center": {
+        "lat": 25.8711193,
+        "lon": 74.7937428
+      },
+      "tags": {
+        "check_date": "2024-09-11",
+        "duration": "12:10",
+        "from": "New Delhi",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Western Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Sabarmati",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11141871,
+      "center": {
+        "lat": 25.8711406,
+        "lon": 74.7937428
+      },
+      "tags": {
+        "check_date": "2024-09-11",
+        "duration": "12:25",
+        "from": "Sabarmati",
+        "name": "Train Rajdhani Express 12957: Ahmedabad → New Delhi",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Western Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12957",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 14658372,
+      "center": {
+        "lat": 23.0472876,
+        "lon": 72.5645086
+      },
+      "tags": {
+        "alt_name": "Line 2",
+        "colour": "red",
+        "from": "Sector-1",
+        "name": "Red Line: Motera Stadium → APMC",
+        "network": "Ahmedabad Metro",
+        "network:wikidata": "Q1895288",
+        "public_transport:version": "2",
+        "ref": "2",
+        "route": "subway",
+        "source:interval": "https://www.gujaratmetrorail.com/passenger-information/time-table/",
+        "to": "APMC",
+        "type": "route",
+        "wikidata": "Q65081142",
+        "wikipedia": "en:Red Line (Ahmedabad Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17768948,
+      "center": {
+        "lat": 23.0760177,
+        "lon": 72.6308626
+      },
+      "tags": {
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18391194,
+      "center": {
+        "lat": 23.1189341,
+        "lon": 72.598698
+      },
+      "tags": {
+        "alt_name": "Line 3",
+        "colour": "#FFFF00",
+        "from": "Mahatma Mandir",
+        "name": "Yellow Line: Mahatma Mandir → Motera Stadium",
+        "network": "Ahmedabad Metro",
+        "network:wikidata": "Q1895288",
+        "public_transport:version": "2",
+        "ref": "3",
+        "route": "subway",
+        "source:interval": "https://www.gujaratmetrorail.com/passenger-information/time-table/",
+        "to": "Motera Stadium",
+        "type": "route",
+        "wikidata": "Q131402105",
+        "wikipedia": "en:Yellow Line (Ahmedabad Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18391195,
+      "center": {
+        "lat": 23.1684016,
+        "lon": 72.6308693
+      },
+      "tags": {
+        "alt_name": "Line 3",
+        "colour": "#FFFF00",
+        "from": "Motera Stadium",
+        "name": "Yellow Line: Motera Stadium → Mahatma Mandir",
+        "network": "Ahmedabad Metro",
+        "network:wikidata": "Q1895288",
+        "public_transport:version": "2",
+        "ref": "3",
+        "route": "subway",
+        "source:interval": "https://www.gujaratmetrorail.com/passenger-information/time-table/",
+        "to": "Mahatma Mandir",
+        "type": "route",
+        "wikidata": "Q131402105",
+        "wikipedia": "en:Yellow Line (Ahmedabad Metro)"
+      }
+    }
+  ]
+}

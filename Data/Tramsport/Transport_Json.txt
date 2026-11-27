@@ -1,0 +1,17 @@
+### Downlod transport data in json file
+### link : https://overpass-turbo.eu/
+
+
+[out:json][timeout:180];
+
+{{geocodeArea:Bengaluru, India}}->.searchArea;
+
+(
+  nwr["highway"="bus_stop"](area.searchArea);
+  nwr["public_transport"="platform"](area.searchArea);
+  nwr["railway"~"station|halt|tram_stop"](area.searchArea);
+  nwr["station"="subway"](area.searchArea);
+  relation["route"~"bus|subway|train"](area.searchArea);
+);
+
+out center tags;

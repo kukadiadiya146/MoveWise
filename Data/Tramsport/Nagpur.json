@@ -1,0 +1,1399 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-26T17:14:07Z",
+    "timestamp_areas_base": "2026-11-26T09:18:13Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 297649087,
+      "lat": 21.1269226,
+      "lon": 79.0825751,
+      "tags": {
+        "internet_access": "no",
+        "name": "Ajni",
+        "name:hi": "अजनी",
+        "network": "IR",
+        "operator": "CR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "AJNI",
+        "train": "yes",
+        "wikidata": "Q4699920",
+        "wikipedia": "en:Ajni railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 305221832,
+      "lat": 21.1575034,
+      "lon": 79.1188261,
+      "tags": {
+        "internet_access": "no",
+        "name": "Itwari Junction",
+        "network": "IR",
+        "old_ref": "ITR",
+        "operator": "SECR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "NITR",
+        "wikidata": "Q15228951",
+        "wikipedia": "en:Itwari railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2100210203,
+      "lat": 21.1678546,
+      "lon": 79.1409074,
+      "tags": {
+        "internet_access": "no",
+        "name": "Kalamna",
+        "network": "IR",
+        "operator": "SECR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KAV",
+        "train": "yes",
+        "wikidata": "Q43083494",
+        "wikipedia": "en:Kalamna railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2533246647,
+      "lat": 21.1468486,
+      "lon": 79.1127131,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Aychit Mandir Bus Stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2907529361,
+      "lat": 21.1412704,
+      "lon": 79.1593175,
+      "tags": {
+        "name": "Bhandewadi Halt",
+        "operator": "SECR",
+        "railway": "halt",
+        "ref": "BNWD",
+        "wikidata": "Q63369013"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2956824967,
+      "lat": 21.1256207,
+      "lon": 79.058625,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Abhayankar nagar bus stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3068214318,
+      "lat": 21.1463323,
+      "lon": 79.0699144,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Khurana",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4317844791,
+      "lat": 21.1537029,
+      "lon": 79.086261,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Railway Station",
+        "public_transport": "platform",
+        "shelter": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4483343790,
+      "lat": 21.1440066,
+      "lon": 79.0780498,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name:en": "Sitabardi bus terminal",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6161169128,
+      "lat": 21.1616785,
+      "lon": 79.0409214,
+      "tags": {
+        "bench": "yes",
+        "bin": "no",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Vayusena Nagar",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6841157974,
+      "lat": 21.1273846,
+      "lon": 79.0753978,
+      "tags": {
+        "name": "Rahate Colony",
+        "name:hi": "राहाटे कॉलनी",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "railway": "station",
+        "shelter": "yes",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q61367795"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6841157975,
+      "lat": 21.1281984,
+      "lon": 79.0825531,
+      "tags": {
+        "name": "Congress Nagar",
+        "name:hi": "काँग्रेस नगर",
+        "network": "Nagpur Metro",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "railway": "station",
+        "shelter": "yes",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q61367784"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6984042518,
+      "lat": 21.1071117,
+      "lon": 79.1191744,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Mhalgi Nagar Square",
+        "public_transport": "platform",
+        "survey:date": "2019-11-17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7021947185,
+      "lat": 21.1067453,
+      "lon": 79.1165376,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Sanjay Gandhi Nagar",
+        "public_transport": "platform",
+        "survey:date": "2019-11-17"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7049150985,
+      "lat": 21.1699068,
+      "lon": 79.1101322,
+      "tags": {
+        "addr:district": "Nagpur",
+        "addr:full": "774, Vaishali Nagar",
+        "addr:postcode": "440017",
+        "addr:state": "Maharashtra",
+        "name": "Zaveri Nursing Home, Nagpur",
+        "network": "Nagpur Metro",
+        "network:wikidata": "Q6959014",
+        "public_transport": "station",
+        "railway": "station",
+        "source": "OpenGovernmentData",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944681323,
+      "lat": 21.1513767,
+      "lon": 79.0904355,
+      "tags": {
+        "name": "नागपुर रेल्वे स्टेशन",
+        "name:en": "Nagpur Railway Station",
+        "name:mr": "नागपुर रेल्वे स्टेशन",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "wikidata": "Q61367918"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944685685,
+      "lat": 21.1795001,
+      "lon": 79.1097781,
+      "tags": {
+        "name": "Nari Road",
+        "name:mr": "नरी रोड",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q61367688"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944685774,
+      "lat": 21.1496469,
+      "lon": 79.110395,
+      "tags": {
+        "name": "Chitaroli Square",
+        "name:mr": "चितारओळी चौक",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q61367888"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944685834,
+      "lat": 21.1857923,
+      "lon": 79.1195065,
+      "tags": {
+        "name": "Automotive Square",
+        "name:mr": "ऑटोमोटिव्ह चौक",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "wikidata": "Q61367677"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686038,
+      "lat": 21.1510532,
+      "lon": 79.1029132,
+      "tags": {
+        "name": "Agrasen Square",
+        "name:mr": "अग्रसेन चौक",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "wheelchair": "yes",
+        "wikidata": "Q61367893"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686097,
+      "lat": 21.148325,
+      "lon": 79.1294936,
+      "tags": {
+        "name": "Ambedkar Square",
+        "name:mr": "आंबेडकर चौक",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "wikidata": "Q61070914"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686237,
+      "lat": 21.1686674,
+      "lon": 79.0924243,
+      "tags": {
+        "name": "Kadvi Square",
+        "name:mr": "कडवी चौक",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q61367720"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686405,
+      "lat": 21.1529727,
+      "lon": 79.094916,
+      "tags": {
+        "name": "Dosar Vaisya Square",
+        "name:mr": "दोसर वैश्य चौक",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "wikidata": "Q61367905"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686439,
+      "lat": 21.1480272,
+      "lon": 79.1364057,
+      "tags": {
+        "name": "Vaishnodevi Square",
+        "name:mr": "वैष्णोदेवी चौक",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "wikidata": "Q61367872"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686824,
+      "lat": 21.148814,
+      "lon": 79.1182431,
+      "tags": {
+        "name": "Telephone Exchange",
+        "name:mr": "टेलिफोन एक्सचेंज",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "wikidata": "Q61367880"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686882,
+      "lat": 21.1736873,
+      "lon": 79.1007283,
+      "tags": {
+        "name": "Indora Square",
+        "name:mr": "इंदोरा चौक",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q61367714"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944687024,
+      "lat": 21.1616305,
+      "lon": 79.083725,
+      "tags": {
+        "name": "Gaddi Godam Square",
+        "name:mr": "गड्डीगोदाम चौक",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q61367753"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944687085,
+      "lat": 21.1501485,
+      "lon": 79.148823,
+      "tags": {
+        "name": "Prajapati Nagar",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PJN",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q61367864",
+        "wikipedia": "en:Prajapati Nagar metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944687375,
+      "lat": 21.1459896,
+      "lon": 79.0897729,
+      "tags": {
+        "name": "Cotton Market",
+        "name:mr": "कॉटन मार्केट",
+        "railway": "station",
+        "station": "subway"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9066500976,
+      "lat": 21.0660407,
+      "lon": 79.0558315,
+      "tags": {
+        "name": "New Airport",
+        "name:hi": "नवीन विमानतळ",
+        "network": "Nagpur Metro",
+        "operator": "MahaMetro",
+        "railway": "station",
+        "station": "subway",
+        "wikidata": "Q55074904"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11368300687,
+      "lat": 21.1543646,
+      "lon": 79.081477,
+      "tags": {
+        "name": "Kasturchand Park",
+        "name:hi": "कस्तुरचंद पार्क",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q61367761"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11368300688,
+      "lat": 21.1466946,
+      "lon": 79.0806347,
+      "tags": {
+        "name": "Zero Mile",
+        "name:hi": "झीरो माईल",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q61367770"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11368300689,
+      "lat": 21.1402262,
+      "lon": 79.0871588,
+      "tags": {
+        "name": "Sitabuldi",
+        "name:hi": "सीताबर्डी",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q59155303"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11368300690,
+      "lat": 21.109139,
+      "lon": 79.0696114,
+      "tags": {
+        "name": "Chhatrapati Square",
+        "name:hi": "छत्रपती चौक",
+        "network": "Nagpur Metro",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11368300691,
+      "lat": 21.1182122,
+      "lon": 79.0721071,
+      "tags": {
+        "name": "Ajni Square",
+        "name:hi": "अजनी चौक",
+        "network": "Nagpur Metro",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q61367800"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11368300692,
+      "lat": 21.0963504,
+      "lon": 79.0663192,
+      "tags": {
+        "name": "Ujjwal Nagar",
+        "name:hi": "उज्जवल नगर",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q61367824"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11368300693,
+      "lat": 21.1036395,
+      "lon": 79.068179,
+      "tags": {
+        "name": "Jaiprakash Nagar",
+        "name:hi": "जयप्रकाश नगर",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "JPN",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q61367813"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11368300694,
+      "lat": 21.0862162,
+      "lon": 79.0637884,
+      "tags": {
+        "name": "Airport",
+        "name:hi": "विमानतळ",
+        "network": "Nagpur Metro",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q61367834"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11368300695,
+      "lat": 21.0790559,
+      "lon": 79.0605257,
+      "tags": {
+        "name": "Airport South",
+        "name:hi": "दक्षिण विमानतळ",
+        "network": "Nagpur Metro",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q61367840"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11369581741,
+      "lat": 21.1383147,
+      "lon": 79.0700943,
+      "tags": {
+        "name": "Institute of Engineers",
+        "name:hi": "इन्स्टिट्यूट ऑफ इंजिनीअर्स",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q61367931"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11369581742,
+      "lat": 21.1407181,
+      "lon": 79.0778268,
+      "tags": {
+        "name": "Jhasi Rani Square",
+        "name:hi": "झाशी राणी चौक",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q61367928"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11369581743,
+      "lat": 21.121523,
+      "lon": 79.0294117,
+      "tags": {
+        "name": "Rachna Ring Road",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q61367971"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11369581744,
+      "lat": 21.1187853,
+      "lon": 79.0194659,
+      "tags": {
+        "name": "Vasudev Nagar",
+        "name:hi": "वासुदेव नगर",
+        "network": "Nagpur Metro",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q61367984"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11371112352,
+      "lat": 21.1362125,
+      "lon": 79.0616442,
+      "tags": {
+        "electrified": "contact_line",
+        "gauge": "1435",
+        "name": "Shankar Nagar Square",
+        "network": "Nagpur Metro",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "public_transport:version": "2",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q55074918",
+        "wikipedia": "en:Nagpur Metro"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11371112353,
+      "lat": 21.1329162,
+      "lon": 79.054798,
+      "tags": {
+        "electrified": "contact_line",
+        "gauge": "1435",
+        "name": "LAD College",
+        "network": "Nagpur Metro",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "public_transport:version": "2",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q55074918",
+        "wikipedia": "en:Nagpur Metro"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11371112354,
+      "lat": 21.1286919,
+      "lon": 79.0457448,
+      "tags": {
+        "electrified": "contact_line",
+        "gauge": "1435",
+        "name": "Ambazari Lake",
+        "network": "Nagpur Metro",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "public_transport:version": "2",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q55074918",
+        "wikipedia": "en:Nagpur Metro"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11371112355,
+      "lat": 21.1233162,
+      "lon": 79.0420532,
+      "tags": {
+        "electrified": "contact_line",
+        "gauge": "1435",
+        "name": "Subhash Nagar",
+        "name:hi": "सुभाष नगर",
+        "network": "Nagpur Metro",
+        "operator": "MahaMetro",
+        "public_transport": "station",
+        "public_transport:version": "2",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q55074918",
+        "wikipedia": "en:Nagpur Metro"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11576006643,
+      "lat": 21.1784942,
+      "lon": 79.0453187,
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "name": "Friends Colony Bus Stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11576006644,
+      "lat": 21.178535,
+      "lon": 79.0457779,
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "name": "Friends Colony Bus Stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12545947528,
+      "lat": 21.1130628,
+      "lon": 79.11419,
+      "tags": {
+        "bench": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Nag mandir",
+        "public_transport": "platform",
+        "shelter": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12545973169,
+      "lat": 21.1157788,
+      "lon": 79.11068,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ayodhya T-point",
+        "public_transport": "platform",
+        "shelter": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12596228287,
+      "lat": 21.184492,
+      "lon": 79.1257987,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13360738966,
+      "lat": 21.1523731,
+      "lon": 79.0882365,
+      "tags": {
+        "name": "Nagpur Junction railway station",
+        "network": "IR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "NGP",
+        "train": "yes",
+        "wikidata": "Q6959021"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13455877401,
+      "lat": 21.2075272,
+      "lon": 79.0771566,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Koradi Naka",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13455877501,
+      "lat": 21.2074257,
+      "lon": 79.0774049,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Koradi Naka"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14051307223,
+      "lat": 21.1950256,
+      "lon": 79.0902662,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Nara Bus Stand (jaripatka)",
+        "operator": "Nagpur Mahanagar Parivahan Limited (NMPL)",
+        "public_transport": "platform",
+        "ref": "23"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14051520862,
+      "lat": 21.1112112,
+      "lon": 79.0241302,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "jaitala last bustop",
+        "operator": "NMC",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 760488232,
+      "center": {
+        "lat": 21.1679358,
+        "lon": 79.1406289
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 760488233,
+      "center": {
+        "lat": 21.1680278,
+        "lon": 79.1402372
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 813482196,
+      "center": {
+        "lat": 21.1577636,
+        "lon": 79.1208824
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 813482197,
+      "center": {
+        "lat": 21.1576247,
+        "lon": 79.1213082
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 813482198,
+      "center": {
+        "lat": 21.157167,
+        "lon": 79.1197539
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 879545216,
+      "center": {
+        "lat": 21.1518794,
+        "lon": 79.0889026
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "lit": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "Platform 6/7",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 879545217,
+      "center": {
+        "lat": 21.1521441,
+        "lon": 79.088789
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "lit": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "4;5",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 879545218,
+      "center": {
+        "lat": 21.1521148,
+        "lon": 79.0883495
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "covered": "yes",
+        "departures_board": "realtime",
+        "lit": "yes",
+        "name": "Platform 1",
+        "network": "Plarform 1",
+        "public_transport": "platform",
+        "railway": "platform",
+        "shelter": "yes",
+        "surface": "paving_stones",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 879545219,
+      "center": {
+        "lat": 21.1523615,
+        "lon": 79.0886659
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "lit": "no",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2;3",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1180968850,
+      "center": {
+        "lat": 21.149639,
+        "lon": 79.1103942
+      },
+      "tags": {
+        "addr:city": "Nagpur",
+        "addr:postcode": "440002",
+        "addr:street": "Central Avenue Road",
+        "internet_access": "no",
+        "name": "Chitroli Square",
+        "network": "Nagpur Metro",
+        "network:wikidata": "Q6959014",
+        "public_transport": "station",
+        "railway": "station",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1218447694,
+      "center": {
+        "lat": 21.1275417,
+        "lon": 79.0832381
+      },
+      "tags": {
+        "public_transport": "platform",
+        "ref": "2;3",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1218447695,
+      "center": {
+        "lat": 21.1275904,
+        "lon": 79.0831108
+      },
+      "tags": {
+        "public_transport": "platform",
+        "ref": "1",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1311677205,
+      "center": {
+        "lat": 21.150281,
+        "lon": 79.0896133
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "Platform 8",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 9565725,
+      "center": {
+        "lat": 21.117593,
+        "lon": 79.0837819
+      },
+      "tags": {
+        "colour": "orange",
+        "duration": "00:38:50",
+        "from": "Khapri",
+        "interval": "00:15:00",
+        "name": "Orange Line: Khapri → Automotive Square",
+        "network": "Nagpur Metro",
+        "network:wikidata": "Q6959014",
+        "opening_hours": "06:00-22:00",
+        "operator": "MahaMetro",
+        "public_transport:version": "2",
+        "ref": "Orange Line",
+        "route": "subway",
+        "source:interval": "https://www.metrorailnagpur.com/time-table",
+        "to": "Automotive Square",
+        "type": "route",
+        "wikidata": "Q61996404",
+        "wikipedia": "en:Orange Line (Nagpur Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 9571556,
+      "center": {
+        "lat": 21.1175725,
+        "lon": 79.0838126
+      },
+      "tags": {
+        "colour": "orange",
+        "duration": "00:38:50",
+        "from": "Automotive Square",
+        "interval": "00:15:00",
+        "name": "Orange Line: Automotive Square → Khapri",
+        "network": "Nagpur Metro",
+        "network:wikidata": "Q6959014",
+        "opening_hours": "06:00-22:00",
+        "operator": "MahaMetro",
+        "public_transport:version": "2",
+        "ref": "Orange Line",
+        "route": "subway",
+        "source:interval": "https://www.metrorailnagpur.com/time-table",
+        "to": "Khapri",
+        "type": "route",
+        "wikidata": "Q61996404",
+        "wikipedia": "en:Orange Line (Nagpur Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 10659361,
+      "center": {
+        "lat": 21.1320993,
+        "lon": 79.0752892
+      },
+      "tags": {
+        "colour": "aqua",
+        "duration": "00:37:55",
+        "from": "Prajapati Nagar",
+        "interval": "00:15:00",
+        "name": "Aqua Line: Prajapati Nagar → Lokmanya Nagar",
+        "network": "Nagpur Metro",
+        "network:wikidata": "Q6959014",
+        "opening_hours": "06:00-22:00",
+        "operator": "MahaMetro",
+        "public_transport:version": "2",
+        "ref": "Aqua Line",
+        "route": "subway",
+        "source:interval": "https://www.metrorailnagpur.com/time-table",
+        "to": "Lokmanya Nagar",
+        "type": "route",
+        "wikidata": "Q62051025",
+        "wikipedia": "en:Aqua Line (Nagpur Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 10659362,
+      "center": {
+        "lat": 21.1321323,
+        "lon": 79.0752652
+      },
+      "tags": {
+        "colour": "aqua",
+        "duration": "00:37:55",
+        "from": "Lokmanya Nagar",
+        "interval": "00:15:00",
+        "name": "Aqua Line: Lokmanya Nagar → Prajapati Nagar",
+        "network": "Nagpur Metro",
+        "network:wikidata": "Q6959014",
+        "opening_hours": "06:00-22:00",
+        "operator": "MahaMetro",
+        "public_transport:version": "2",
+        "ref": "Aqua Line",
+        "route": "subway",
+        "source:interval": "https://www.metrorailnagpur.com/time-table",
+        "to": "Prajapati Nagar",
+        "type": "route",
+        "wikidata": "Q62051025",
+        "wikipedia": "en:Aqua Line (Nagpur Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11217578,
+      "center": {
+        "lat": 22.9955543,
+        "lon": 76.2101414
+      },
+      "tags": {
+        "from": "Hyderabad Deccan Nampally",
+        "name": "Dakshin Superfast Express: Hyderabad => Delhi",
+        "network": "SuperFast",
+        "operator": "South Central Railway",
+        "public_transport:version": "2",
+        "route": "train",
+        "to": "Hazrat Nizamuddin",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11217579,
+      "center": {
+        "lat": 22.9914971,
+        "lon": 78.4097164
+      },
+      "tags": {
+        "from": "Hazrat Nizamuddin",
+        "name": "Dakshin Superfast Express: Delhi => Hyderabad",
+        "network": "SuperFast",
+        "operator": "South Central Railway",
+        "public_transport:version": "2",
+        "route": "train",
+        "to": "Hyderabad Deccan Nampally",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11302095,
+      "center": {
+        "lat": 20.7840663,
+        "lon": 78.2769936
+      },
+      "tags": {
+        "check_date": "2024-08-02",
+        "duration": "33:30",
+        "from": "Hazrat Nizamuddin",
+        "name": "Train Rajdhani Express 22692: Hazrat Nizamuddin → Bengaluru",
+        "name:kn": "ರಾಜಧಾನಿ ಎಕ್ಸ್ಪ್ರೆಸ್",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "South Western Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "22692",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Bengaluru City Junction",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11302587,
+      "center": {
+        "lat": 20.7833241,
+        "lon": 78.2766821
+      },
+      "tags": {
+        "check_date": "2024-08-02",
+        "duration": "33:30",
+        "from": "Bengaluru City Junction",
+        "name": "Train Rajdhani Express 22691: Bengaluru → Hazrat Nizamuddin",
+        "name:kn": "ರಾಜಧಾನಿ ಎಕ್ಸ್ಪ್ರೆಸ್",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "South Western Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "22691",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Hazrat Nizamuddin",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13012799,
+      "center": {
+        "lat": 20.8373133,
+        "lon": 78.9480528
+      },
+      "tags": {
+        "from": "MGR Chennai Central",
+        "name": "M.G.R. Chennai Rajdhani Express",
+        "network": "Northern Railways",
+        "operator": "Indian Railways",
+        "public_transport:version": "2",
+        "ref": "12433",
+        "route": "train",
+        "to": "Hazrat Nizamuddin",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13014373,
+      "center": {
+        "lat": 24.8716523,
+        "lon": 79.6957003
+      },
+      "tags": {
+        "alt_name": "Bilaspur Rajdhani Express",
+        "check_date": "2024-09-26",
+        "duration": "20:40",
+        "from": "Bilaspur Junction",
+        "name": "Train Rajdhani Express 12441: Bilaspur → New Delhi",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12441",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Nagpur Junction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 16054032,
+      "center": {
+        "lat": 23.0123267,
+        "lon": 78.4096518
+      },
+      "tags": {
+        "check_date": "2024-08-02",
+        "duration": "21:50",
+        "from": "Secunderabad Junction",
+        "name": "Train Duronto Express 12285: Secunderabad → Hazrat Nizamuddin",
+        "network": "Duronto Express",
+        "operator": "South Central Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12285",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Hazrat Nizamuddin",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17900679,
+      "center": {
+        "lat": 23.0114764,
+        "lon": 78.4098314
+      },
+      "tags": {
+        "check_date": "2024-08-02",
+        "duration": "22:25",
+        "from": "Hazrat Nizamuddin",
+        "name": "Train Duronto Express 12286: Hazrat Nizamuddin → Secunderabad",
+        "network": "Duronto Express",
+        "operator": "South Central Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12286",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Secunderabad Junction",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18091482,
+      "center": {
+        "lat": 24.8716771,
+        "lon": 79.6957003
+      },
+      "tags": {
+        "alt_name": "Bilaspur Rajdhani Express",
+        "check_date": "2024-09-26",
+        "duration": "20:35",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 12442: New Delhi → Bilaspur",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12442",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Bilaspur Junction",
+        "type": "route",
+        "via": "Nagpur Junction"
+      }
+    }
+  ]
+}

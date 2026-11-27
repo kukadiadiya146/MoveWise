@@ -1,0 +1,1139 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-26T17:16:08Z",
+    "timestamp_areas_base": "2026-11-26T09:18:13Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 312815797,
+      "lat": 25.5823023,
+      "lon": 85.0463248,
+      "tags": {
+        "alt_name:ur": "داناپور",
+        "name": "Danapur",
+        "name:en": "Danapur",
+        "name:ur": "دانا پور",
+        "operator": "ECR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "DNR",
+        "train": "yes",
+        "wikidata": "Q5214928",
+        "wikipedia": "en:Danapur railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 312818321,
+      "lat": 25.5496823,
+      "lon": 85.1190424,
+      "tags": {
+        "name": "Parsa Bazar",
+        "network": "IR",
+        "operator": "ECR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PRBZ",
+        "train": "yes",
+        "wikidata": "Q30593337",
+        "wikipedia": "en:Parsa Bazar railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1133738533,
+      "lat": 25.6216198,
+      "lon": 85.0688695,
+      "tags": {
+        "name": "Patliputra",
+        "network": "IR",
+        "operator": "ECR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PPTA",
+        "train": "yes",
+        "wikidata": "Q15265674"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3904712117,
+      "lat": 25.5876533,
+      "lon": 85.238043,
+      "tags": {
+        "name": "Patna Ghat",
+        "name:hi": "पटना घाट",
+        "operator": "ECR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PTG",
+        "train": "yes",
+        "was:railway": "station",
+        "wikidata": "Q30593332",
+        "wikipedia": "en:Patna Ghat railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3914635663,
+      "lat": 25.6204503,
+      "lon": 85.0976251,
+      "tags": {
+        "addr:city": "Patna",
+        "addr:housenumber": "Baba Chowk",
+        "addr:postcode": "800024",
+        "addr:street": "Keshri Nagar",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Baba Chowk Bus Stand",
+        "note": "A popular place & an important landmark and public utility point of interest; It is a juncture for North Patel Nagar, Keshri Nagar & Rajeev Nagar, It has yellow bus that provide in & outgoing transport services to other places in Patna, Bihar, India.",
+        "operator": "Sanu Singh",
+        "public_transport": "platform",
+        "website": "https://plus.google.com/b/107165962364315279056/+BabaChowkPatna/posts/p/pub?gmbpt=true&hl=en-GB"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5768199586,
+      "lat": 25.5959928,
+      "lon": 85.1174602,
+      "tags": {
+        "addr:city": "Patna",
+        "name": "Sachiwalaya",
+        "operator": "ECR",
+        "railway": "halt",
+        "ref": "SCY",
+        "wikidata": "Q30593340"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6086075040,
+      "lat": 25.6155274,
+      "lon": 85.1479997,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Udyog Bhawan",
+        "name:hi": "उद्योग भवन",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6087723770,
+      "lat": 25.6191267,
+      "lon": 85.1511109,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "BN College",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6087725440,
+      "lat": 25.6184335,
+      "lon": 85.1478415,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Gandhi Maidan",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6087840057,
+      "lat": 25.6195271,
+      "lon": 85.1538423,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Civil Court",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6087844483,
+      "lat": 25.6200266,
+      "lon": 85.1581066,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Patna Medical College",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6265753042,
+      "lat": 25.6449045,
+      "lon": 85.0795938,
+      "tags": {
+        "name": "Digha Bridge Halt",
+        "operator": "ECR",
+        "public_transport": "station",
+        "railway": "halt",
+        "ref": "DGBH",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7572390826,
+      "lat": 25.5859403,
+      "lon": 85.2306381,
+      "tags": {
+        "addr:city": "Patna",
+        "name": "Patna Sahib",
+        "operator": "ECR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PNC",
+        "train": "yes",
+        "wikidata": "Q7145116",
+        "wikipedia": "en:Patna Sahib railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7572390827,
+      "lat": 25.5977248,
+      "lon": 85.2042559,
+      "tags": {
+        "addr:city": "Patna",
+        "name": "Gulzarbagh Railway Station",
+        "network": "IR",
+        "operator": "ECR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "GZH",
+        "train": "yes",
+        "wikidata": "Q5617965",
+        "wikipedia": "en:Gulzarbagh railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7572390828,
+      "lat": 25.6032109,
+      "lon": 85.1376861,
+      "tags": {
+        "name": "Patna Junction",
+        "name:en": "Patna Junction",
+        "name:hi": "पटना जंक्शन",
+        "operator": "ECR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PNBE",
+        "train": "yes",
+        "wikidata": "Q15265677",
+        "wikipedia": "en:Patna Junction railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944666582,
+      "lat": 25.5847457,
+      "lon": 85.1635946,
+      "tags": {
+        "name": "Khemnichak",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q135412343"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944685821,
+      "lat": 25.5856705,
+      "lon": 85.1867521,
+      "tags": {
+        "name": "Zero Mile",
+        "name:hi": "ज़ीरो माइल",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q135412302"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686284,
+      "lat": 25.6023197,
+      "lon": 85.1626345,
+      "tags": {
+        "construction": "station",
+        "construction:railway": "station",
+        "name": "Rajendra Nagar Station",
+        "public_transport": "station",
+        "railway": "construction",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686703,
+      "lat": 25.6081428,
+      "lon": 85.1663911,
+      "tags": {
+        "construction": "station",
+        "construction:railway": "station",
+        "name": "Moin-ul-Haq Stadium",
+        "railway": "construction",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q124333661"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944687362,
+      "lat": 25.5854746,
+      "lon": 85.1735758,
+      "tags": {
+        "name": "Bhootnath",
+        "name:hi": "भूतनाथ",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q135412342"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8026641158,
+      "lat": 25.6030071,
+      "lon": 85.1623451,
+      "tags": {
+        "is_in": "Patna",
+        "name": "Rajendra Nagar Terminal (Patna)",
+        "name:hi": "राजेंद्र नगर टर्मिनल",
+        "name:ur": "راجندر نگر ٹرمینل",
+        "operator": "ECR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "RJPB",
+        "train": "yes",
+        "wikidata": "Q7286007",
+        "wikipedia": "en:Rajendra Nagar Terminal railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10137999813,
+      "lat": 25.6293686,
+      "lon": 85.1046236,
+      "tags": {
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11849860005,
+      "lat": 25.6010755,
+      "lon": 85.1739067,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Nalanda Medical College Bus Stop",
+        "operator": "BSRTC",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12162968290,
+      "lat": 25.5866072,
+      "lon": 85.0802796,
+      "tags": {
+        "addr:city": "patna",
+        "addr:postcode": "801505",
+        "addr:street": "Phulwari Sharif",
+        "name": "Phulwari Sharif",
+        "operator": "ECR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PWS",
+        "train": "yes",
+        "wikidata": "Q16898365",
+        "wikipedia": "en:Phulwari Sharif railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13234324383,
+      "lat": 25.5935082,
+      "lon": 85.1571167,
+      "tags": {
+        "name": "Malahi Pakri",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q135412326"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14377972203,
+      "lat": 25.6104401,
+      "lon": 85.1328607,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "NIT Patna"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14377976502,
+      "lat": 25.6064826,
+      "lon": 85.1336658,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "ISKCON Temple / Ashok Cinema"
+      }
+    },
+    {
+      "type": "way",
+      "id": 416465752,
+      "center": {
+        "lat": 25.6029178,
+        "lon": 85.1378374
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 4-5",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "4;5",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 416465753,
+      "center": {
+        "lat": 25.6027214,
+        "lon": 85.1376687
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 6-7",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "6;7",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 416465754,
+      "center": {
+        "lat": 25.6019267,
+        "lon": 85.1370472
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 10",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "10",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 416465755,
+      "center": {
+        "lat": 25.6019168,
+        "lon": 85.1368486
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 8-9",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "8;9",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 416465756,
+      "center": {
+        "lat": 25.6029234,
+        "lon": 85.1366251
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 1",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 416465757,
+      "center": {
+        "lat": 25.6027573,
+        "lon": 85.1368269
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 2-3",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2;3",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 428435455,
+      "center": {
+        "lat": 25.5957986,
+        "lon": 85.116705
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 428435456,
+      "center": {
+        "lat": 25.5956691,
+        "lon": 85.1167675
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 626667469,
+      "center": {
+        "lat": 25.6027774,
+        "lon": 85.1634411
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "covered": "yes",
+        "passenger_information_display": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "shelter": "no",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 626667470,
+      "center": {
+        "lat": 25.6031282,
+        "lon": 85.1620304
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "covered": "yes",
+        "passenger_information_display": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2;3",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 626667471,
+      "center": {
+        "lat": 25.6032929,
+        "lon": 85.1619245
+      },
+      "tags": {
+        "bench": "yes",
+        "covered": "yes",
+        "passenger_information_display": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 698904580,
+      "center": {
+        "lat": 25.5502036,
+        "lon": 85.1190285
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 698904586,
+      "center": {
+        "lat": 25.5500825,
+        "lon": 85.1192441
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1258365305,
+      "center": {
+        "lat": 25.6065789,
+        "lon": 85.141636
+      },
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1314098529,
+      "center": {
+        "lat": 25.5865113,
+        "lon": 85.0802309
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1314098530,
+      "center": {
+        "lat": 25.5866709,
+        "lon": 85.0802683
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1314112512,
+      "center": {
+        "lat": 25.5830543,
+        "lon": 85.0500414
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "source": "Esri World Imagery (2024-09-08)",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1314112513,
+      "center": {
+        "lat": 25.5823282,
+        "lon": 85.0463207
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2;3",
+        "source": "Esri World Imagery (2024-09-08)",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1314112515,
+      "center": {
+        "lat": 25.5822484,
+        "lon": 85.047095
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "4;5",
+        "source": "Esri World Imagery (2024-09-08)",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1314112517,
+      "center": {
+        "lat": 25.5820716,
+        "lon": 85.0423334
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "source": "Esri World Imagery (2024-09-08)",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1314112521,
+      "center": {
+        "lat": 25.5821116,
+        "lon": 85.0474398
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "6",
+        "source": "Esri World Imagery (2024-09-08)",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1314293756,
+      "center": {
+        "lat": 25.6214904,
+        "lon": 85.0686887
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "4;5",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1314293757,
+      "center": {
+        "lat": 25.6215269,
+        "lon": 85.06885
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2;3",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1314293763,
+      "center": {
+        "lat": 25.6449245,
+        "lon": 85.0795392
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1314293764,
+      "center": {
+        "lat": 25.644875,
+        "lon": 85.0796689
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1370817419,
+      "center": {
+        "lat": 25.602404,
+        "lon": 85.1333334
+      },
+      "tags": {
+        "bench": "no",
+        "covered": "yes",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "no",
+        "sign": "no"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1442310548,
+      "center": {
+        "lat": 25.5857214,
+        "lon": 85.1867706
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1442310549,
+      "center": {
+        "lat": 25.5856161,
+        "lon": 85.1867773
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1442310558,
+      "center": {
+        "lat": 25.576366,
+        "lon": 85.1897089
+      },
+      "tags": {
+        "layer": "2",
+        "level": "2",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1442330710,
+      "center": {
+        "lat": 25.5854244,
+        "lon": 85.173668
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1442330711,
+      "center": {
+        "lat": 25.5855351,
+        "lon": 85.1736673
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1442330717,
+      "center": {
+        "lat": 25.593538,
+        "lon": 85.157104
+      },
+      "tags": {
+        "bridge": "yes",
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1442330718,
+      "center": {
+        "lat": 25.5935273,
+        "lon": 85.1572113
+      },
+      "tags": {
+        "bridge": "yes",
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11160449,
+      "center": {
+        "lat": 25.6288744,
+        "lon": 82.781416
+      },
+      "tags": {
+        "alt_name": "Howrah Rajdhani Express (via Patna);Kolkata Rajdhani Express (via Patna)",
+        "check_date": "2024-08-26",
+        "duration": "19:25",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 12306: New Delhi → Howrah (via Patna)",
+        "network": "Rajdhani Express",
+        "operator": "Eastern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12306",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Howrah Junction",
+        "type": "route",
+        "via": "Patna Junction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13011099,
+      "center": {
+        "lat": 26.8860491,
+        "lon": 86.286517
+      },
+      "tags": {
+        "from": "Dibrugarh Town",
+        "name": "Dibrugarh Town Rajdhani Express (via Danapur)",
+        "operator": "Indian Railway",
+        "public_transport:version": "2",
+        "ref": "12423",
+        "route": "train",
+        "to": "New Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13015426,
+      "center": {
+        "lat": 26.2318062,
+        "lon": 85.2455366
+      },
+      "tags": {
+        "alt_name": "Agartala Tejas Rajdhani Express",
+        "check_date": "2024-09-25",
+        "duration": "43:40",
+        "from": "Agartala",
+        "name": "Train Rajdhani Express 20501: Agartala → Anand Vihar Terminal",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northeast Frontier Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20501",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Anand Vihar Terminal",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17977459,
+      "center": {
+        "lat": 25.6288004,
+        "lon": 82.7808922
+      },
+      "tags": {
+        "alt_name": "Howrah Rajdhani Express (via Patna);Kolkata Rajdhani Express (via Patna)",
+        "check_date": "2024-08-26",
+        "duration": "20:00",
+        "from": "Howrah Junction",
+        "name": "Train Rajdhani Express 12305: Howrah → New Delhi (via Patna)",
+        "network": "Rajdhani Express",
+        "operator": "Eastern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12305",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Patna Junction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18087010,
+      "center": {
+        "lat": 26.2318802,
+        "lon": 85.2454761
+      },
+      "tags": {
+        "alt_name": "Agartala Tejas Rajdhani Express",
+        "check_date": "2024-09-25",
+        "duration": "43:50",
+        "from": "Anand Vihar Terminal",
+        "name": "Train Rajdhani Express 20502: Anand Vihar Terminal → Agartala",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northeast Frontier Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20502",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Agartala",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19717508,
+      "center": {
+        "lat": 25.5849795,
+        "lon": 85.1741086
+      },
+      "tags": {
+        "colour": "#4169E1",
+        "from": "Patliputra Bus Terminal",
+        "name": "Blue Line: Patliputra Bus Terminal → Malahi Pakri",
+        "network": "Patna Metro",
+        "public_transport:version": "2",
+        "ref": "2",
+        "route": "subway",
+        "to": "Malahi Pakri",
+        "type": "route",
+        "wikidata": "Q135419189",
+        "wikipedia": "en:Blue Line (Patna Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19717509,
+      "center": {
+        "lat": 25.5849596,
+        "lon": 85.1741631
+      },
+      "tags": {
+        "colour": "#4169E1",
+        "from": "Malahi Pakri",
+        "name": "Blue Line: Malahi Pakri → Patliputra Bus Terminal",
+        "network": "Patna Metro",
+        "public_transport:version": "2",
+        "ref": "2",
+        "route": "subway",
+        "to": "Patliputra Bus Terminal",
+        "type": "route",
+        "wikidata": "Q135419189",
+        "wikipedia": "en:Blue Line (Patna Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19978515,
+      "center": {
+        "lat": 26.3882345,
+        "lon": 83.024556
+      },
+      "tags": {
+        "distance": "522",
+        "duration": "10:05",
+        "from": "Patliputra(PPTA)",
+        "name": "Train Patliputra Lucknow Junction Express 15033: Patliputra → Lucknow Junction",
+        "network": "ECR;NER",
+        "operator": "IR",
+        "ref": "15033",
+        "route": "train",
+        "to": "Lucknow Junction(LJN)",
+        "type": "route",
+        "via": "Dighwara(DGA);Chhapra Junction(CPR);Deoria Sadar(DEOS);Gonda(GD);Badshahnagar(BZN)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 20049837,
+      "center": {
+        "lat": 24.6965243,
+        "lon": 85.7025583
+      },
+      "tags": {
+        "from": "Patna Junction",
+        "name": "Train Gangadamodar Express 13330: Patna Junction → Dhanbad Junction",
+        "network": "IR",
+        "operator": "ECR",
+        "ref": "13330",
+        "route": "train",
+        "to": "Dhanbad Junction",
+        "type": "route",
+        "via": "Gaya Junction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 20055720,
+      "center": {
+        "lat": 24.6965243,
+        "lon": 85.7025359
+      },
+      "tags": {
+        "from": "Dhanbad Junction",
+        "name": "Train Gangadamodar Express 13329: Dhanbad Junction → Patna Junction",
+        "network": "IR",
+        "operator": "ECR",
+        "ref": "13329",
+        "route": "train",
+        "to": "Patna Junction",
+        "type": "route",
+        "via": "Gaya Junction"
+      }
+    }
+  ]
+}

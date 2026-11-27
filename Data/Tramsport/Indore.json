@@ -1,0 +1,2705 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-26T02:38:36Z",
+    "timestamp_areas_base": "2026-11-26T02:17:08Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 560706957,
+      "lat": 22.7170064,
+      "lon": 75.8684722,
+      "tags": {
+        "historic:ref": "INDM",
+        "internet_access": "no",
+        "name": "Indore Junction",
+        "name:hi": "इंदौर जंक्शन",
+        "name:ur": "اندور جنکشن",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "INDB",
+        "train": "yes",
+        "wikidata": "Q6026562"
+      }
+    },
+    {
+      "type": "node",
+      "id": 919494613,
+      "lat": 23.0110743,
+      "lon": 75.6735156,
+      "tags": {
+        "internet_access": "no",
+        "name": "Fatehabad Chandrawatiganj Junction",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "FTD",
+        "train": "yes",
+        "wikidata": "Q23808445",
+        "wikipedia": "en:Fatehabad Chandrawatiganj Junction railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1065167152,
+      "lat": 22.5555977,
+      "lon": 75.7709215,
+      "tags": {
+        "historic:ref": "MHOW",
+        "internet_access": "wlan",
+        "name": "Dr. Ambedkar Nagar",
+        "name:hi": "डाॅ.अम्बेडकर नगर",
+        "name:ur": "ڈاکٹر امبیڈکر نگر",
+        "network": "IR",
+        "old_name": "Mhow",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "DADN",
+        "train": "yes",
+        "wikidata": "Q18128007",
+        "wikipedia": "en:Dr. Ambedkar Nagar railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1583841162,
+      "lat": 22.5143667,
+      "lon": 75.796834,
+      "tags": {
+        "internet_access": "no",
+        "name": "Patal Pani",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PTP",
+        "train": "yes",
+        "wikidata": "Q13637924",
+        "wikipedia": "en:Patalpani railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1802033826,
+      "lat": 22.7289769,
+      "lon": 75.8886233,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Industry House iBus Stop",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2025365349,
+      "lat": 22.6700186,
+      "lon": 75.8292229,
+      "tags": {
+        "internet_access": "no",
+        "name": "Rajendra Nagar",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "RJQ",
+        "train": "yes",
+        "wikidata": "Q6026587",
+        "wikipedia": "en:Rajendra Nagar railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2026936915,
+      "lat": 22.6336511,
+      "lon": 75.8051046,
+      "tags": {
+        "internet_access": "no",
+        "name": "Rau",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "RAU",
+        "train": "yes",
+        "wikidata": "Q18393579",
+        "wikipedia": "en:Rau railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2028576763,
+      "lat": 22.7373981,
+      "lon": 75.8913006,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Press Complex iBus stop",
+        "operator": "AICTSL"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3688270179,
+      "lat": 22.6920028,
+      "lon": 75.8668422,
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3688270213,
+      "lat": 22.6951058,
+      "lon": 75.8721983,
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3688273791,
+      "lat": 22.6980806,
+      "lon": 75.8775271,
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3688274744,
+      "lat": 22.6838326,
+      "lon": 75.8581293,
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3688274765,
+      "lat": 22.68653,
+      "lon": 75.8612273,
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3688274784,
+      "lat": 22.6892545,
+      "lon": 75.8639664,
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3688275048,
+      "lat": 22.7034699,
+      "lon": 75.8764793,
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3738699912,
+      "lat": 22.7466348,
+      "lon": 75.8556564,
+      "tags": {
+        "internet_access": "no",
+        "name": "Lakshmibai Nagar",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "LMNR",
+        "train": "yes",
+        "wikidata": "Q16867995",
+        "wikipedia": "en:Laxmibai Nagar Junction railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3769818959,
+      "lat": 22.686532,
+      "lon": 75.8612221,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Mata Gujri"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3769846154,
+      "lat": 22.689205,
+      "lon": 75.8639958,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Vishnupuri"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3769849902,
+      "lat": 22.6919679,
+      "lon": 75.8669011,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Bhanwar Kuan"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3902805922,
+      "lat": 22.7546172,
+      "lon": 75.8965754,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Satya Sai Bus stop",
+        "network": "Local"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3902805923,
+      "lat": 22.7623008,
+      "lon": 75.8989549,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Shalimar Township iBus Stop",
+        "operator": "AICTSL",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4133879808,
+      "lat": 22.7247478,
+      "lon": 75.8872048,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Palasia"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5458547246,
+      "lat": 22.7318875,
+      "lon": 75.9132552,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Zam Zam Square"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5467544623,
+      "lat": 22.7332824,
+      "lon": 75.9140534,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Khizrabad Square (Chouraha)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6052575128,
+      "lat": 22.6875717,
+      "lon": 75.8840003,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "internet_access": "no",
+        "name": "Teen Imli Bus Stand",
+        "name:en": "New Navlakha Bus Stand",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6113901551,
+      "lat": 22.6189995,
+      "lon": 75.7339334,
+      "tags": {
+        "ele": "567",
+        "fixme": "other wikidata entry is Q105763573",
+        "internet_access": "no",
+        "name": "Tihi",
+        "name:hi": "टीही",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TIHI",
+        "start_date": "2016-10-24",
+        "train": "yes",
+        "wikidata": "Q28174092",
+        "wikipedia": "en:Tihi railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6155544116,
+      "lat": 23.0267776,
+      "lon": 75.5287674,
+      "tags": {
+        "internet_access": "no",
+        "name": "Gautampura Road",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "GPX",
+        "train": "yes",
+        "wikidata": "Q24088923",
+        "wikipedia": "en:Gautampura Road railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6155544117,
+      "lat": 22.9314205,
+      "lon": 75.7383947,
+      "tags": {
+        "internet_access": "no",
+        "name": "Ajnod",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "AJN",
+        "train": "yes",
+        "wikidata": "Q24942330"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6175491932,
+      "lat": 22.4496338,
+      "lon": 75.9456731,
+      "tags": {
+        "internet_access": "no",
+        "name": "Choral",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CRL",
+        "train": "yes",
+        "wikidata": "Q30593294",
+        "wikipedia": "en:Choral railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6175499311,
+      "lat": 22.4776771,
+      "lon": 75.8598337,
+      "tags": {
+        "internet_access": "no",
+        "name": "Kalakund",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KKD",
+        "train": "yes",
+        "wikidata": "Q30593298",
+        "wikipedia": "en:Kalakund railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6179509942,
+      "lat": 22.8737579,
+      "lon": 75.7564381,
+      "tags": {
+        "internet_access": "no",
+        "name": "Balauda Takun",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "BLDK",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6179509943,
+      "lat": 22.830363,
+      "lon": 75.7994854,
+      "tags": {
+        "internet_access": "no",
+        "name": "Palia",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PLA",
+        "train": "yes",
+        "wikidata": "Q63357575"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6183215254,
+      "lat": 22.8189897,
+      "lon": 75.9428698,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "acropolis bus stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6201584695,
+      "lat": 22.7319962,
+      "lon": 75.9023972,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Khajrana Square",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Khajrana Square",
+        "name:hi": "खजराना चौराहा",
+        "route_ref": "M-09",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6201743115,
+      "lat": 22.7280657,
+      "lon": 75.8944089,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Anand Bazar Square",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Anand Bazar Road",
+        "route_ref": "M-09",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6202033680,
+      "lat": 22.7308477,
+      "lon": 75.8714211,
+      "tags": {
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Near Malwa Mill Bridge",
+        "name:hi": "मालवा मिल ब्रिज के पास",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6202815857,
+      "lat": 22.73252,
+      "lon": 75.8749294,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "New dewas road,near rajkumar bridge",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "City Bus Stop- Rajkumar Mill Over Bridge",
+        "name:hi": "राजकुमार मिल ओवरब्रिज",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6207061972,
+      "lat": 22.7145191,
+      "lon": 75.8843493,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "AICTSL"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6207129382,
+      "lat": 22.726009,
+      "lon": 75.8794664,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "City Bus Stop Zanjeerwala Square",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "City Bus Stop Zanjeerwala Square",
+        "name:hi": "सिटी बस स्टॉप जंजीरवाला स्क्वायर",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6207167689,
+      "lat": 22.7133748,
+      "lon": 75.8772367,
+      "tags": {
+        "connectivity": "local",
+        "description": "City bus stop near Dawa Bazar,Indore",
+        "highway": "bus_stop",
+        "name": "City bus stop near Dawa Bazar",
+        "name:hi": "डावा बाजार के पास सिटी बस स्टॉप",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6207167690,
+      "lat": 22.7144564,
+      "lon": 75.8684785,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Sarvate Bus Stand",
+        "bus": "yes",
+        "connectivity": "intercirt",
+        "highway": "bus_stop",
+        "name": "Sarvate Bus Stand",
+        "name:hi": "सरवटे बस स्टैंड",
+        "public_transport": "platform",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6207573926,
+      "lat": 22.7130216,
+      "lon": 75.8786221,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Outside m y main gate",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Outside m y main gate",
+        "name:hi": "बाहर एम वाई मेन गेट",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6207573927,
+      "lat": 22.7139552,
+      "lon": 75.8741669,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Bus stop near madhumilan Mandir",
+        "highway": "bus_stop",
+        "name": "Bus stop near madhumilan Mandir",
+        "name:hi": "मधुमिलन मंदिर के पास बस स्टॉप",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6207573928,
+      "lat": 22.7159509,
+      "lon": 75.8708258,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Railway Reservation Office",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Near Railway Reservation Office",
+        "name:hi": "रेलवे आरक्षण कार्यालय के पास",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6207573939,
+      "lat": 22.7248411,
+      "lon": 75.875342,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Near Yeshwant club,Indore",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Near Yeshwant club",
+        "name:hi": "यशवंत क्लब के पास",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6207763629,
+      "lat": 22.7231414,
+      "lon": 75.8926166,
+      "tags": {
+        "addr:city": "Indore",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Gayatri Mandir",
+        "route_ref": "9",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6207763630,
+      "lat": 22.7231513,
+      "lon": 75.893432,
+      "tags": {
+        "addr:city": "Indore",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Patrakar Square",
+        "route_ref": "9",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6213650895,
+      "lat": 22.7128849,
+      "lon": 75.8409753,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Labriyabheru, Near Khalsa Stadium, Dhar Road",
+        "bus": "yes",
+        "connectivity": "interstate",
+        "highway": "bus_stop",
+        "name": "Gangwal Bus Stand",
+        "name:hi": "गंगवाल बस स्टैंड",
+        "public_transport": "platform",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6216255216,
+      "lat": 22.7224511,
+      "lon": 75.8494316,
+      "tags": {
+        "addr:city": "Indore",
+        "bus": "yes",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Badwali Chowki",
+        "name:hi": "बड़वाली चौकी",
+        "public_transport": "platform",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6216509199,
+      "lat": 22.690301,
+      "lon": 75.8374925,
+      "tags": {
+        "addr:city": "Indore",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Annapurna Mandir",
+        "route_number": "G-04",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6224334190,
+      "lat": 22.6703727,
+      "lon": 75.832175,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Rajendra Nagar,Indore",
+        "connectivity": "interstate",
+        "highway": "bus_stop",
+        "name": "Rajendra Nagar Bus Stop",
+        "name:hi": "राजेंद्र नगर",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6234108921,
+      "lat": 22.6919279,
+      "lon": 75.8679103,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "City Bus Stop Near Bhanwarkua Square",
+        "bus": "yes",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "City Bus Stop Near Bhanwarkua Square",
+        "public_transport": "platform",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308432129,
+      "lat": 22.7230452,
+      "lon": 75.8933338,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Patrakar Choraha",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "City Bus Stop-Patrakar Choraha",
+        "name:hi": "सिटी बस स्टॉप-पत्रकार चौराहा",
+        "route_number": "9",
+        "source": "2C_Indore Field Survey 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308497731,
+      "lat": 22.7553716,
+      "lon": 75.8781749,
+      "tags": {
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Bapat Square Bus Stop",
+        "name:hi": "बापट चौराह बस स्टॉप",
+        "route_number": "4,5,17",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308500490,
+      "lat": 22.7713004,
+      "lon": 75.9016826,
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Niranjanpur Square - iBus Stop",
+        "network": "Indore BRTS",
+        "operator": "AICTSL",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308536023,
+      "lat": 22.7178092,
+      "lon": 75.8796413,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Opposite Dhakkan Wala Kua School,Geeta Bhawan",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "City Bus Stop-Opposite Dhakkan Wala Kua School",
+        "name:hi": "सिटी बस स्टॉप-अपोजिट ढक्कन वाला कुआ स्कूल",
+        "route_number": "17",
+        "source": "2C_Indore Field Survey 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308541912,
+      "lat": 22.7177284,
+      "lon": 75.8796706,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Near Dhakkan Wala Kua School,Geeta Bhawan",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "City Bus Stop-Near DhakkanWala Kua School",
+        "name:hi": "सिटी बस स्टॉप- ढक्कन वाला कुआ स्कूल के पास",
+        "route_number": "18",
+        "source": "2C_Indore Field Survey 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308554057,
+      "lat": 22.7209846,
+      "lon": 75.8761836,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "M.G. Road",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "City Bus Stop-Near Samrat Hotel",
+        "name:hi": "सिटी बस स्टॉप- सम्राट होटल के पास",
+        "route_number": "9,12",
+        "source": "2C_Indore Field Survey 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308558174,
+      "lat": 22.7521786,
+      "lon": 75.8910442,
+      "tags": {
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Sayaji VijayNagar Bus Stop",
+        "name:hi": "सयाजी विजयनगर बस स्टॉप",
+        "route_number": "10,31,66",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308558476,
+      "lat": 22.7202622,
+      "lon": 75.8721756,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "M.G. Road",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "City Bus Stop-Opposite Pakiza",
+        "name:hi": "सिटी बस स्टॉप- पाकीज़ा के सामने",
+        "route_number": "5,9",
+        "source": "2C_Indore Field Survey 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308558956,
+      "lat": 22.7518593,
+      "lon": 75.8912823,
+      "tags": {
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Sayaji Petrol Pump Bus Stop",
+        "name:hi": "सयाजी पेट्रोल पंप बस स्टॉप",
+        "route_number": "4,5,14",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308569030,
+      "lat": 22.717466,
+      "lon": 75.872598,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Near DAVV University,R.N.T. Marg",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "City Bus Stop-Near University(R.N.T)",
+        "name:hi": "सिटी बस स्टॉप- यूनिवर्सिटी के पास (आर.एन.टी )",
+        "route_number": "5",
+        "source": "2C_Indore Field Survey 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308577004,
+      "lat": 22.7492335,
+      "lon": 75.894922,
+      "tags": {
+        "bench": "yes",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "VijayNagar Square Ibus Stop",
+        "name:hi": "विजयनगर स्क्वायर आईबस स्टॉप",
+        "shelter": "yes",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308596059,
+      "lat": 22.6857945,
+      "lon": 75.8728253,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Khandwa Main Road",
+        "bus": "yes",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "IT Park Bus Stop",
+        "name:hi": "आईटी पार्क बस स्टॉप",
+        "public_transport": "platform",
+        "route_number": "5, M-19, M-32, M-6",
+        "source": "2C_Indore Field Survey 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308596060,
+      "lat": 22.6860169,
+      "lon": 75.8730741,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Khandwa Main Road",
+        "bus": "yes",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "IT Park Bus Stop",
+        "name:hi": "आईटी पार्क बस स्टॉप",
+        "public_transport": "platform",
+        "route_number": "M-19, M-32",
+        "source": "2C_Indore Field Survey 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308596062,
+      "lat": 22.6918785,
+      "lon": 75.8683607,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Bhanwarkua Square",
+        "bus": "yes",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Bhanwarkua Bus Stop",
+        "name:hi": "भवंरकुआ बस स्टॉप",
+        "public_transport": "platform",
+        "route_number": "5, M-4, M-19, M-32,",
+        "source": "2C_Indore Field Survey 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308596063,
+      "lat": 22.6925846,
+      "lon": 75.8997465,
+      "tags": {
+        "connectivity": "interstate",
+        "highway": "bus_stop",
+        "name": "Musakhedi Square",
+        "name:hi": "मूसाखेड़ी चौराहा",
+        "source": "2C_Indore Field Survey 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308596065,
+      "lat": 22.6892024,
+      "lon": 75.8843094,
+      "tags": {
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Imli Bus Stop-3",
+        "name:hi": "इमली बस स्टॉप, 3",
+        "route_number": "5",
+        "source": "2C_Indore Field Survey 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308599924,
+      "lat": 22.7532224,
+      "lon": 75.9042369,
+      "tags": {
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Bombay Hospital Bus Stop",
+        "name:hi": "बॉम्बे हॉस्पिटल बस स्टॉप",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308601391,
+      "lat": 22.7485719,
+      "lon": 75.9035395,
+      "tags": {
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Malviya Petrol Pump Bus Stop",
+        "name:hi": "मालवीय पेट्रोल पंप बस स्टॉप",
+        "route_number": "5,M-31",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308603776,
+      "lat": 22.7453974,
+      "lon": 75.9030757,
+      "tags": {
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Near Velocity Bus Stop",
+        "name:hi": "नियर वेलोसिटी बस स्टॉप",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308608510,
+      "lat": 22.7398034,
+      "lon": 75.9024188,
+      "tags": {
+        "addr:city": "Indore",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Robot Square Bus Stop",
+        "name:hi": "रोबोट स्क्वायर बस स्टॉप",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308611680,
+      "lat": 22.7321927,
+      "lon": 75.9019702,
+      "tags": {
+        "addr:city": "Indore",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Khajrana Square Bus Stop",
+        "name:hi": "खजराना स्क्वायर बस स्टॉप",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308627576,
+      "lat": 22.7432391,
+      "lon": 75.8930692,
+      "tags": {
+        "bus": "yes",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "MR 9 Ibus Stop",
+        "name:hi": "ऍमआर 9 आईबस स्टॉप",
+        "network": "BRTS",
+        "public_transport": "platform",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6308636523,
+      "lat": 22.7267287,
+      "lon": 75.8805776,
+      "tags": {
+        "addr:city": "Indore",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Janjeervala Square Bus Stop",
+        "name:hi": "जंजीरवाला स्क्वायर बस स्टॉप",
+        "route_number": "13",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6310883189,
+      "lat": 22.7661652,
+      "lon": 75.9001073,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Scheme No. 74",
+        "bus": "yes",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Scheme No. 78 i-Bus stop",
+        "public_transport": "platform",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6310883193,
+      "lat": 22.7545801,
+      "lon": 75.8808464,
+      "tags": {
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Bharat Mata Stop",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6310883194,
+      "lat": 22.7530267,
+      "lon": 75.8848375,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Satya Sai Square, Vijay Nagar",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Fortune Landmark",
+        "route_number": "4,5,17",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6310883195,
+      "lat": 22.7521536,
+      "lon": 75.8883217,
+      "tags": {
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Meghdoot Garden",
+        "route_number": "14,5,4",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6310883196,
+      "lat": 22.7530097,
+      "lon": 75.8880722,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Satya Sai Square, Vijay Nagar",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Meghdoot Garden",
+        "route_number": "4,5,17",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6310883198,
+      "lat": 22.7507907,
+      "lon": 75.8946195,
+      "tags": {
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Vijyanagar Bus Stop",
+        "route_number": "17,M-25,12,5,4",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6310883199,
+      "lat": 22.7515328,
+      "lon": 75.8946866,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Vijyanagar Police Station",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6310883200,
+      "lat": 22.7551485,
+      "lon": 75.8975914,
+      "tags": {
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Satya Sai Square",
+        "route_number": "18,23,24",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6310940779,
+      "lat": 22.7251292,
+      "lon": 75.8740121,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Y.N. road",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "SGSITS Bus Stop",
+        "name:hi": "अस.जी.अस.आई.टी.अस बस स्टॉप",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6310940780,
+      "lat": 22.7251095,
+      "lon": 75.8745164,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Y.N. road",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "SGSITS Square Bus Stop",
+        "name:hi": "अस.जी.अस.आई.टी.अस स्क्वायर बस स्टॉप",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6310953366,
+      "lat": 22.7259197,
+      "lon": 75.8794892,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "Race Course Rd",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Janjeerwala Square Bus Stop",
+        "name:hi": "जंजीरवाला स्क्वायर बस स्टॉप",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6310953367,
+      "lat": 22.7246048,
+      "lon": 75.8752352,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "race course road",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Latern Square Bus Stop",
+        "name:hi": "लेंटर्न स्क्वायर बस स्टॉप",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6310953368,
+      "lat": 22.7249511,
+      "lon": 75.8751279,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "race course road",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Lantern Square Bus Stop",
+        "name:hi": "लेंटर्न स्क्वायर बस स्टॉप",
+        "source": "2C_Indore Field Visit 2019",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6310970080,
+      "lat": 22.7226701,
+      "lon": 75.8738512,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "yashwant niwas road",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Y N Road Bus Stop",
+        "name:hi": "वाय.ऐन. रोड बस स्टॉप",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6311041504,
+      "lat": 22.7191305,
+      "lon": 75.8846102,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "geeta bhawan square",
+        "bus": "yes",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "AICTSL Geeta Bhawan",
+        "name:hi": "ए.आई.सी.टी.एस.एल. गीता भवन",
+        "public_transport": "platform",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6311041505,
+      "lat": 22.7249167,
+      "lon": 75.8869753,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "new palasia",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "AICTSL Stop Palasia",
+        "name:hi": "ए.आई.सी.टी.एस.एल. स्टॉप पलासिया",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6311041506,
+      "lat": 22.7253054,
+      "lon": 75.8881963,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "greater kailash road,old palasia",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Palasia City Bus Stop",
+        "name:hi": "पलासिया सिटी बस स्टॉप",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6311041507,
+      "lat": 22.7255615,
+      "lon": 75.8881843,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "greater kailash road,old palasia",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Palasia City Bus Stop",
+        "name:hi": "पलासिया सिटी बस स्टॉप",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6311073332,
+      "lat": 22.7144251,
+      "lon": 75.8843869,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "navratan bagh",
+        "connectivity": "interstate",
+        "highway": "bus_stop",
+        "name": "Atal Indore City Transport",
+        "name:hi": "अटल इंदौर सिटी ट्रांसपोर्ट",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6311073333,
+      "lat": 22.7145587,
+      "lon": 75.8836761,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "agra bombay road, navratan bagh",
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "AICTSL Navratan Bagh",
+        "name:hi": "ए.आई.सी.टी.एस.एल. नवरतन बाग",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6311075123,
+      "lat": 22.707564,
+      "lon": 75.9004158,
+      "tags": {
+        "connectivity": "local",
+        "highway": "bus_stop",
+        "name": "Gram Piplyahana Bus Stop",
+        "name:hi": "ग्राम पिपल्याहाना बस स्टॉप",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6313673734,
+      "lat": 22.6683778,
+      "lon": 75.882107,
+      "tags": {
+        "addr:city": "Indore",
+        "addr:street": "lambodi",
+        "bus": "yes",
+        "connectivity": "interstate",
+        "highway": "bus_stop",
+        "name": "Bus Stop - Limbodi Square",
+        "public_transport": "platform",
+        "route_number": "99",
+        "shelter": "no",
+        "source": "2C_Indore Field Visit 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6532034249,
+      "lat": 23.0303696,
+      "lon": 75.6112976,
+      "tags": {
+        "internet_access": "no",
+        "name": "Osra",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "OSRA",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6532380331,
+      "lat": 22.6913514,
+      "lon": 75.8470973,
+      "tags": {
+        "internet_access": "no",
+        "name": "Lokmanya Nagar",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "LKMN",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6532380332,
+      "lat": 22.6995977,
+      "lon": 75.8542953,
+      "tags": {
+        "internet_access": "no",
+        "name": "Saifee Nagar",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "SFNR",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6532428768,
+      "lat": 22.5851958,
+      "lon": 75.7777471,
+      "tags": {
+        "internet_access": "no",
+        "name": "Haranyakheri",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "HKH",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6699123335,
+      "lat": 22.856896,
+      "lon": 75.9501539,
+      "tags": {
+        "internet_access": "no",
+        "name": "Dakchya",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "DKCH",
+        "train": "yes",
+        "wikidata": "Q63369138"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6699126850,
+      "lat": 22.8940168,
+      "lon": 75.9621005,
+      "tags": {
+        "internet_access": "no",
+        "name": "Barlai",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "BLAX",
+        "train": "yes",
+        "wikidata": "Q25549199"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6699153808,
+      "lat": 22.8105511,
+      "lon": 75.9149289,
+      "tags": {
+        "internet_access": "no",
+        "name": "Mangliyagaon",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MGG",
+        "train": "yes",
+        "wikidata": "Q24942314"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6847161823,
+      "lat": 22.6888986,
+      "lon": 75.8706383,
+      "tags": {
+        "bus": "yes",
+        "connectivity": "local",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "name": "DAVV Takshashila Bus Stop",
+        "name:en": "DAVV Bus Stop",
+        "name:hi": "डी ऐ वी वी बस स्टॉप",
+        "operator": "AICTSL Indore",
+        "public_transport": "platform",
+        "route_number": "M-19, M-32",
+        "shelter": "yes",
+        "source": "2C_Indore Field Survey 2019"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9504378456,
+      "lat": 22.6930222,
+      "lon": 75.8679895,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9504378471,
+      "lat": 22.6930156,
+      "lon": 75.8673196,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9515553161,
+      "lat": 22.6686448,
+      "lon": 75.8818456,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10032755372,
+      "lat": 22.5052358,
+      "lon": 75.7995547,
+      "tags": {
+        "name": "Patalpani Waterfall",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11097502005,
+      "lat": 22.6887292,
+      "lon": 75.8847122,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Maheshwar bus stop here"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11097504205,
+      "lat": 22.7059165,
+      "lon": 75.9061342,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Maheshwar bus stops here"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12368938240,
+      "lat": 22.6822196,
+      "lon": 75.7568553,
+      "tags": {
+        "addr:floor": "G",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "level": "0",
+        "lit": "yes",
+        "name": "Prerana Sadan Bus Stop",
+        "public_transport": "platform",
+        "shelter": "no",
+        "tactile_paving": "no",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12886613839,
+      "lat": 22.7389841,
+      "lon": 75.7975129,
+      "tags": {
+        "name": "Gandhi Nagar",
+        "name:hi": "गांधी नगर",
+        "network": "Indore Metro",
+        "official_name": "Devi Ahilya Bai Holkar Terminal",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12886613840,
+      "lat": 22.7453322,
+      "lon": 75.8009181,
+      "tags": {
+        "name": "Maharani Lakshmi Bai",
+        "name:hi": "महारानी लक्ष्मी बाई",
+        "network": "Indore Metro",
+        "old_name": "Super Corridor 6",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12886613841,
+      "lat": 22.7540767,
+      "lon": 75.8042463,
+      "tags": {
+        "name": "Rani Avanti Bai Lodhi",
+        "name:hi": "रानी अवंती बाई लोधी",
+        "network": "Indore Metro",
+        "old_name": "Super Corridor 5",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12886613842,
+      "lat": 22.7631039,
+      "lon": 75.8111477,
+      "tags": {
+        "name": "Rani Durgavati",
+        "name:hi": "रानी दुर्गावती",
+        "network": "Indore Metro",
+        "old_name": "Super Corridor 4",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12886613843,
+      "lat": 22.771801,
+      "lon": 75.8189403,
+      "tags": {
+        "name": "Veerangana Jhalkari Bai",
+        "network": "Indore Metro",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13912310461,
+      "lat": 22.7235065,
+      "lon": 75.8845387,
+      "tags": {
+        "bus": "yes",
+        "name": "56 Market",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13913872389,
+      "lat": 22.7211533,
+      "lon": 75.8421073,
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13913872391,
+      "lat": 22.7291476,
+      "lon": 75.8075949,
+      "tags": {
+        "bus": "yes",
+        "name": "Airport",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13914261229,
+      "lat": 22.705877,
+      "lon": 75.842369,
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13917075367,
+      "lat": 22.7463268,
+      "lon": 75.9212634,
+      "tags": {
+        "bus": "yes",
+        "name": "Star Square",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13917075400,
+      "lat": 22.7234147,
+      "lon": 75.8884622,
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13917515312,
+      "lat": 22.7434818,
+      "lon": 75.8711172,
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13917515421,
+      "lat": 22.7343362,
+      "lon": 75.857725,
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 665802070,
+      "center": {
+        "lat": 22.7066485,
+        "lon": 75.8788092
+      },
+      "tags": {
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 665802072,
+      "center": {
+        "lat": 22.7110348,
+        "lon": 75.882095
+      },
+      "tags": {
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 701853932,
+      "center": {
+        "lat": 22.7249306,
+        "lon": 75.8869826
+      },
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 770241634,
+      "center": {
+        "lat": 22.7170622,
+        "lon": 75.8678537
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "4"
+      }
+    },
+    {
+      "type": "way",
+      "id": 770241635,
+      "center": {
+        "lat": 22.7173563,
+        "lon": 75.8681716
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2/3"
+      }
+    },
+    {
+      "type": "way",
+      "id": 770241638,
+      "center": {
+        "lat": 22.7174052,
+        "lon": 75.8683915
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "way",
+      "id": 770383543,
+      "center": {
+        "lat": 22.7464142,
+        "lon": 75.8556846
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 770383544,
+      "center": {
+        "lat": 22.7455902,
+        "lon": 75.8561076
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 770389769,
+      "center": {
+        "lat": 22.5572101,
+        "lon": 75.7709522
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "covered": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2;3"
+      }
+    },
+    {
+      "type": "way",
+      "id": 780163797,
+      "center": {
+        "lat": 22.632896,
+        "lon": 75.8046561
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 780163798,
+      "center": {
+        "lat": 22.6328122,
+        "lon": 75.8048922
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 977820068,
+      "center": {
+        "lat": 22.6192506,
+        "lon": 75.7357228
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "covered": "yes",
+        "imagery_used": "MaxarPremium, retreived 08/2021",
+        "public_transport": "platform",
+        "railway": "platform",
+        "source": "MaxarPremium"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1098181063,
+      "center": {
+        "lat": 23.0109677,
+        "lon": 75.6733111
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1098181064,
+      "center": {
+        "lat": 23.0102931,
+        "lon": 75.6734322
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1218177797,
+      "center": {
+        "lat": 22.514682,
+        "lon": 75.7967657
+      },
+      "tags": {
+        "departures_board": "timetable",
+        "network": "IR",
+        "operator": "Western Railways",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "surface": "paved",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1218177804,
+      "center": {
+        "lat": 22.5049866,
+        "lon": 75.7998526
+      },
+      "tags": {
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PTP",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1218178321,
+      "center": {
+        "lat": 22.4778581,
+        "lon": 75.8599878
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1218178322,
+      "center": {
+        "lat": 22.4779453,
+        "lon": 75.8600432
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1414390129,
+      "center": {
+        "lat": 22.7247482,
+        "lon": 75.8872146
+      },
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464573897,
+      "center": {
+        "lat": 22.7866249,
+        "lon": 75.8370927
+      },
+      "tags": {
+        "building": "yes",
+        "layer": "1",
+        "name": "Super Corridor 1",
+        "name:hi": "सुपर कॉरिडोर 1",
+        "network": "Indore Metro",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464573900,
+      "center": {
+        "lat": 22.7865722,
+        "lon": 75.8371294
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464573901,
+      "center": {
+        "lat": 22.7866822,
+        "lon": 75.8370526
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464573905,
+      "center": {
+        "lat": 22.789904,
+        "lon": 75.8461201
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "2",
+        "name": "Bhawarsala Square",
+        "name:hi": "भावरशाला चौराहा",
+        "network": "Indore Metro - Yellow Line",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464573906,
+      "center": {
+        "lat": 22.7898439,
+        "lon": 75.8461169
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464573907,
+      "center": {
+        "lat": 22.7899635,
+        "lon": 75.8461234
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464573913,
+      "center": {
+        "lat": 22.7695469,
+        "lon": 75.8641565
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "2",
+        "name": "ISBT / MR 10 Flyover",
+        "network": "Indore Metro - Yellow Line",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464573914,
+      "center": {
+        "lat": 22.769516,
+        "lon": 75.8640998
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464573915,
+      "center": {
+        "lat": 22.7695793,
+        "lon": 75.864216
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464573917,
+      "center": {
+        "lat": 22.7828258,
+        "lon": 75.8543593
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "2",
+        "name": "MR 10 Road",
+        "network": "Indore Metro - Yellow Line",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464573918,
+      "center": {
+        "lat": 22.7827921,
+        "lon": 75.8543089
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464573919,
+      "center": {
+        "lat": 22.7828614,
+        "lon": 75.8544122
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464584814,
+      "center": {
+        "lat": 22.7781718,
+        "lon": 75.8257613
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "2",
+        "name": "Super Corridor 2",
+        "name:hi": "सुपर कॉरिडोर 2",
+        "opening_date": "2026",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464584819,
+      "center": {
+        "lat": 22.7782165,
+        "lon": 75.8257186
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464584820,
+      "center": {
+        "lat": 22.7781338,
+        "lon": 75.8258087
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464584827,
+      "center": {
+        "lat": 22.7717659,
+        "lon": 75.8188895
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "2",
+        "name": "Veerangana Jhalkari Bai",
+        "network": "Indore Metro - Yellow Line",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464584828,
+      "center": {
+        "lat": 22.7718086,
+        "lon": 75.8188433
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464584829,
+      "center": {
+        "lat": 22.7717227,
+        "lon": 75.8189352
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465075349,
+      "center": {
+        "lat": 22.7647921,
+        "lon": 75.8698325
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "1",
+        "name": "Chandragupta Square",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465075350,
+      "center": {
+        "lat": 22.7647435,
+        "lon": 75.8697894
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465075351,
+      "center": {
+        "lat": 22.7648319,
+        "lon": 75.8698672
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465078486,
+      "center": {
+        "lat": 22.7596374,
+        "lon": 75.8756957
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "2",
+        "name": "Hira Nagar",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465078487,
+      "center": {
+        "lat": 22.7596184,
+        "lon": 75.8756345
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465078488,
+      "center": {
+        "lat": 22.7596533,
+        "lon": 75.8757475
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465081225,
+      "center": {
+        "lat": 22.7544861,
+        "lon": 75.8801907
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "1",
+        "name": "Bapat Square",
+        "network": "Indore Metro - Yellow Line",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465081226,
+      "center": {
+        "lat": 22.7544272,
+        "lon": 75.8801754
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465081227,
+      "center": {
+        "lat": 22.7545372,
+        "lon": 75.8802039
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465115692,
+      "center": {
+        "lat": 22.7526384,
+        "lon": 75.888482
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "1",
+        "name": "Meghdoot Garden",
+        "network": "Indore Metro - Yellow Line",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465115693,
+      "center": {
+        "lat": 22.7525849,
+        "lon": 75.8884681
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465115694,
+      "center": {
+        "lat": 22.7526886,
+        "lon": 75.8884952
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465119006,
+      "center": {
+        "lat": 22.7513425,
+        "lon": 75.8942717
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "1",
+        "name": "Vijay Nagar Square",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465119007,
+      "center": {
+        "lat": 22.751403,
+        "lon": 75.8942875
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465119008,
+      "center": {
+        "lat": 22.7512838,
+        "lon": 75.8942564
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465125360,
+      "center": {
+        "lat": 22.7473742,
+        "lon": 75.9032395
+      },
+      "tags": {
+        "building": "train_station",
+        "layer": "2",
+        "name": "Radisson Square",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465125361,
+      "center": {
+        "lat": 22.7473666,
+        "lon": 75.9033023
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465125362,
+      "center": {
+        "lat": 22.7473821,
+        "lon": 75.9031726
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1558318938,
+      "center": {
+        "lat": 22.7389218,
+        "lon": 75.7975972
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1558318939,
+      "center": {
+        "lat": 22.7389892,
+        "lon": 75.797426
+      },
+      "tags": {
+        "layer": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 2251075,
+      "center": {
+        "lat": 22.7256523,
+        "lon": 75.8845462
+      },
+      "tags": {
+        "name": "City Bus No 13",
+        "network": "AICTSL",
+        "operator": "AICTSL",
+        "route": "bus",
+        "surface": "asphalt",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19218605,
+      "center": {
+        "lat": 22.7644448,
+        "lon": 75.8504351
+      },
+      "tags": {
+        "colour": "yellow",
+        "from": "Radisson Square",
+        "name": "Metro Yellow Line: Radisson Square → Gandhi Nagar",
+        "network": "Indore Metro",
+        "operator": "Madhya Pradesh Metro Rail Corporation Limited",
+        "public_transport:version": "2",
+        "ref": "Yellow",
+        "route": "subway",
+        "to": "Gandhi Nagar",
+        "type": "route",
+        "wikidata": "Q122898420"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19218606,
+      "center": {
+        "lat": 22.7644892,
+        "lon": 75.8504396
+      },
+      "tags": {
+        "colour": "yellow",
+        "from": "Gandhi Nagar",
+        "name": "Metro Yellow Line: Gandhi Nagar → Radisson Square",
+        "network": "Indore Metro",
+        "operator": "Madhya Pradesh Metro Rail Corporation Limited",
+        "public_transport:version": "2",
+        "ref": "Yellow",
+        "route": "subway",
+        "to": "Radisson Square",
+        "type": "route",
+        "wikidata": "Q122898420"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+
+[out:json][timeout:180];
+
+{{geocodeArea:Pune, India}}->.searchArea;
+
+(
+  nwr["amenity"~"hospital|clinic|doctors|dentist"](area.searchArea);
+
+  nwr["healthcare"](area.searchArea);
+);
+
+out center tags;

@@ -1,0 +1,3930 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-26T02:42:35Z",
+    "timestamp_areas_base": "2026-11-26T02:17:08Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 391345820,
+      "lat": 21.1338291,
+      "lon": 73.1053896,
+      "tags": {
+        "internet_access": "no",
+        "name": "Bardoli",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "BIY",
+        "train": "yes",
+        "wikidata": "Q25549184"
+      }
+    },
+    {
+      "type": "node",
+      "id": 414782961,
+      "lat": 21.2050293,
+      "lon": 72.8407427,
+      "tags": {
+        "internet_access": "no",
+        "name": "Surat",
+        "name:ar": "سورت",
+        "name:arz": "سورت",
+        "name:azb": "سورات",
+        "name:de": "Surat",
+        "name:es": "Surat",
+        "name:fa": "سورت",
+        "name:fr": "Surate",
+        "name:hi": "सूरत",
+        "name:ks": "سورت",
+        "name:pa": "ਸੂਰਤ",
+        "name:pnb": "سورت",
+        "name:sr": "Сурат",
+        "name:tt": "Сурат",
+        "name:ur": "سورت",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ST",
+        "train": "yes",
+        "wikidata": "Q1851275"
+      }
+    },
+    {
+      "type": "node",
+      "id": 414849419,
+      "lat": 21.1457123,
+      "lon": 73.2424025,
+      "tags": {
+        "internet_access": "no",
+        "name": "Madhi",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MID",
+        "train": "yes",
+        "wikidata": "Q63371624"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1523485478,
+      "lat": 21.2611962,
+      "lon": 72.867483,
+      "tags": {
+        "internet_access": "no",
+        "name": "Kosad",
+        "name:hi": "कोसाड़",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KSE",
+        "train": "yes",
+        "wikidata": "Q63355391"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1598977159,
+      "lat": 21.4398176,
+      "lon": 73.2302637,
+      "tags": {
+        "internet_access": "no",
+        "name": "Vankal",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "VKL",
+        "train": "yes",
+        "wikidata": "Q63354677"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1600192524,
+      "lat": 21.4615072,
+      "lon": 73.1537192,
+      "tags": {
+        "internet_access": "no",
+        "name": "Mota Miya Mangrol",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MNGV",
+        "train": "yes",
+        "wikidata": "Q104471604"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1600192526,
+      "lat": 21.4514569,
+      "lon": 73.3167235,
+      "tags": {
+        "internet_access": "no",
+        "name": "Zankhvav",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ZKV",
+        "train": "yes",
+        "wikidata": "Q63357273"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4730516847,
+      "lat": 21.1704267,
+      "lon": 72.8509905,
+      "tags": {
+        "internet_access": "no",
+        "name": "Udhna Junction",
+        "name:hi": "उधना जंक्शन",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "UDN",
+        "train": "yes",
+        "wikidata": "Q24944994",
+        "wikipedia": "en:Udhna Junction railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4734513821,
+      "lat": 21.221451,
+      "lon": 72.8801994,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Harikunj soc",
+        "name:en": "Harikunj soc",
+        "operator": "hiren Sutariya"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5333535305,
+      "lat": 21.1479302,
+      "lon": 72.8133342,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Bus Stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5333535310,
+      "lat": 21.1490194,
+      "lon": 72.8182597,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Bus Stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5333535315,
+      "lat": 21.1495182,
+      "lon": 72.8231183,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Bus Stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5333535325,
+      "lat": 21.1512156,
+      "lon": 72.8372486,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Bus Stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5333535406,
+      "lat": 21.1501105,
+      "lon": 72.8280888,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Bus Stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5333535722,
+      "lat": 21.1463403,
+      "lon": 72.8062797,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5341283853,
+      "lat": 21.2335705,
+      "lon": 72.8551871,
+      "tags": {
+        "internet_access": "no",
+        "name": "Utran",
+        "name:hi": "उत्राण",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "URN",
+        "train": "yes",
+        "wikidata": "Q62091473"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5351369951,
+      "lat": 21.1225832,
+      "lon": 72.8630342,
+      "tags": {
+        "internet_access": "no",
+        "name": "Bhestan",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "BHET",
+        "train": "yes",
+        "wikidata": "Q62004758"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5568408848,
+      "lat": 21.0778781,
+      "lon": 72.8744643,
+      "tags": {
+        "addr:city": "SURAT",
+        "addr:street": "SACHIN",
+        "internet_access": "yes",
+        "name": "Sachin",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SCH",
+        "train": "yes",
+        "wikidata": "Q24948841",
+        "wikipedia": "en:Sachin railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5571100123,
+      "lat": 21.2908388,
+      "lon": 72.8790724,
+      "tags": {
+        "internet_access": "no",
+        "name": "Gothangam",
+        "name:hi": "गोठनगाम",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "GTX",
+        "train": "yes",
+        "wikidata": "Q63354765"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5571100124,
+      "lat": 21.3174619,
+      "lon": 72.8900005,
+      "tags": {
+        "internet_access": "no",
+        "name": "Sayan",
+        "name:hi": "सायण",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SYN",
+        "train": "yes",
+        "wikidata": "Q60368375",
+        "wikipedia": "en:Sayan railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5571414263,
+      "lat": 21.3996957,
+      "lon": 72.92659,
+      "tags": {
+        "internet_access": "no",
+        "name": "Kim",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KIM",
+        "train": "yes",
+        "wikidata": "Q60368377",
+        "wikipedia": "en:Kim railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5571414299,
+      "lat": 21.5007279,
+      "lon": 72.9695268,
+      "tags": {
+        "internet_access": "no",
+        "name": "Hathuran",
+        "name:hi": "हथुरण",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "HAT",
+        "train": "yes",
+        "wikidata": "Q63354761"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5746301821,
+      "lat": 21.4647981,
+      "lon": 72.9549409,
+      "tags": {
+        "ele": "29",
+        "historic:ref": "KSBN",
+        "internet_access": "no",
+        "name": "Kosamba Junction",
+        "name:hi": "कोसंबा जंक्शन",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KSB",
+        "train": "yes",
+        "wikidata": "Q60368380",
+        "wikipedia": "en:Kosamba Junction railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6177088576,
+      "lat": 21.1542737,
+      "lon": 73.1971369,
+      "tags": {
+        "internet_access": "no",
+        "name": "Mangrolia",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "MGRL",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6177088577,
+      "lat": 21.1518908,
+      "lon": 73.167572,
+      "tags": {
+        "internet_access": "no",
+        "name": "Timbarva",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TBV",
+        "train": "yes",
+        "wikidata": "Q63371622"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6177088578,
+      "lat": 21.1403084,
+      "lon": 73.0466366,
+      "tags": {
+        "internet_access": "no",
+        "name": "Gangadhara",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "GGAR",
+        "train": "yes",
+        "wikidata": "Q63371621"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6177088579,
+      "lat": 21.1488774,
+      "lon": 72.9976958,
+      "tags": {
+        "internet_access": "no",
+        "name": "Bagumra",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "BGMR",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6177088580,
+      "lat": 21.157369,
+      "lon": 72.9563212,
+      "tags": {
+        "internet_access": "no",
+        "name": "Chalthan",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CHM",
+        "train": "yes",
+        "wikidata": "Q31291616"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6177088581,
+      "lat": 21.1602786,
+      "lon": 72.9031608,
+      "tags": {
+        "internet_access": "no",
+        "name": "Niyol",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "NOL",
+        "train": "yes",
+        "wikidata": "Q63371618"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6670835165,
+      "lat": 21.3745059,
+      "lon": 72.9152571,
+      "tags": {
+        "internet_access": "no",
+        "name": "Kudsad",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "KDSD",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6684999217,
+      "lat": 20.8430733,
+      "lon": 73.267793,
+      "tags": {
+        "IR:zone": "WR:CCG",
+        "alt_name": "Anawal",
+        "ele": "66",
+        "internet_access": "no",
+        "name": "Anaval",
+        "name:gu": "અનાવલ",
+        "name:hi": "अनावल",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "ANW",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6689898446,
+      "lat": 21.4395307,
+      "lon": 73.0385749,
+      "tags": {
+        "internet_access": "no",
+        "name": "Limbara",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "LMB",
+        "train": "yes",
+        "wikidata": "Q104699382"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6689911258,
+      "lat": 21.4621171,
+      "lon": 73.1010376,
+      "tags": {
+        "internet_access": "no",
+        "name": "Kosadi",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "KSAI",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6689918574,
+      "lat": 21.4331608,
+      "lon": 73.012366,
+      "tags": {
+        "internet_access": "no",
+        "name": "Velachha",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "VLC",
+        "train": "yes",
+        "wikidata": "Q104699406"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6689919741,
+      "lat": 21.458933,
+      "lon": 73.0643576,
+      "tags": {
+        "internet_access": "no",
+        "name": "Asarma",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ASM",
+        "train": "yes",
+        "wikidata": "Q104699090"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6689925613,
+      "lat": 21.4596673,
+      "lon": 73.0912591,
+      "tags": {
+        "internet_access": "no",
+        "name": "Simodara",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SMDR",
+        "train": "yes",
+        "wikidata": "Q104699099"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6689929511,
+      "lat": 21.4911577,
+      "lon": 73.4561587,
+      "tags": {
+        "internet_access": "no",
+        "name": "Kevedi",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KR",
+        "train": "yes",
+        "wikidata": "Q104699451"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6689940611,
+      "lat": 21.4740651,
+      "lon": 73.397995,
+      "tags": {
+        "internet_access": "no",
+        "name": "Chitalda",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CHLD",
+        "train": "yes",
+        "wikidata": "Q104699455"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6689946193,
+      "lat": 21.4583979,
+      "lon": 73.4750771,
+      "tags": {
+        "internet_access": "no",
+        "name": "Umarpada",
+        "network": "IR",
+        "operator": "WR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "UMPD",
+        "train": "yes",
+        "wikidata": "Q104699447"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944681327,
+      "lat": 21.1901059,
+      "lon": 72.7890318,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Adajan Gam",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944685514,
+      "lat": 21.2185073,
+      "lon": 72.7811788,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Ugat Vaarigruh",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944685542,
+      "lat": 21.1980723,
+      "lon": 72.833497,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "-1",
+        "name": "Maskati Hospital",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944685634,
+      "lat": 21.2234482,
+      "lon": 72.8867155,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Varaccha Chopati Garden",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944685690,
+      "lat": 21.1870443,
+      "lon": 72.8193423,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Kadarsha Ni Nal",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944685781,
+      "lat": 21.2038763,
+      "lon": 72.8416751,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "name": "Surat Railway Station",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944685803,
+      "lat": 21.1897025,
+      "lon": 72.8796512,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "3",
+        "name": "Bharat Cancer Hospital",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686032,
+      "lat": 21.2059681,
+      "lon": 72.848225,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "-1",
+        "name": "Central Warehouse",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686103,
+      "lat": 21.1953202,
+      "lon": 72.7857985,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Performing Art Centre",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686191,
+      "lat": 21.2087435,
+      "lon": 72.7825931,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Palanpur Road",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686216,
+      "lat": 21.2214427,
+      "lon": 72.7769411,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Botanical Garden",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686305,
+      "lat": 21.2164638,
+      "lon": 72.8675472,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "-1",
+        "name": "Kapodra",
+        "name:gu": "કાપોદ્રા",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686322,
+      "lat": 21.2094807,
+      "lon": 72.8549362,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "-1",
+        "name": "Labheshwar Chowk",
+        "name:gu": "લાભેશ્વર ચોક",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686379,
+      "lat": 21.1852262,
+      "lon": 72.8492992,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "3",
+        "name": "Anjana Farm",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686516,
+      "lat": 21.1809637,
+      "lon": 72.8183933,
+      "tags": {
+        "check_date": "2026-03-08",
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Majura Gate",
+        "network": "Surat Metro",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686517,
+      "lat": 21.1996868,
+      "lon": 72.7828411,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "LP Savani School",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686610,
+      "lat": 21.1875752,
+      "lon": 72.800609,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "name": "Badri Narayan Temple",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944686902,
+      "lat": 21.1708668,
+      "lon": 72.8158508,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Rupali Canal",
+        "name:gu": "રૂપાલી કેનાલ",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944687002,
+      "lat": 21.1619549,
+      "lon": 72.8116873,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Althan Tenament",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944687014,
+      "lat": 21.2195656,
+      "lon": 72.8768759,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Shri Swaminarayan Mandir Kalakunj",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944687263,
+      "lat": 21.2268945,
+      "lon": 72.8942256,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Nature Park",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944687288,
+      "lat": 21.1890207,
+      "lon": 72.892983,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "3",
+        "name": "Saroli",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944687322,
+      "lat": 21.1846971,
+      "lon": 72.8079714,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "name": "Athwa Chopati",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944687381,
+      "lat": 21.1902027,
+      "lon": 72.8685756,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "3",
+        "name": "Magob",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8468073428,
+      "lat": 21.1957218,
+      "lon": 72.8191985,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "-1",
+        "name": "Chowk Bazar",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8468073675,
+      "lat": 21.1220565,
+      "lon": 72.7993591,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Convention Center;કન્વેન્શન સેન્ટર",
+        "name:en": "Convention Center",
+        "name:gu": "કન્વેન્શન સેન્ટર",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8468073676,
+      "lat": 21.2197174,
+      "lon": 72.7690064,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Bhesan",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8468073746,
+      "lat": 21.1525979,
+      "lon": 72.8079385,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Althan Gam",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8780546324,
+      "lat": 21.1287356,
+      "lon": 72.7981777,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Bhimrad ભીમરાડ",
+        "name:en": "Bhimrad Station",
+        "name:gu": "ભીમરાડ",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8780546326,
+      "lat": 21.1359796,
+      "lon": 72.8008788,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Surat Women ITI",
+        "name:gu": "વુમન આઈ.ટી.આઈ",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8780546327,
+      "lat": 21.1452026,
+      "lon": 72.8050529,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "VIP Road",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12782633070,
+      "lat": 21.1787232,
+      "lon": 72.9321934,
+      "tags": {
+        "name": "Surat",
+        "network": "HSR Mumbai–Ahmedabad",
+        "public_transport": "station",
+        "railway": "station",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13136830881,
+      "lat": 21.1111703,
+      "lon": 72.7979275,
+      "tags": {
+        "construction:public_transport": "station",
+        "construction:railway": "station",
+        "construction:station": "subway",
+        "construction:subway": "yes",
+        "layer": "2",
+        "name": "Dream City",
+        "name:en": "DREAM City",
+        "name:gu": "ડ્રીમ સિટી",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13629719905,
+      "lat": 21.1861257,
+      "lon": 72.7925147,
+      "tags": {
+        "construction:railway": "station",
+        "layer": "2",
+        "name": "Aquarium",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "construction",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13630108485,
+      "lat": 21.2315946,
+      "lon": 72.9031155,
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "name": "Sarthana",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GNRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13630108499,
+      "lat": 21.2370592,
+      "lon": 72.9097013,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Shyamdham Mandir BRTS",
+        "network": "BRTS",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13640908896,
+      "lat": 21.2331751,
+      "lon": 72.863258,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Utran R.O.B. Bridge",
+        "network": "Surat BRTS",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13640955513,
+      "lat": 21.2303986,
+      "lon": 72.8663088,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Shree Swami Dayanand Saraswati Bridge",
+        "network": "Surat BRTS",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14089602298,
+      "lat": 21.2042655,
+      "lon": 72.8403673,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 455148522,
+      "center": {
+        "lat": 21.2056152,
+        "lon": 72.8411928
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Surat",
+        "name:ar": "سورت",
+        "name:arz": "سورت",
+        "name:azb": "سورات",
+        "name:de": "Surat",
+        "name:es": "Surat",
+        "name:fa": "سورت",
+        "name:fr": "Surate",
+        "name:hi": "सूरत",
+        "name:ks": "سورت",
+        "name:pa": "ਸੂਰਤ",
+        "name:pnb": "سورت",
+        "name:sr": "Сурат",
+        "name:tt": "Сурат",
+        "name:ur": "سورت",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "4",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 455148523,
+      "center": {
+        "lat": 21.2063623,
+        "lon": 72.8408106
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Surat",
+        "name:ar": "سورت",
+        "name:arz": "سورت",
+        "name:azb": "سورات",
+        "name:de": "Surat",
+        "name:es": "Surat",
+        "name:fa": "سورت",
+        "name:fr": "Surate",
+        "name:hi": "सूरत",
+        "name:ks": "سورت",
+        "name:pa": "ਸੂਰਤ",
+        "name:pnb": "سورت",
+        "name:sr": "Сурат",
+        "name:tt": "Сурат",
+        "name:ur": "سورت",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2;3",
+        "tactile_paving": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 455148524,
+      "center": {
+        "lat": 21.205809,
+        "lon": 72.8407066
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Surat",
+        "name:hi": "सूरत",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "way",
+      "id": 552417574,
+      "center": {
+        "lat": 21.1463357,
+        "lon": 72.8062405
+      },
+      "tags": {
+        "building": "yes",
+        "bus": "yes",
+        "network": "Surat BRTS",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 553322823,
+      "center": {
+        "lat": 21.233859,
+        "lon": 72.8555918
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 553322824,
+      "center": {
+        "lat": 21.2339514,
+        "lon": 72.8554744
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 554524925,
+      "center": {
+        "lat": 21.2611406,
+        "lon": 72.8675348
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 582160321,
+      "center": {
+        "lat": 21.0764429,
+        "lon": 72.8750354
+      },
+      "tags": {
+        "bench": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 582160322,
+      "center": {
+        "lat": 21.0778536,
+        "lon": 72.8745182
+      },
+      "tags": {
+        "bench": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 582160328,
+      "center": {
+        "lat": 21.1233123,
+        "lon": 72.8632425
+      },
+      "tags": {
+        "name": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 582160329,
+      "center": {
+        "lat": 21.1236166,
+        "lon": 72.8629163
+      },
+      "tags": {
+        "name": "1",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 582160332,
+      "center": {
+        "lat": 21.1704488,
+        "lon": 72.8513161
+      },
+      "tags": {
+        "name": "Udhna Junction",
+        "name:hi": "उधना जंक्शन",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2;3",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 582160333,
+      "center": {
+        "lat": 21.1720327,
+        "lon": 72.8506752
+      },
+      "tags": {
+        "name": "Udhna Junction",
+        "name:hi": "उधना जंक्शन",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 582543942,
+      "center": {
+        "lat": 21.3177294,
+        "lon": 72.8904635
+      },
+      "tags": {
+        "bench": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 582543943,
+      "center": {
+        "lat": 21.3177547,
+        "lon": 72.8903068
+      },
+      "tags": {
+        "bench": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 582590130,
+      "center": {
+        "lat": 21.3981833,
+        "lon": 72.9257109
+      },
+      "tags": {
+        "bench": "yes",
+        "name": "1",
+        "public_transport": "platform",
+        "railway": "platform",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 582590134,
+      "center": {
+        "lat": 21.3974703,
+        "lon": 72.9256118
+      },
+      "tags": {
+        "bench": "yes",
+        "name": "2",
+        "public_transport": "platform",
+        "railway": "platform",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 582590143,
+      "center": {
+        "lat": 21.463703,
+        "lon": 72.9547449
+      },
+      "tags": {
+        "bench": "yes",
+        "ele": "29",
+        "name": "Kosamba Junction",
+        "name:hi": "कोसंबा जंक्शन",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 582590144,
+      "center": {
+        "lat": 21.4638821,
+        "lon": 72.9546478
+      },
+      "tags": {
+        "bench": "yes",
+        "ele": "29",
+        "name": "Kosamba Junction",
+        "name:hi": "कोसंबा जंक्शन",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 986799918,
+      "center": {
+        "lat": 20.8430882,
+        "lon": 73.2680194
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "source": "MaxarPremium",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1232487998,
+      "center": {
+        "lat": 21.1709797,
+        "lon": 72.8397985
+      },
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1250858622,
+      "center": {
+        "lat": 21.1342665,
+        "lon": 73.1063339
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1250858623,
+      "center": {
+        "lat": 21.1351323,
+        "lon": 73.1077711
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1250861392,
+      "center": {
+        "lat": 21.1405626,
+        "lon": 73.0471683
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1250861393,
+      "center": {
+        "lat": 21.1402762,
+        "lon": 73.0471113
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1323359386,
+      "center": {
+        "lat": 21.1673883,
+        "lon": 72.7840814
+      },
+      "tags": {
+        "bus": "yes",
+        "departures_board": "timetable",
+        "public_transport": "platform",
+        "ref": "KevalChowk BRTS Station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1323370258,
+      "center": {
+        "lat": 21.1662399,
+        "lon": 72.7822154
+      },
+      "tags": {
+        "bus": "yes",
+        "departures_board": "timetable",
+        "network": "Kargil Chowk BRTS Station",
+        "operator": "Keval Chowk BRTS Station",
+        "public_transport": "platform",
+        "ref": "BRTS ROAD"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1380669545,
+      "center": {
+        "lat": 21.1788373,
+        "lon": 72.9322641
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1380669546,
+      "center": {
+        "lat": 21.1788417,
+        "lon": 72.9321404
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486844815,
+      "center": {
+        "lat": 21.1875909,
+        "lon": 72.8005931
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486844821,
+      "center": {
+        "lat": 21.1876464,
+        "lon": 72.8005632
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486844822,
+      "center": {
+        "lat": 21.1875347,
+        "lon": 72.8006234
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486844823,
+      "center": {
+        "lat": 21.186226,
+        "lon": 72.7923053
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486844828,
+      "center": {
+        "lat": 21.1862708,
+        "lon": 72.7923318
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486844829,
+      "center": {
+        "lat": 21.1861838,
+        "lon": 72.7922803
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486852405,
+      "center": {
+        "lat": 21.1901222,
+        "lon": 72.789028
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486852410,
+      "center": {
+        "lat": 21.1900883,
+        "lon": 72.7889653
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486852411,
+      "center": {
+        "lat": 21.190155,
+        "lon": 72.7890884
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486852416,
+      "center": {
+        "lat": 21.1953058,
+        "lon": 72.7857955
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486852417,
+      "center": {
+        "lat": 21.1952792,
+        "lon": 72.7857492
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486852418,
+      "center": {
+        "lat": 21.1953338,
+        "lon": 72.7858442
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486852419,
+      "center": {
+        "lat": 21.1997315,
+        "lon": 72.7828122
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486857560,
+      "center": {
+        "lat": 21.1996879,
+        "lon": 72.7827439
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486857561,
+      "center": {
+        "lat": 21.199775,
+        "lon": 72.7828799
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486857566,
+      "center": {
+        "lat": 21.2087571,
+        "lon": 72.7825951
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486857567,
+      "center": {
+        "lat": 21.2087636,
+        "lon": 72.7826487
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486857568,
+      "center": {
+        "lat": 21.2087506,
+        "lon": 72.7825407
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486865534,
+      "center": {
+        "lat": 21.2195938,
+        "lon": 72.8769411
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486865539,
+      "center": {
+        "lat": 21.2196474,
+        "lon": 72.8769211
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486865540,
+      "center": {
+        "lat": 21.2195386,
+        "lon": 72.8769627
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486874244,
+      "center": {
+        "lat": 21.1111873,
+        "lon": 72.7979247
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486874245,
+      "center": {
+        "lat": 21.1111884,
+        "lon": 72.7979831
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486874246,
+      "center": {
+        "lat": 21.1111866,
+        "lon": 72.7978678
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486885702,
+      "center": {
+        "lat": 21.2268918,
+        "lon": 72.8942188
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486885703,
+      "center": {
+        "lat": 21.226864,
+        "lon": 72.8942645
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486885704,
+      "center": {
+        "lat": 21.2269216,
+        "lon": 72.8941697
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486885709,
+      "center": {
+        "lat": 21.2315925,
+        "lon": 72.9031208
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486885710,
+      "center": {
+        "lat": 21.2315511,
+        "lon": 72.9031557
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486885711,
+      "center": {
+        "lat": 21.2316356,
+        "lon": 72.9030847
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486885712,
+      "center": {
+        "lat": 21.237051,
+        "lon": 72.9096933
+      },
+      "tags": {
+        "building": "yes",
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486892579,
+      "center": {
+        "lat": 21.2185969,
+        "lon": 72.7811746
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486892580,
+      "center": {
+        "lat": 21.2185982,
+        "lon": 72.7812334
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486892581,
+      "center": {
+        "lat": 21.2185957,
+        "lon": 72.7811167
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486892586,
+      "center": {
+        "lat": 21.2214505,
+        "lon": 72.7769401
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486892587,
+      "center": {
+        "lat": 21.2215026,
+        "lon": 72.7769305
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486892588,
+      "center": {
+        "lat": 21.2213982,
+        "lon": 72.7769497
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486898524,
+      "center": {
+        "lat": 21.2197223,
+        "lon": 72.7690076
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486898525,
+      "center": {
+        "lat": 21.219671,
+        "lon": 72.7690245
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486898526,
+      "center": {
+        "lat": 21.2197689,
+        "lon": 72.7689923
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487150729,
+      "center": {
+        "lat": 21.1574873,
+        "lon": 72.9556581
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487150730,
+      "center": {
+        "lat": 21.1577036,
+        "lon": 72.9557477
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487150731,
+      "center": {
+        "lat": 21.1572763,
+        "lon": 72.9563003
+      },
+      "tags": {
+        "building": "yes",
+        "public_transport": "station",
+        "railway": "station",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487254693,
+      "center": {
+        "lat": 21.1852552,
+        "lon": 72.8492372
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "3",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487254694,
+      "center": {
+        "lat": 21.1852054,
+        "lon": 72.8492171
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "3",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487254695,
+      "center": {
+        "lat": 21.1853051,
+        "lon": 72.8492576
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "3",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487264814,
+      "center": {
+        "lat": 21.1902144,
+        "lon": 72.8685779
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "3",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487264815,
+      "center": {
+        "lat": 21.190162,
+        "lon": 72.8685825
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "3",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487264816,
+      "center": {
+        "lat": 21.1902718,
+        "lon": 72.8685729
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "3",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487264821,
+      "center": {
+        "lat": 21.1897211,
+        "lon": 72.8796487
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "3",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487264822,
+      "center": {
+        "lat": 21.189657,
+        "lon": 72.8796399
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "3",
+        "network": "Surat Metro Green Line",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487264823,
+      "center": {
+        "lat": 21.1897794,
+        "lon": 72.8796566
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "3",
+        "network": "Surat Metro Green Line",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487264832,
+      "center": {
+        "lat": 21.1890261,
+        "lon": 72.8929844
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "3",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487264833,
+      "center": {
+        "lat": 21.189089,
+        "lon": 72.8930072
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "3",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487264834,
+      "center": {
+        "lat": 21.1889648,
+        "lon": 72.8929623
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "3",
+        "network": "Surat Metro Green Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487589148,
+      "center": {
+        "lat": 21.1221143,
+        "lon": 72.7993792
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487589149,
+      "center": {
+        "lat": 21.1220969,
+        "lon": 72.7994374
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487589150,
+      "center": {
+        "lat": 21.1221313,
+        "lon": 72.7993225
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487589154,
+      "center": {
+        "lat": 21.1287374,
+        "lon": 72.7981766
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487589155,
+      "center": {
+        "lat": 21.1287387,
+        "lon": 72.7982389
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487589156,
+      "center": {
+        "lat": 21.1287362,
+        "lon": 72.7981166
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487593937,
+      "center": {
+        "lat": 21.1359835,
+        "lon": 72.8008795
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487593941,
+      "center": {
+        "lat": 21.135964,
+        "lon": 72.8009297
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487593942,
+      "center": {
+        "lat": 21.1360015,
+        "lon": 72.8008333
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487596774,
+      "center": {
+        "lat": 21.1452128,
+        "lon": 72.8050533
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487596775,
+      "center": {
+        "lat": 21.1451914,
+        "lon": 72.8051089
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487596776,
+      "center": {
+        "lat": 21.1452342,
+        "lon": 72.8049979
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487643144,
+      "center": {
+        "lat": 21.152604,
+        "lon": 72.8079412
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487643145,
+      "center": {
+        "lat": 21.1525802,
+        "lon": 72.80799
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487643146,
+      "center": {
+        "lat": 21.1526285,
+        "lon": 72.8078912
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487643151,
+      "center": {
+        "lat": 21.1619607,
+        "lon": 72.8116868
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487643152,
+      "center": {
+        "lat": 21.1619393,
+        "lon": 72.8117392
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487643153,
+      "center": {
+        "lat": 21.1619823,
+        "lon": 72.8116342
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487697844,
+      "center": {
+        "lat": 21.1708393,
+        "lon": 72.8158413
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487697845,
+      "center": {
+        "lat": 21.1708245,
+        "lon": 72.8158845
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487697846,
+      "center": {
+        "lat": 21.1708602,
+        "lon": 72.8157879
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487697847,
+      "center": {
+        "lat": 21.1709856,
+        "lon": 72.8163558
+      },
+      "tags": {
+        "bus": "yes",
+        "network": "Surat BRTS",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487708298,
+      "center": {
+        "lat": 21.1819213,
+        "lon": 72.8186257
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487708299,
+      "center": {
+        "lat": 21.1819118,
+        "lon": 72.8186898
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487708300,
+      "center": {
+        "lat": 21.18193,
+        "lon": 72.8185668
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487708305,
+      "center": {
+        "lat": 21.1870557,
+        "lon": 72.81934
+      },
+      "tags": {
+        "building": "yes",
+        "construction": "yes",
+        "construction:railway": "station",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487708306,
+      "center": {
+        "lat": 21.1870678,
+        "lon": 72.8193866
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487708307,
+      "center": {
+        "lat": 21.1870439,
+        "lon": 72.8192944
+      },
+      "tags": {
+        "construction": "yes",
+        "construction:railway": "platform",
+        "layer": "2",
+        "network": "Surat Metro Red Line",
+        "opening_date": "2027-12",
+        "operator": "GMRC",
+        "public_transport": "platform",
+        "railway": "platform",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487995446,
+      "center": {
+        "lat": 21.2331764,
+        "lon": 72.8632599
+      },
+      "tags": {
+        "building": "yes",
+        "bus": "yes",
+        "network": "Surat BRTS",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1487995454,
+      "center": {
+        "lat": 21.2303995,
+        "lon": 72.8663102
+      },
+      "tags": {
+        "building": "yes",
+        "bus": "yes",
+        "network": "Surat BRTS",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1488018133,
+      "center": {
+        "lat": 21.2610935,
+        "lon": 72.8677216
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1509477325,
+      "center": {
+        "lat": 21.2910095,
+        "lon": 72.8794371
+      },
+      "tags": {
+        "name": "Gothangam",
+        "name:hi": "गोठनगाम",
+        "public_transport": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1509477326,
+      "center": {
+        "lat": 21.2908906,
+        "lon": 72.8792378
+      },
+      "tags": {
+        "name": "Gothangam",
+        "name:hi": "गोठनगाम",
+        "public_transport": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1509683000,
+      "center": {
+        "lat": 21.5014477,
+        "lon": 72.9698663
+      },
+      "tags": {
+        "public_transport": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1509683001,
+      "center": {
+        "lat": 21.5015446,
+        "lon": 72.9697482
+      },
+      "tags": {
+        "public_transport": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1530442787,
+      "center": {
+        "lat": 21.1706628,
+        "lon": 72.8518602
+      },
+      "tags": {
+        "name": "Udhna Junction",
+        "name:hi": "उधना जंक्शन",
+        "public_transport": "platform",
+        "ref": "6;7",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1530442865,
+      "center": {
+        "lat": 21.1705175,
+        "lon": 72.8514884
+      },
+      "tags": {
+        "name": "Udhna Junction",
+        "name:hi": "उधना जंक्शन",
+        "public_transport": "platform",
+        "ref": "4;5",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 2226926,
+      "center": {
+        "lat": 20.8121076,
+        "lon": 73.2347626
+      },
+      "tags": {
+        "name": "Bilimora-Waghai Narrow Gauge",
+        "route": "train",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11137259,
+      "center": {
+        "lat": 23.8085814,
+        "lon": 75.2009817
+      },
+      "tags": {
+        "alt_name": "Bombay Rajdhani Express;Mumbai Rajdhani Express",
+        "check_date": "2024-08-26",
+        "duration": "15:32",
+        "from": "Mumbai Central",
+        "name": "Train Rajdhani Express 12951: Mumbai Central → New Delhi",
+        "network": "Rajdhani Express",
+        "operator": "Western Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12951",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11137260,
+      "center": {
+        "lat": 23.8079433,
+        "lon": 75.2010381
+      },
+      "tags": {
+        "alt_name": "Bombay Rajdhani Express;Mumbai Rajdhani Express",
+        "check_date": "2024-08-26",
+        "duration": "15:40",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 12952: New Delhi → Mumbai Central",
+        "network": "Rajdhani Express",
+        "operator": "Western Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12952",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Mumbai Central",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11217578,
+      "center": {
+        "lat": 22.9955543,
+        "lon": 76.2101414
+      },
+      "tags": {
+        "from": "Hyderabad Deccan Nampally",
+        "name": "Dakshin Superfast Express: Hyderabad => Delhi",
+        "network": "SuperFast",
+        "operator": "South Central Railway",
+        "public_transport:version": "2",
+        "route": "train",
+        "to": "Hazrat Nizamuddin",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11319035,
+      "center": {
+        "lat": 18.5390485,
+        "lon": 75.2009817
+      },
+      "tags": {
+        "check_date": "2024-08-27",
+        "duration": "45:50",
+        "from": "Thiruvananthapuram Central",
+        "name": "Rajdhani Express 12431: Thiruvananthapuram Central → Hazrat Nizamuddin",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northern Railway",
+        "passenger": "main",
+        "public_transport:version": "2",
+        "ref": "12431",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Hazrat Nizamuddin",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11319036,
+      "center": {
+        "lat": 18.5391068,
+        "lon": 75.2010381
+      },
+      "tags": {
+        "check_date": "2024-08-27",
+        "duration": "43:34",
+        "from": "Hazrat Nizamuddin",
+        "name": "Rajdhani Express 12432: Hazrat Nizamuddin → Thiruvananthapuram Central",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12432",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Thiruvananthapuram Central",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11678172,
+      "center": {
+        "lat": 24.9156695,
+        "lon": 75.4259703
+      },
+      "tags": {
+        "from": "Agra",
+        "name": "Gatimaan Express 160km/h section",
+        "ref": "12049/12050",
+        "route": "train",
+        "to": "Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17976620,
+      "center": {
+        "lat": 23.7810112,
+        "lon": 75.201036
+      },
+      "tags": {
+        "alt_name": "August Kranti Tejas Rajdhani Express",
+        "check_date": "2024-08-26",
+        "duration": "16:50",
+        "from": "Hazrat Nizamuddin",
+        "name": "Train Rajdhani Express 12954: Hazrat Nizamuddin → Mumbai Central",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Western Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12954",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Mumbai Central",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17976621,
+      "center": {
+        "lat": 23.7808667,
+        "lon": 75.2009627
+      },
+      "tags": {
+        "alt_name": "August Kranti Tejas Rajdhani Express",
+        "check_date": "2024-08-26",
+        "duration": "16:33",
+        "from": "Mumbai Central",
+        "name": "Train Rajdhani Express 12953: Mumbai Central → Hazrat Nizamuddin",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Western Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12953",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Hazrat Nizamuddin",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17978265,
+      "center": {
+        "lat": 21.9299119,
+        "lon": 75.2009817
+      },
+      "tags": {
+        "check_date": "2024-08-27",
+        "duration": "28:30",
+        "from": "Madgaon Junction",
+        "name": "Train Rajdhani Express 22413: Madgaon → Hazrat Nizamuddin",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "22413",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Hazrat Nizamuddin",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17978266,
+      "center": {
+        "lat": 21.9298747,
+        "lon": 75.2010381
+      },
+      "tags": {
+        "check_date": "2024-08-27",
+        "duration": "26:19",
+        "from": "Hazrat Nizamuddin",
+        "name": "Train Rajdhani Express 22414: Hazrat Nizamuddin → Madgaon",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "22414",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Madgaon Junction",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 20033369,
+      "center": {
+        "lat": 24.6578495,
+        "lon": 75.2231309
+      },
+      "tags": {
+        "from": "Bandra Terminus",
+        "name": "Train 12903 Golden Temple Mail: Bandra Terminus → Amritsar",
+        "network": "Indian Railways",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12903",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Amritsar",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 20082612,
+      "center": {
+        "lat": 23.8262008,
+        "lon": 75.201036
+      },
+      "tags": {
+        "air_conditioning": "yes",
+        "check_date": "2025-01-12",
+        "from": "Hazrat Nizamuddin",
+        "name": "12908 Maharashtra Sampark Kranti Superfast Express",
+        "network": "Indian Railways",
+        "operator": "Western Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12908",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Bandra Terminus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 20187638,
+      "center": {
+        "lat": 23.8254952,
+        "lon": 75.2009627
+      },
+      "tags": {
+        "air_conditioning": "yes",
+        "from": "Bandra Terminus",
+        "name": "12907 Maharashtra Sampark Kranti Superfast Express",
+        "network": "Indian Railways",
+        "operator": "Western Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12907",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Hazrat Nizamuddin",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 20996845,
+      "center": {
+        "lat": 23.8261989,
+        "lon": 75.2008308
+      },
+      "tags": {
+        "air_conditioning": "yes",
+        "name": "Train 19020: Haridwar Bandra Terminus Express",
+        "public_transport:version": "2",
+        "ref": "19020",
+        "route": "train",
+        "type": "route"
+      }
+    }
+  ]
+}

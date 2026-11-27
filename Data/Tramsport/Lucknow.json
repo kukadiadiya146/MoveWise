@@ -1,0 +1,2590 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-26T17:05:06Z",
+    "timestamp_areas_base": "2026-11-26T09:18:13Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 564716972,
+      "lat": 26.8753418,
+      "lon": 80.9275723,
+      "tags": {
+        "name": "Daliganj",
+        "network": "IR",
+        "operator": "NER",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "DAL",
+        "wikidata": "Q27962020",
+        "wikipedia": "en:Daliganj Junction railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 564718427,
+      "lat": 26.8311583,
+      "lon": 80.9243609,
+      "tags": {
+        "addr:city": "Lucknow",
+        "ele": "123.5",
+        "internet_access": "wlan",
+        "name": "Lucknow Charbagh",
+        "name:de": "Lucknow Charbagh",
+        "name:en": "Lucknow Charbagh",
+        "name:hi": "लखनऊ चारबाग़",
+        "name:ur": "لکھنؤ چارباغ",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "LKO",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q3633969",
+        "wikimedia_commons": "File:Lucknow Charbagh Railway Station 3.jpg",
+        "wikipedia": "en:Lucknow Charbagh railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 564718469,
+      "lat": 26.8593065,
+      "lon": 80.9180893,
+      "tags": {
+        "name": "Lucknow City",
+        "network": "IR",
+        "operator": "NER",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "LC",
+        "wikidata": "Q12450935"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1783319261,
+      "lat": 26.7908341,
+      "lon": 80.8701804,
+      "tags": {
+        "designation": "Place",
+        "highway": "bus_stop",
+        "local_ref": "Lalbagh",
+        "name": "Lalbagh",
+        "source": "Place"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2194362044,
+      "lat": 26.5675416,
+      "lon": 81.0459214,
+      "tags": {
+        "name": "Nigohan",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "NHN",
+        "wikidata": "Q63370260"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2194710817,
+      "lat": 26.7774158,
+      "lon": 80.9026554,
+      "tags": {
+        "name": "Lucknow Amausi Airport",
+        "operator": "NR",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2196598017,
+      "lat": 26.8536826,
+      "lon": 81.040798,
+      "tags": {
+        "name": "Malhaur",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ML",
+        "wikidata": "Q63370017"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2207518133,
+      "lat": 26.8370396,
+      "lon": 80.9213257,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Lucknow Main Hotel ANR",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2213444018,
+      "lat": 26.8532581,
+      "lon": 80.9164529,
+      "tags": {
+        "operator": "NER",
+        "railway": "station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2219662699,
+      "lat": 26.9096328,
+      "lon": 80.9395109,
+      "tags": {
+        "name": "Mohibullapur",
+        "network": "IR",
+        "operator": "NER",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MBP",
+        "wikidata": "Q63357514"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2240084472,
+      "lat": 26.9596844,
+      "lon": 80.6678072,
+      "tags": {
+        "name": "Dilawarnagar",
+        "name:hi": "दिलावर नगर",
+        "name:ur": "دلاور شہر",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "DIL",
+        "wikidata": "Q63356230"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2240084487,
+      "lat": 26.883972,
+      "lon": 80.8001979,
+      "tags": {
+        "name": "Kakori",
+        "name:ar": "كاكوري",
+        "name:bh": "काकोरी",
+        "name:bpy": "কাকোরি",
+        "name:de": "Kakori",
+        "name:es": "Kakori",
+        "name:fr": "Kakori",
+        "name:hi": "काकोरी",
+        "name:new": "काकोरी",
+        "name:pa": "ਕਾਕੋਰੀ",
+        "name:ur": "کاکوری",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KKJ",
+        "train": "yes",
+        "wikidata": "Q30591439",
+        "wikipedia": "en:Kakori railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2240099004,
+      "lat": 26.99776,
+      "lon": 80.604058,
+      "tags": {
+        "name": "Rahimabad",
+        "name:hi": "रहीमाबाद",
+        "name:ur": "رهيماباد",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "RBD",
+        "train": "yes",
+        "wikidata": "Q63355621"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2240232329,
+      "lat": 26.986801,
+      "lon": 80.9216781,
+      "tags": {
+        "name": "Bakshi Ka Talab",
+        "network": "IR",
+        "operator": "NER",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "BKT",
+        "wikidata": "Q63355850"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2240232330,
+      "lat": 27.0777934,
+      "lon": 80.8929942,
+      "tags": {
+        "name": "Itaunja",
+        "operator": "NER",
+        "railway": "station",
+        "ref": "IJ",
+        "wikidata": "Q63354659"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2242712145,
+      "lat": 26.8815593,
+      "lon": 81.0888944,
+      "tags": {
+        "name": "Jugaur",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "JRR",
+        "wikidata": "Q63370018"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2271710740,
+      "lat": 26.9309149,
+      "lon": 80.7148515,
+      "tags": {
+        "name": "Malihabad",
+        "name:hi": "मलिहाबाद",
+        "name:ur": "ملهاباد",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MLD",
+        "wikidata": "Q63355566"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3997322400,
+      "lat": 26.8184732,
+      "lon": 80.9072927,
+      "tags": {
+        "name": "Alambagh Bus Station",
+        "name:hi": "आलमबाग बस स्टेशन",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q18109514",
+        "wikipedia": "en:Alambagh ISBT metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3997322401,
+      "lat": 26.8140101,
+      "lon": 80.9025123,
+      "tags": {
+        "name": "Alambagh",
+        "name:hi": "आलमबाग़",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q17049199"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3997322402,
+      "lat": 26.794391,
+      "lon": 80.891762,
+      "tags": {
+        "name": "Krishna Nagar",
+        "name:hi": "कृष्णा नगर",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3997322403,
+      "lat": 26.8253101,
+      "lon": 80.9098575,
+      "tags": {
+        "name": "Mawaiya",
+        "name:hi": "मवईया",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3997322776,
+      "lat": 26.8030998,
+      "lon": 80.8964272,
+      "tags": {
+        "name": "Singar Nagar",
+        "name:hi": "सिंगार नगर",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4170031601,
+      "lat": 26.8315101,
+      "lon": 80.9222977,
+      "tags": {
+        "addr:city": "Lucknow",
+        "ele": "126",
+        "name": "Lucknow Junction",
+        "name:de": "Lakhnau Junction",
+        "name:hi": "लखनऊ जंक्शन",
+        "name:ur": "لکھنؤ جنکشن",
+        "network": "Indian Railways",
+        "operator": "Northern Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "LJN",
+        "train": "yes",
+        "wheelchair": "limited",
+        "wikidata": "Q17151999",
+        "wikipedia": "en:Lucknow Junction railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4244207702,
+      "lat": 26.8324023,
+      "lon": 80.9231133,
+      "tags": {
+        "name": "Charbagh Railway Station",
+        "name:hi": "चारबाग़ रेलवे स्टेशन",
+        "name:ur": "لکھنؤ چارباغ اسٹیشن",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4244207703,
+      "lat": 26.8320029,
+      "lon": 80.9154077,
+      "tags": {
+        "name": "Durgapuri",
+        "name:hi": "दुर्गापुरी",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "DGPI",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4244207745,
+      "lat": 26.8415965,
+      "lon": 80.9399056,
+      "tags": {
+        "name": "Sachivalaya",
+        "name:hi": "सचिवालय",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5790401034,
+      "lat": 26.8394343,
+      "lon": 80.9334646,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Lucknow Main 221 KTM Bike",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5790401035,
+      "lat": 26.8383138,
+      "lon": 80.9299112,
+      "tags": {
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "name": "Hotel Nexus",
+        "network": "Hotel in Lucknow",
+        "operator": "hotel in Charbagh",
+        "public_transport": "platform",
+        "ref": "25",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5790401036,
+      "lat": 26.8373486,
+      "lon": 80.926476,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Lucknow Main 221",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5790401037,
+      "lat": 26.8371478,
+      "lon": 80.9213289,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Lucknow Hotel ANR",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5790401039,
+      "lat": 26.8369886,
+      "lon": 80.9232779,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Lucknow Main 332",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5790401040,
+      "lat": 26.8374181,
+      "lon": 80.9242831,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Lucknow Main",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5790401044,
+      "lat": 26.8392677,
+      "lon": 80.9335726,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Lucknow Main 221 KTM Bike",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5790401045,
+      "lat": 26.8390031,
+      "lon": 80.9295848,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Lucknow Main 221",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5790401046,
+      "lat": 26.8374784,
+      "lon": 80.9263134,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Lucknow Main 221",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5790401047,
+      "lat": 26.837286,
+      "lon": 80.9243269,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Lucknow Main",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5790401048,
+      "lat": 26.8370973,
+      "lon": 80.9231744,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Lucknow Main",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6445132137,
+      "lat": 26.8384284,
+      "lon": 80.93433,
+      "tags": {
+        "name": "Hussainganj",
+        "name:hi": "हुसैनगंज",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7597064035,
+      "lat": 26.7441288,
+      "lon": 81.1552232,
+      "tags": {
+        "name": "Rahmatnagar",
+        "operator": "NR",
+        "railway": "station",
+        "ref": "RMNR"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7597064036,
+      "lat": 26.7615215,
+      "lon": 81.1032475,
+      "tags": {
+        "name": "Anupganj",
+        "operator": "NR",
+        "railway": "station",
+        "ref": "APG"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7597064037,
+      "lat": 26.7711792,
+      "lon": 81.0245555,
+      "tags": {
+        "name": "Bakkas",
+        "operator": "NR",
+        "railway": "station",
+        "ref": "BKKS",
+        "wikidata": "Q66717976"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7597064038,
+      "lat": 26.7633752,
+      "lon": 80.9742674,
+      "tags": {
+        "name": "Utrahtia",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "UTR",
+        "train": "yes",
+        "wikidata": "Q63370868"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7605542414,
+      "lat": 26.6191297,
+      "lon": 81.0080002,
+      "tags": {
+        "name": "Kankaha",
+        "operator": "NR",
+        "railway": "station",
+        "ref": "KKAH",
+        "wikidata": "Q63370259"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7605542526,
+      "lat": 26.6859435,
+      "lon": 80.9842399,
+      "tags": {
+        "name": "Mohanlalganj",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MLJ",
+        "train": "yes",
+        "wikidata": "Q63370258"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7605969608,
+      "lat": 26.837359,
+      "lon": 80.9097954,
+      "tags": {
+        "abbr_name": "ash",
+        "name": "Aishbagh",
+        "name:hi": "ऐशबाग",
+        "network": "IR",
+        "operator": "NER",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ASH",
+        "train": "yes",
+        "wikidata": "Q15645574",
+        "wikipedia": "en:Aishbagh railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7705617348,
+      "lat": 26.8415195,
+      "lon": 80.8682662,
+      "tags": {
+        "name": "Alamnagar",
+        "name:hi": "आलम नगर",
+        "name:ur": "عالم نگر",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "AMG",
+        "train": "yes",
+        "wikidata": "Q15644865"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7716640292,
+      "lat": 26.7063431,
+      "lon": 80.747885,
+      "tags": {
+        "name": "Harauni",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "HRN",
+        "train": "yes",
+        "wikidata": "Q63370255"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7716640312,
+      "lat": 26.7418222,
+      "lon": 80.7968152,
+      "tags": {
+        "name": "Piparsand",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "POF",
+        "train": "yes",
+        "wikidata": "Q63370257"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7716649884,
+      "lat": 26.7742875,
+      "lon": 80.8414257,
+      "tags": {
+        "name": "Amausi",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "AMS",
+        "train": "yes",
+        "wikidata": "Q12414051",
+        "wikipedia": "en:Amausi railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7716995066,
+      "lat": 26.8106778,
+      "lon": 80.8909379,
+      "tags": {
+        "name": "Manak Nagar",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MKG",
+        "train": "yes",
+        "wikidata": "Q24949466",
+        "wikipedia": "en:Manak Nagar railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8001538669,
+      "lat": 26.7662824,
+      "lon": 80.8836391,
+      "tags": {
+        "alt_name": "CCS Airport",
+        "name": "Chaudhary Charan Singh International Airport",
+        "name:hi": "चौधरी चरण सिंह अंतरराष्ट्रीय हवाई अड्डा",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q20861591",
+        "wikipedia": "en:Chaudhary Charan Singh International Airport metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8006089161,
+      "lat": 26.777877,
+      "lon": 80.8826512,
+      "tags": {
+        "name": "Transport Nagar",
+        "name:hi": "ट्रांसपोर्ट नगर",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q17123999",
+        "wikipedia": "en:Transport Nagar metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8006089162,
+      "lat": 26.7713636,
+      "lon": 80.8786976,
+      "tags": {
+        "name": "Amausi",
+        "name:hi": "अमौसी",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q17049249",
+        "wikipedia": "en:Amausi metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9103917914,
+      "lat": 26.8712923,
+      "lon": 80.9406694,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "IT Crossing",
+        "name:en": "IT Chauraha",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9655708793,
+      "lat": 26.8709686,
+      "lon": 80.9738961,
+      "tags": {
+        "name": "Lekhraj Market",
+        "name:hi": "लेखराज मार्केट",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9655708794,
+      "lat": 26.8879654,
+      "lon": 80.9959863,
+      "tags": {
+        "name": "Munshipulia",
+        "name:hi": "मुंशी पुलिया",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9655708795,
+      "lat": 26.8727659,
+      "lon": 80.9909732,
+      "tags": {
+        "name": "Indira Nagar",
+        "name:hi": "इंदिरा नगर",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9655708796,
+      "lat": 26.8722368,
+      "lon": 80.9823474,
+      "tags": {
+        "name": "Bhootnath Market",
+        "name:hi": "भूतनाथ मार्केट",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9655708797,
+      "lat": 26.8706977,
+      "lon": 80.9610133,
+      "tags": {
+        "name": "Badshah Nagar",
+        "name:hi": "बादशाह नगर",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9655708798,
+      "lat": 26.8710268,
+      "lon": 80.9456475,
+      "tags": {
+        "name": "IT College",
+        "name:hi": "आईटी कॉलेज",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9655708799,
+      "lat": 26.865529,
+      "lon": 80.9395458,
+      "tags": {
+        "name": "Vishwavidyalaya",
+        "name:hi": "विश्वविद्यालय",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9655708800,
+      "lat": 26.8539449,
+      "lon": 80.9368084,
+      "tags": {
+        "name": "KD Singh Babu Stadium",
+        "name:hi": "केडी सिंह बाबू स्टेडियम",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9655708801,
+      "lat": 26.8500335,
+      "lon": 80.9415944,
+      "tags": {
+        "name": "Hazratganj",
+        "name:hi": "हज़रतगंज",
+        "network": "Lucknow Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Lucknow Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q17054729"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9776745317,
+      "lat": 26.849864,
+      "lon": 80.9314374,
+      "tags": {
+        "highway": "bus_stop",
+        "name:en": "Kaisharbagh Chowk"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10610257536,
+      "lat": 26.8719852,
+      "lon": 80.9957971,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10610407745,
+      "lat": 26.8713839,
+      "lon": 80.9962507,
+      "tags": {
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "level": "0",
+        "lit": "no",
+        "name": "Polytechnic Chauraha",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10617826026,
+      "lat": 26.8803185,
+      "lon": 80.9867662,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10617826028,
+      "lat": 26.8802839,
+      "lon": 80.9908161,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11943885464,
+      "lat": 26.8731425,
+      "lon": 81.026541,
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Honeyman rode bus stop",
+        "name:hi": "बस स्टाप",
+        "public_transport": "platform",
+        "route_ref": "route no 111",
+        "shelter": "yes",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12749589593,
+      "lat": 26.8556576,
+      "lon": 80.9357681,
+      "tags": {
+        "bus": "yes",
+        "name": "Parivartan Chowk",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12751882251,
+      "lat": 26.8712219,
+      "lon": 80.9129773,
+      "tags": {
+        "bench": "no",
+        "bus": "yes",
+        "name": "Bara Imambara Rumi Gate",
+        "public_transport": "platform",
+        "shelter": "no",
+        "sign": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13067951501,
+      "lat": 26.7786816,
+      "lon": 80.9836193,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Medanta Bus Stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13168783932,
+      "lat": 26.9981532,
+      "lon": 80.8680613,
+      "tags": {
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13168783933,
+      "lat": 26.9987447,
+      "lon": 80.8677194,
+      "tags": {
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13168817614,
+      "lat": 26.8526682,
+      "lon": 80.8034174,
+      "tags": {
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13168817615,
+      "lat": 26.8538288,
+      "lon": 80.8031881,
+      "tags": {
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13362123032,
+      "lat": 26.8286092,
+      "lon": 80.9072094,
+      "tags": {
+        "name": "Alambagh West Cabin",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "LNWT",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13404122387,
+      "lat": 26.851232,
+      "lon": 80.931699,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13429967646,
+      "lat": 26.8675406,
+      "lon": 80.9240872,
+      "tags": {
+        "name": "Chowk",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13447389376,
+      "lat": 26.873085,
+      "lon": 80.9575299,
+      "tags": {
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "level": "0",
+        "name": "Gole Market",
+        "public_transport": "platform",
+        "route_ref": "105;106;402;502;301;PMI-07;PMI-08",
+        "share_taxi": "yes",
+        "shelter": "no",
+        "sign": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13462249535,
+      "lat": 26.8674065,
+      "lon": 80.9564558,
+      "tags": {
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "level": "0",
+        "lit": "no",
+        "name": "Nishat Ganj",
+        "public_transport": "platform",
+        "route:ref": "105;106;301;402;502;PMI-07;PMI-08",
+        "shelter": "no",
+        "tactile_paving": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13710632402,
+      "lat": 26.8472065,
+      "lon": 80.9466702,
+      "tags": {
+        "bench": "no",
+        "covered": "no",
+        "informal": "yes",
+        "name": "Hazratganj Chauraha",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "no",
+        "sign": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13710632406,
+      "lat": 26.8729941,
+      "lon": 80.9577466,
+      "tags": {
+        "bench": "no",
+        "covered": "no",
+        "informal": "yes",
+        "name": "Gol Market Chauraha",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "no",
+        "sign": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13710632411,
+      "lat": 26.8728491,
+      "lon": 80.9574928,
+      "tags": {
+        "bench": "no",
+        "covered": "no",
+        "informal": "yes",
+        "name": "Gol Market Chauraha",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "no",
+        "sign": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13710632415,
+      "lat": 26.8473927,
+      "lon": 80.9465598,
+      "tags": {
+        "bench": "no",
+        "covered": "no",
+        "informal": "yes",
+        "name": "Hazratganj Chauraha",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "no",
+        "sign": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13711998454,
+      "lat": 26.8725431,
+      "lon": 80.9091641,
+      "tags": {
+        "name": "Ghantaghar",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13712007063,
+      "lat": 26.8648235,
+      "lon": 80.9143249,
+      "tags": {
+        "name": "Medical College Chauraha",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13712007086,
+      "lat": 26.8710988,
+      "lon": 80.9405751,
+      "tags": {
+        "name": "IT Crossing",
+        "name:en": "IT Chauraha",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13712007103,
+      "lat": 26.8655546,
+      "lon": 80.9116648,
+      "tags": {
+        "name": "Charak Chowk",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13712007186,
+      "lat": 26.8727128,
+      "lon": 80.909232,
+      "tags": {
+        "name": "Ghantaghar",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13716101853,
+      "lat": 26.8967851,
+      "lon": 80.9375687,
+      "tags": {
+        "bench": "no",
+        "covered": "no",
+        "informal": "yes",
+        "name": "Sitapur Road",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "no",
+        "sign": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13716101866,
+      "lat": 26.8937286,
+      "lon": 80.9423857,
+      "tags": {
+        "bench": "no",
+        "covered": "no",
+        "informal": "yes",
+        "name": "Purania Chauraha",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "no",
+        "sign": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13716101867,
+      "lat": 26.8817969,
+      "lon": 80.9485425,
+      "tags": {
+        "bench": "no",
+        "covered": "no",
+        "informal": "yes",
+        "name": "Kapoorthala Chauraha",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "no",
+        "sign": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13716774299,
+      "lat": 26.871084,
+      "lon": 80.9737819,
+      "tags": {
+        "informal": "yes",
+        "name": "Lekhraj Market",
+        "name:en": "Lekhraj Market",
+        "name:hi": "लेखराज मार्केट",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13716816906,
+      "lat": 26.8724524,
+      "lon": 80.9963493,
+      "tags": {
+        "informal": "yes",
+        "name": "Polytechnic",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13716816957,
+      "lat": 26.8722533,
+      "lon": 80.980515,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "covered": "yes",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "yes",
+        "sign": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13716816995,
+      "lat": 26.8734799,
+      "lon": 80.9957201,
+      "tags": {
+        "informal": "yes",
+        "name": "Polytechnic",
+        "name:en": "Polytechnic",
+        "name:hi": "पॉलिटेकनिक",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13717163863,
+      "lat": 26.8324518,
+      "lon": 80.9261975,
+      "tags": {
+        "bench": "no",
+        "covered": "no",
+        "informal": "yes",
+        "name": "Charbagh",
+        "name:en": "Charbagh",
+        "name:hi": "चारबाग़",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "no",
+        "sign": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13718890306,
+      "lat": 26.8689729,
+      "lon": 80.9255793,
+      "tags": {
+        "name": "Daliganj Chauraha",
+        "name:en": "Daliganj Chauraha",
+        "name:hi": "डालीगंज चौराहा",
+        "public_transport": "platform",
+        "share_taxi": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13718890307,
+      "lat": 26.8706367,
+      "lon": 80.9566064,
+      "tags": {
+        "bench": "no",
+        "covered": "no",
+        "informal": "yes",
+        "name": "Nishatganj",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "no",
+        "sign": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13718890310,
+      "lat": 26.8729135,
+      "lon": 80.9908837,
+      "tags": {
+        "bench": "no",
+        "covered": "no",
+        "informal": "yes",
+        "name": "Indira Nagar",
+        "name:hi": "इंदिरा नगर",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "no",
+        "sign": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13718890311,
+      "lat": 26.8723811,
+      "lon": 80.9823208,
+      "tags": {
+        "bench": "no",
+        "covered": "no",
+        "informal": "yes",
+        "name": "Bhootnath Market",
+        "name:hi": "भूतनाथ मार्केट",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "no",
+        "sign": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13718890312,
+      "lat": 26.8706689,
+      "lon": 80.9571925,
+      "tags": {
+        "bench": "no",
+        "covered": "no",
+        "informal": "yes",
+        "name": "Nishatganj",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "no",
+        "sign": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13718890317,
+      "lat": 26.8706139,
+      "lon": 80.9571036,
+      "tags": {
+        "bench": "no",
+        "covered": "no",
+        "informal": "yes",
+        "name": "Nishatganj",
+        "public_transport": "platform",
+        "share_taxi": "yes",
+        "shelter": "no",
+        "sign": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13806513068,
+      "lat": 26.8407473,
+      "lon": 80.9374178,
+      "tags": {
+        "bench": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Burlington Chauraha",
+        "public_transport": "platform",
+        "shelter": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14067821192,
+      "lat": 26.8583686,
+      "lon": 80.9842875,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 209413201,
+      "center": {
+        "lat": 26.8106715,
+        "lon": 80.8908881
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 209413219,
+      "center": {
+        "lat": 26.8105648,
+        "lon": 80.8910226
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 213501578,
+      "center": {
+        "lat": 26.8417443,
+        "lon": 80.8679731
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 213501584,
+      "center": {
+        "lat": 26.841874,
+        "lon": 80.8680668
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 214259725,
+      "center": {
+        "lat": 26.860059,
+        "lon": 80.918189
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "surface": "concrete",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 217760913,
+      "center": {
+        "lat": 26.686031,
+        "lon": 80.9840866
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 487169836,
+      "center": {
+        "lat": 26.9978106,
+        "lon": 80.6041606
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "source": "bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 487169838,
+      "center": {
+        "lat": 26.997939,
+        "lon": 80.6036027
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "source": "bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 487173802,
+      "center": {
+        "lat": 26.9594188,
+        "lon": 80.6680321
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "source": "bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 487173803,
+      "center": {
+        "lat": 26.9594912,
+        "lon": 80.668251
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "source": "bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 487211058,
+      "center": {
+        "lat": 26.9310287,
+        "lon": 80.7148136
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "source": "bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 487211061,
+      "center": {
+        "lat": 26.9304027,
+        "lon": 80.7154916
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "source": "bing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 487217519,
+      "center": {
+        "lat": 26.8840953,
+        "lon": 80.7997665
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "source": "bing",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 510835273,
+      "center": {
+        "lat": 26.8313733,
+        "lon": 80.9188668
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "covered": "yes",
+        "lit": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "6",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 510835274,
+      "center": {
+        "lat": 26.8315531,
+        "lon": 80.9183574
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "covered": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "4;5",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 510835275,
+      "center": {
+        "lat": 26.8316965,
+        "lon": 80.918251
+      },
+      "tags": {
+        "area": "yes",
+        "covered": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2;3",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 510835276,
+      "center": {
+        "lat": 26.8318945,
+        "lon": 80.9181804
+      },
+      "tags": {
+        "area": "yes",
+        "covered": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 510835281,
+      "center": {
+        "lat": 26.8301312,
+        "lon": 80.9244226
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "lit": "yes",
+        "name": "Platform  6-7",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "6;7",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 510835282,
+      "center": {
+        "lat": 26.8303442,
+        "lon": 80.9242362
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "lit": "yes",
+        "name": "Platform 4-5",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "4;5",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 510835283,
+      "center": {
+        "lat": 26.8308588,
+        "lon": 80.927766
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "lit": "yes",
+        "name": "Platform 8-9",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "8;9",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 510835284,
+      "center": {
+        "lat": 26.8305964,
+        "lon": 80.9242773
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "lit": "yes",
+        "name": "Platform 2-3",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2;3",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 814161907,
+      "center": {
+        "lat": 26.6200352,
+        "lon": 81.0075003
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 814161922,
+      "center": {
+        "lat": 26.6192071,
+        "lon": 81.0081136
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 814161937,
+      "center": {
+        "lat": 26.6865168,
+        "lon": 80.9843378
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 814238458,
+      "center": {
+        "lat": 26.8372743,
+        "lon": 80.9096536
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 814290282,
+      "center": {
+        "lat": 26.8380769,
+        "lon": 80.9099685
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 826478178,
+      "center": {
+        "lat": 26.7065463,
+        "lon": 80.7479105
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 826478179,
+      "center": {
+        "lat": 26.7061384,
+        "lon": 80.7477623
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 826478180,
+      "center": {
+        "lat": 26.742012,
+        "lon": 80.7967367
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 826478181,
+      "center": {
+        "lat": 26.7418698,
+        "lon": 80.7968273
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1376771335,
+      "center": {
+        "lat": 26.8307577,
+        "lon": 80.9231903
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "lit": "yes",
+        "name": "Platform 1",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1420221466,
+      "center": {
+        "lat": 26.8686892,
+        "lon": 80.9618093
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "covered": "yes",
+        "departures_board": "realtime",
+        "public_transport": "platform",
+        "railway": "platform",
+        "shelter": "yes",
+        "sign": "yes",
+        "tactile_paving": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1420221467,
+      "center": {
+        "lat": 26.8690706,
+        "lon": 80.9616348
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "covered": "yes",
+        "departures_board": "yes;realtime",
+        "name": "Platform No 1",
+        "public_transport": "platform",
+        "railway": "platform",
+        "shelter": "yes",
+        "sign": "yes",
+        "tactile_paving": "yes",
+        "wheelchair": "designated"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1420221469,
+      "center": {
+        "lat": 26.8687728,
+        "lon": 80.9619668
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "covered": "yes",
+        "name": "Platform no 2-3",
+        "public_transport": "platform",
+        "railway": "platform",
+        "shelter": "yes",
+        "sign": "yes",
+        "tactile_paving": "yes",
+        "wheelchair": "designated"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1455918546,
+      "center": {
+        "lat": 26.8611754,
+        "lon": 81.003919
+      },
+      "tags": {
+        "building": "train_station",
+        "name": "Gomti Nagar",
+        "operator": "NER",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "GTNR",
+        "wikidata": "Q24949486",
+        "wikipedia": "en:Gomti Nagar railway station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1455918549,
+      "center": {
+        "lat": 26.8605767,
+        "lon": 81.0027454
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1455918550,
+      "center": {
+        "lat": 26.8607392,
+        "lon": 81.0032762
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1455918551,
+      "center": {
+        "lat": 26.8609005,
+        "lon": 81.0033222
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1455918552,
+      "center": {
+        "lat": 26.8610961,
+        "lon": 81.0035473
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1455923413,
+      "center": {
+        "lat": 26.8687698,
+        "lon": 80.9613514
+      },
+      "tags": {
+        "name": "Badshahnagar",
+        "network": "IR",
+        "operator": "NER",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "BNZ",
+        "wikidata": "Q12441382",
+        "wikipedia": "en:Badshahnagar railway station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1461493189,
+      "center": {
+        "lat": 26.8839893,
+        "lon": 80.8002858
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1467868702,
+      "center": {
+        "lat": 26.8594145,
+        "lon": 80.9178342
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 6271877,
+      "center": {
+        "lat": 26.0731513,
+        "lon": 81.9551437
+      },
+      "tags": {
+        "from": "Varanasi Junction",
+        "name": "Varanasi–Rae Bareli–Lucknow line",
+        "operator": "Indian Railway",
+        "public_transport:version": "2",
+        "route": "train",
+        "to": "Lakhnau Charbagh",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 6271878,
+      "center": {
+        "lat": 26.0778506,
+        "lon": 81.9545533
+      },
+      "tags": {
+        "from": "Varanasi Junction",
+        "name": "Varanasi-Sultanpur-Lucknow Line",
+        "operator": "Indian Railway",
+        "public_transport:version": "2",
+        "route": "train",
+        "to": "Lakhnau Charbagh",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 8299495,
+      "center": {
+        "lat": 26.8270681,
+        "lon": 80.9365404
+      },
+      "tags": {
+        "colour": "red",
+        "duration": "00:40",
+        "from": "Chaudhary Charan Singh International Airport",
+        "interval": "05:30",
+        "name": "Red Line (Chaudhary Charan Singh International Airport → Munshipulia)",
+        "network": "Lucknow Metro",
+        "network:wikidata": "Q6697779",
+        "opening_hours": "06:00-22:00",
+        "operator": "LMRC",
+        "public_transport:version": "2",
+        "ref": "1",
+        "route": "subway",
+        "to": "Munshi Pulia",
+        "type": "route",
+        "wikidata": "Q18128813",
+        "wikipedia": "en:Red Line (Lucknow Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 8299496,
+      "center": {
+        "lat": 26.8270889,
+        "lon": 80.9365921
+      },
+      "tags": {
+        "colour": "red",
+        "duration": "00:40",
+        "from": "Munshi Pulia",
+        "interval": "05:30",
+        "name": "Red Line (Munshipulia → Chaudhary Charan Singh International Airport)",
+        "network": "Lucknow Metro",
+        "network:wikidata": "Q6697779",
+        "opening_hours": "06:00-22:00",
+        "operator": "LMRC",
+        "public_transport:version": "2",
+        "ref": "1",
+        "route": "subway",
+        "to": "Chaudhary Charan Singh International Airport",
+        "type": "route",
+        "wikidata": "Q18128813",
+        "wikipedia": "en:Red Line (Lucknow Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 8481602,
+      "center": {
+        "lat": 26.8382114,
+        "lon": 80.9274492
+      },
+      "tags": {
+        "name": "Lucknow Main KTM => Lucknow Main Hotel ANR",
+        "ref": "221",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 10477121,
+      "center": {
+        "lat": 27.8314139,
+        "lon": 79.0720238
+      },
+      "tags": {
+        "from": "Lucknow Junction",
+        "name": "Lucknow Mail: Lucknow Junction -> New Delhi",
+        "operator": "Northern Railways",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12229",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 10477122,
+      "center": {
+        "lat": 27.8314139,
+        "lon": 79.0720238
+      },
+      "tags": {
+        "from": "New Delhi",
+        "name": "Lucknow Mail: New Delhi -> Lucknow Junction",
+        "operator": "Northern Railways",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12230",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Lucknow Junction",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 12325628,
+      "center": {
+        "lat": 26.8399608,
+        "lon": 79.4688678
+      },
+      "tags": {
+        "name": "Agra Fort - Lucknow Junction InterCity Semifast Express",
+        "operator": "Eastern Railways",
+        "public_transport:version": "1",
+        "ref": "12180",
+        "route": "train",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 12326168,
+      "center": {
+        "lat": 26.8398928,
+        "lon": 79.4688678
+      },
+      "tags": {
+        "name": "Lucknow Junction - Agra Fort InterCity Semifast Express",
+        "operator": "Eastern Railways",
+        "public_transport:version": "1",
+        "ref": "12179",
+        "route": "train",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13014031,
+      "center": {
+        "lat": 27.1085269,
+        "lon": 86.078887
+      },
+      "tags": {
+        "from": "Dibrugarh Town",
+        "name": "Dibrugarh Town Rajdhani Express (via Lucknow)",
+        "operator": "Indian Railway",
+        "public_transport:version": "2",
+        "ref": "20505",
+        "route": "train",
+        "to": "New Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13014327,
+      "center": {
+        "lat": 27.1085269,
+        "lon": 86.078887
+      },
+      "tags": {
+        "from": "Dibrugarh",
+        "name": "Dibrugarh Town Rajdhani Express (via Samastipur)",
+        "operator": "Indian Railway",
+        "public_transport:version": "2",
+        "ref": "20503",
+        "route": "train",
+        "to": "New Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17227511,
+      "center": {
+        "lat": 26.8807626,
+        "lon": 81.0470945
+      },
+      "tags": {
+        "from": "Barabanki Junction",
+        "name": "Barabanki-Lucknow Line",
+        "operator": "Indian Railway",
+        "public_transport:version": "2",
+        "route": "train",
+        "to": "Lakhnau Charbagh",
+        "type": "route",
+        "wikidata": "Q4858077"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18056863,
+      "center": {
+        "lat": 27.5626648,
+        "lon": 79.0710464
+      },
+      "tags": {
+        "check_date": "2024-09-18",
+        "duration": "06:45",
+        "from": "New Delhi",
+        "name": "Shatabdi Express 12004: New Delhi → Lucknow",
+        "network": "Shatabdi Express",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12004",
+        "route": "train",
+        "sleeping_car": "no",
+        "to": "Lucknow Junction",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18056864,
+      "center": {
+        "lat": 27.5625244,
+        "lon": 79.0708834
+      },
+      "tags": {
+        "check_date": "2024-09-18",
+        "duration": "06:55",
+        "from": "Lucknow Junction",
+        "name": "Shatabdi Express 12003: Lucknow → New Delhi",
+        "network": "Shatabdi Express",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12003",
+        "route": "train",
+        "sleeping_car": "no",
+        "to": "New Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18068175,
+      "center": {
+        "lat": 27.8607469,
+        "lon": 79.1173553
+      },
+      "tags": {
+        "check_date": "2024-09-19",
+        "duration": "08:00",
+        "from": "Lucknow Junction",
+        "name": "Double Decker Express 12583: Lucknow → Anand Vihar",
+        "network": "Double Decker Express",
+        "operator": "North Eastern Railway",
+        "passenger": "regional",
+        "public_transport:version": "2",
+        "ref": "12583",
+        "route": "train",
+        "sleeping_car": "no",
+        "to": "Anand Vihar Terminal",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18068180,
+      "center": {
+        "lat": 27.8607826,
+        "lon": 79.1173553
+      },
+      "tags": {
+        "check_date": "2024-09-19",
+        "duration": "08:25",
+        "from": "Anand Vihar Terminal",
+        "name": "Double Decker Express 12584: Anand Vihar → Lucknow",
+        "network": "Double Decker Express",
+        "operator": "North Eastern Railway",
+        "passenger": "regional",
+        "public_transport:version": "2",
+        "ref": "12584",
+        "route": "train",
+        "sleeping_car": "no",
+        "to": "Lucknow Junction",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19930474,
+      "center": {
+        "lat": 27.0289385,
+        "lon": 85.5899635
+      },
+      "tags": {
+        "from": "Naharlagun",
+        "name": "Train 22411: Arunachal Express",
+        "operator": "Northern Railway",
+        "public_transport:version": "2",
+        "ref": "12411",
+        "route": "train",
+        "to": "Anand Vihar Terminal",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19978515,
+      "center": {
+        "lat": 26.3882345,
+        "lon": 83.024556
+      },
+      "tags": {
+        "distance": "522",
+        "duration": "10:05",
+        "from": "Patliputra(PPTA)",
+        "name": "Train Patliputra Lucknow Junction Express 15033: Patliputra → Lucknow Junction",
+        "network": "ECR;NER",
+        "operator": "IR",
+        "ref": "15033",
+        "route": "train",
+        "to": "Lucknow Junction(LJN)",
+        "type": "route",
+        "via": "Dighwara(DGA);Chhapra Junction(CPR);Deoria Sadar(DEOS);Gonda(GD);Badshahnagar(BZN)"
+      }
+    }
+  ]
+}

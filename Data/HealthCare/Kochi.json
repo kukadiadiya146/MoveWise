@@ -1,0 +1,6950 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-26T17:55:52Z",
+    "timestamp_areas_base": "2026-11-26T09:18:13Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 1023225698,
+      "lat": 9.9637331,
+      "lon": 76.2478659,
+      "tags": {
+        "amenity": "pharmacy",
+        "comment": "friendly and sells anything you ask for",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Neelu Medical"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1472148626,
+      "lat": 9.9585788,
+      "lon": 76.3192419,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "N.H.47 Bypass, Thykoodam, Vyttila",
+        "addr:postcode": "682019",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Dr. Joys Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1474038152,
+      "lat": 10.0033697,
+      "lon": 76.3080385,
+      "tags": {
+        "addr:city": "KOCHI",
+        "addr:housenumber": "Koduvathara Building",
+        "addr:postcode": "682025",
+        "addr:street": "Civil Line Road",
+        "healthcare": "yes",
+        "name": "DDRC SRL DIAGNOSTICS PVT LTD",
+        "phone": "+919072570829",
+        "website": "https://www.ddrcsrl.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1474540727,
+      "lat": 9.9859833,
+      "lon": 76.2814393,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Madhava Pharmacy Jn, Kacherippady, Kochi",
+        "addr:postcode": "682018",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "PNVM Hospital and Research Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1474863244,
+      "lat": 9.9787245,
+      "lon": 76.2867126,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Al Shifa Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1907858547,
+      "lat": 9.9849328,
+      "lon": 76.2832964,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Kacheripady, Chittoor Road",
+        "addr:postcode": "682018",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sree Sudheendra Medical Mission Hospital",
+        "source": "OpenGovernmentData",
+        "website": "https://ssmmhospital.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1913549463,
+      "lat": 10.0213004,
+      "lon": 76.3080439,
+      "tags": {
+        "CovidVaccineCenterId": "726714",
+        "amenity": "hospital",
+        "check_date": "2025-08-03",
+        "name": "MAJ Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2391284488,
+      "lat": 9.9573258,
+      "lon": 76.2511988,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Jyothi Medical Shop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2391316066,
+      "lat": 9.9577151,
+      "lon": 76.2540041,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Cochin Coperative Medical Shop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2391343055,
+      "lat": 9.9468667,
+      "lon": 76.2560419,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "P.B. No. 868, Panayapilly",
+        "addr:postcode": "682008",
+        "addr:state": "Kerala",
+        "addr:street": "Mons. Mathew Kothakathu Road",
+        "amenity": "hospital",
+        "name": "Gautham Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2391343056,
+      "lat": 9.9478979,
+      "lon": 76.2558553,
+      "tags": {
+        "addr:street": "Mons. Mathew Kothakathu Road",
+        "amenity": "hospital",
+        "name": "Laxmi Hospital",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2701420663,
+      "lat": 9.9859862,
+      "lon": 76.2814562,
+      "tags": {
+        "addr:city": "Ernakulam",
+        "addr:postcode": "682018",
+        "addr:street": "Banerji Road",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Madhava Pharmacy",
+        "note": "Both English medicines and Ayurvedic medicines available."
+      }
+    },
+    {
+      "type": "node",
+      "id": 3328239503,
+      "lat": 9.9812391,
+      "lon": 76.2834857,
+      "tags": {
+        "addr:city": "Ernakulam",
+        "addr:district": "Ernakulam",
+        "addr:full": "Mahatma Gandhi Rd, opp. Padma Theatre, Padma Junction, Shenoys, Ernakulam",
+        "addr:postcode": "682035",
+        "addr:state": "Kerala",
+        "addr:street": "Mahatma Gandhi Road",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "City Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3405026005,
+      "lat": 9.9770906,
+      "lon": 76.3170085,
+      "tags": {
+        "addr:city": "Vyttila",
+        "addr:postcode": "682032",
+        "addr:street": "Off NH Bypass, Near Gold Souk, Service Road, Ponnurunni,",
+        "amenity": "hospital",
+        "designation": "Aesthetic Clinic",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "name": "The Touch Aesthetic Medical Clinic",
+        "note": "RP Arcade, 2 Floor",
+        "operator": "The Touch",
+        "phone": "+91-484 234 1117"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3648409976,
+      "lat": 10.0034308,
+      "lon": 76.3108331,
+      "tags": {
+        "addr:housenumber": "43/1508",
+        "addr:street": "pipeline road",
+        "healthcare": "psychotherapist",
+        "name": "prayatna therapy center",
+        "phone": "+91-9746303555"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4293341748,
+      "lat": 9.9690057,
+      "lon": 76.299672,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Near Varkeys Market, Kaloor - Kadavandara Road, Kadavandara",
+        "addr:postcode": "682020",
+        "addr:state": "Kerala",
+        "addr:street": "Kaloor-Kadavanthara Road",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Akshaya Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4332240752,
+      "lat": 9.9647734,
+      "lon": 76.3191089,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Near Power House, Tripunithura Road, Vyttila, Kochi",
+        "addr:postcode": "682019",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Dr Raju's Eye Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4561241497,
+      "lat": 9.9731372,
+      "lon": 76.2812728,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "shop": "chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4649711590,
+      "lat": 9.9879592,
+      "lon": 76.2942771,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name:ar": "بونارنافا",
+        "name:en": "Punarnava Ayurveda Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4733928388,
+      "lat": 10.0479362,
+      "lon": 76.2960094,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Hi Tech"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4769428927,
+      "lat": 10.0210207,
+      "lon": 76.3100405,
+      "tags": {
+        "amenity": "clinic",
+        "name": "Kripa Diabetic Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4805940678,
+      "lat": 9.9878736,
+      "lon": 76.2944916,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4841512560,
+      "lat": 9.9506104,
+      "lon": 76.3314524,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Doctors Diagnostic Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5138971690,
+      "lat": 9.9880943,
+      "lon": 76.2827224,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Kacheripady, Chittoor Road, Near Vimalalayam",
+        "addr:postcode": "682018",
+        "addr:state": "Kerala",
+        "addr:street": "Chittoor Road",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "ophthalmology",
+        "name": "Westend Eye Hospitals",
+        "phone": "+91 9288605411",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5228185132,
+      "lat": 9.9884867,
+      "lon": 76.281579,
+      "tags": {
+        "addr:street": "Old Railway Station Road",
+        "description": "Neuromusculoskeleton Rehabilitation Centre",
+        "healthcare": "rehabilitation",
+        "name": "Recoup"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5228235626,
+      "lat": 9.9920587,
+      "lon": 76.282585,
+      "tags": {
+        "addr:street": "ESI Hospital Road",
+        "amenity": "pharmacy",
+        "description": "Ayurvedic Medicine",
+        "healthcare": "pharmacy",
+        "name": "Avalon Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5228283213,
+      "lat": 10.001012,
+      "lon": 76.2795571,
+      "tags": {
+        "addr:street": "Chittoor Road",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "GK Ayurvedic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5240431890,
+      "lat": 9.9785572,
+      "lon": 76.2762711,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "nechupadam dental clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5244125493,
+      "lat": 9.968433,
+      "lon": 76.2876545,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Geekay Drug House",
+        "opening_hours": "Mo-Sa 09:00-08:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5244125496,
+      "lat": 9.96839,
+      "lon": 76.2877668,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Mandoli Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5244190112,
+      "lat": 9.9682239,
+      "lon": 76.2877865,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Soman's Dental Speciality Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5295234431,
+      "lat": 9.9646486,
+      "lon": 76.2873191,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "MG Medicals",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5296768919,
+      "lat": 9.967661,
+      "lon": 76.3120544,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dr. Sreedevi's Multi Speciality Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5296769134,
+      "lat": 9.9680592,
+      "lon": 76.3138752,
+      "tags": {
+        "healthcare": "alternative",
+        "name": "Janatha Homoeo Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5296769137,
+      "lat": 9.968219,
+      "lon": 76.3143843,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2023-11-07",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Thirunilath Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5296769147,
+      "lat": 9.9685609,
+      "lon": 76.3167671,
+      "tags": {
+        "healthcare": "alternative",
+        "name": "Aaswas Homeo Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5298717902,
+      "lat": 9.9660336,
+      "lon": 76.288563,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Sri Kripa Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5298717911,
+      "lat": 9.9649503,
+      "lon": 76.2892591,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Modern Medical Stores"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5298717922,
+      "lat": 9.9653832,
+      "lon": 76.2917348,
+      "tags": {
+        "healthcare": "alternative",
+        "name": "Rishi Ayurveda"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5316739718,
+      "lat": 9.9986594,
+      "lon": 76.2969128,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "operator": "Sevana Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5375884721,
+      "lat": 9.9640327,
+      "lon": 76.2467031,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Razal Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5518019510,
+      "lat": 10.0160984,
+      "lon": 76.2888545,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Govt Homeo Dispensary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5790653376,
+      "lat": 9.9799821,
+      "lon": 76.2820251,
+      "tags": {
+        "addr:city": "Ernakulam",
+        "addr:postcode": "682035",
+        "addr:street": "T D East Sannidhi Road",
+        "email": "medlinedc@hotmail.com",
+        "healthcare": "laboratory",
+        "name": "Medline Diagnostics Center",
+        "opening_hours": "Mo-Sa 09:00-16:30",
+        "payment:cash": "yes",
+        "phone": "+91 484 238 3737"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5790653378,
+      "lat": 9.9576894,
+      "lon": 76.2892645,
+      "tags": {
+        "addr:city": "Ernakulam",
+        "addr:housename": "Vallamattam Estate",
+        "addr:postcode": "682015",
+        "addr:street": "Mahatma Gandhi Road",
+        "healthcare": "laboratory",
+        "name": "Celica Medical Center",
+        "opening_hours": "Mo-Su 09:15-17:00",
+        "phone": "+91 484 238 2582",
+        "website": "https://www.celicacochin.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5867421589,
+      "lat": 9.9641496,
+      "lon": 76.3050675,
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:postcode": "682020",
+        "addr:street": "Ponneth Temple Road",
+        "amenity": "hospital",
+        "email": "info@giridhareye.org",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "healthcare:speciality": "ophthalmology",
+        "name": "Giridhar Eye Institute",
+        "phone": "+91-484-4170000",
+        "website": "https://www.giridhareye.org/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5909942850,
+      "lat": 10.006847,
+      "lon": 76.3052486,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ephphatha Softech എഫഥാ സ്പീച്ച് ആന്റ് ഹിയറിങ് സെന്റർ",
+        "name:ml": "എഫഥാ സ്പീച്ച് ആന്റ് ഹിയറിങ് സെന്റർ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6141562587,
+      "lat": 9.9606957,
+      "lon": 76.2427028,
+      "tags": {
+        "amenity": "doctors",
+        "name": "Ayurvedic Mediziner"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6573962624,
+      "lat": 9.9867324,
+      "lon": 76.2807801,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Gulshan medicare",
+        "phone": "+91-484 405 1351"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6604489389,
+      "lat": 9.912541,
+      "lon": 76.2936908,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "doctor",
+        "name": "Homeo clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6950860223,
+      "lat": 9.9428842,
+      "lon": 76.2606941,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Opposite Government Hospital, Karuvelipady, Cochin",
+        "addr:postcode": "682005",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "name": "Jesus Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6950910799,
+      "lat": 9.9700978,
+      "lon": 76.2991192,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Kadamdhenu Apartments,Kadavanthra-Kaloor Road Kadavanthra",
+        "addr:postcode": "682020",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Vijaya Institute of Medical Sciences",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6951097426,
+      "lat": 9.9244655,
+      "lon": 76.2558179,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Mundamveli Road, Mundamveli, Kochi",
+        "addr:postcode": "682507",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Jishy Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6951516730,
+      "lat": 9.9653574,
+      "lon": 76.3003696,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "353/307 A, KP Vallon Road, Kadavanthara P.O., Kochi",
+        "addr:postcode": "682020",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Silverline Hospital",
+        "source": "OpenGovernmentData",
+        "website": "https://silverlinehospital.in/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6951951212,
+      "lat": 10.0515389,
+      "lon": 76.296743,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Cheranaloor Thykkavu Bus Stop, Tippu Sulthan Road, Cheranellore",
+        "addr:postcode": "682031",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "name": "Cimar Cochin Hospital",
+        "source": "OpenGovernmentData",
+        "website": "https://cimarindia.org/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6951990445,
+      "lat": 10.0099874,
+      "lon": 76.3126431,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "No. 34 / 563, A - 1, Opp. India Vision, Palarivattom, NH Bypass Road, Cochin",
+        "addr:postcode": "682024",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "name": "Vasan Eye Care Hospital, Palarivattom",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6952059082,
+      "lat": 9.9883115,
+      "lon": 76.2957781,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Vattekkattu Road, Kaloor, Cochin",
+        "addr:postcode": "682017",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Paul's Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6953306602,
+      "lat": 9.9942959,
+      "lon": 76.2954314,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Azad Road, Kaloor",
+        "addr:postcode": "682017",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Focus Eye Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6953379458,
+      "lat": 9.9869551,
+      "lon": 76.3167563,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "NH Byepass, AKG Vayanasala Road, Vysali Junction, Vytilla, Cochin",
+        "addr:postcode": "682032",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "name": "Dr. Noushad's ENT Hospital and Research Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6953974125,
+      "lat": 9.9719005,
+      "lon": 76.2844183,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Hospital Road",
+        "addr:postcode": "682011",
+        "addr:state": "Kerala",
+        "amenity": "clinic",
+        "check_date": "2023-11-08",
+        "healthcare": "clinic",
+        "name": "Susrusha Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6954382884,
+      "lat": 10.0078069,
+      "lon": 76.3156834,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Civil Line Road, Padivattom - Kakkanad Road, Kochi",
+        "addr:postcode": "682024",
+        "addr:state": "Kerala",
+        "amenity": "clinic",
+        "name": "Alexander Eye Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6954410394,
+      "lat": 9.9905344,
+      "lon": 76.2860182,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Opp. North Railway Station, Ernakulam North, Kochi",
+        "addr:postcode": "682018",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Specialists' Hospital",
+        "source": "OpenGovernmentData",
+        "website": "https://www.specialistshospital.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6954410404,
+      "lat": 10.0441967,
+      "lon": 76.2977904,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Edappally North P.O",
+        "addr:postcode": "682024",
+        "addr:state": "Kerala",
+        "addr:subdistrict": "Kochi",
+        "amenity": "hospital",
+        "email": "mail@punarnava.net",
+        "health_facility:type": "Pizhichil, Njavarakzhi, Vasthi, Sirovasthi, Udvarthanam, Abhayangam",
+        "healthcare:speciality": "ayurveda",
+        "name": "Punarnava Ayurveda Hospital",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "http://www.punarnava.net"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6954933585,
+      "lat": 9.9885361,
+      "lon": 76.3101165,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Thammanam P. O.,Kochi",
+        "addr:postcode": "682025",
+        "addr:state": "Kerala",
+        "amenity": "clinic",
+        "name": "Kumar Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6957345194,
+      "lat": 9.9599096,
+      "lon": 76.2903858,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Ernakulam",
+        "addr:postcode": "682011",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Chaitanya Eye Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6957446953,
+      "lat": 9.9014932,
+      "lon": 76.275571,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Cultus Road, Perumpadappu",
+        "addr:postcode": "682006",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "contact:phone": "+91-9645909227",
+        "fax": "2238454",
+        "healthcare": "hospital",
+        "name": "Fatima Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6957808459,
+      "lat": 10.0192427,
+      "lon": 76.3045053,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Near Edapally Post Office,Manimala Road,Edapally",
+        "addr:postcode": "682024",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "name": "Evershine Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6957927303,
+      "lat": 9.9757698,
+      "lon": 76.2821694,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Mullassery Canal Road",
+        "addr:postcode": "682035",
+        "addr:state": "Kerala",
+        "amenity": "clinic",
+        "fax": "+91 484374940",
+        "healthcare": "clinic",
+        "name": "Ojus Clinic and Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6958043970,
+      "lat": 9.9809006,
+      "lon": 76.313999,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Ponnurunni,Vyttila,Kochi",
+        "addr:postcode": "682019",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Naivedya Ayurvedic Hospital and Research Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6958044011,
+      "lat": 9.9855128,
+      "lon": 76.2795923,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Near St. Albert’s College, Cochin",
+        "addr:postcode": "682018",
+        "addr:state": "Kerala",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr. D' Souza's ENT Clinic and Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6958181260,
+      "lat": 10.0032624,
+      "lon": 76.2953791,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Opposite BSNL Microwave Station, Deshabhimani Road, Kaloor",
+        "addr:postcode": "682017",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "name": "Alpha ENT Head and Neck Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6958204589,
+      "lat": 9.9634535,
+      "lon": 76.3010952,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Opposite Reliance Fresh, K.P. Vallon Road",
+        "addr:postcode": "682020",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ayurvaid Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6975792858,
+      "lat": 9.9680054,
+      "lon": 76.3011921,
+      "tags": {
+        "amenity": "dentist",
+        "disused:shop": "yes",
+        "healthcare": "dentist",
+        "name": "Orthodontix & More"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6976787079,
+      "lat": 9.9849137,
+      "lon": 76.2760492,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "JP Medicals",
+        "opening_hours": "Mo-Su 09:00-21:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7140655499,
+      "lat": 9.9719144,
+      "lon": 76.2826131,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Teebros",
+        "shop": "medical_supply"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7165865127,
+      "lat": 9.9726031,
+      "lon": 76.2814859,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Oriental Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7168800686,
+      "lat": 9.9719581,
+      "lon": 76.2829084,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2023-10-09",
+        "healthcare": "pharmacy",
+        "name": "Karuna Medicals",
+        "phone": "+91 484 236 5445",
+        "shop": "medical_supply"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7168822585,
+      "lat": 9.9719986,
+      "lon": 76.2829091,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2023-10-09",
+        "healthcare": "pharmacy",
+        "name": "PG Medicals",
+        "shop": "medical_supply"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7168822685,
+      "lat": 9.9719595,
+      "lon": 76.2832611,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2023-10-09",
+        "healthcare": "pharmacy",
+        "name": "Thejus Medicals",
+        "phone": "+91 484 235 5313"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7168834688,
+      "lat": 9.9766506,
+      "lon": 76.2810103,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Prashanthi clinic",
+        "survey:date": "2020-01-29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7168853085,
+      "lat": 9.976563,
+      "lon": 76.277904,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Sevana",
+        "shop": "medical_supply",
+        "survey:date": "2020-01-29"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7174400385,
+      "lat": 9.9639126,
+      "lon": 76.2877922,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2023-10-03",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Devi Medicals",
+        "phone": "+91 484 235 6886",
+        "shop": "chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7174400485,
+      "lat": 9.9640377,
+      "lon": 76.2877259,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2023-10-03",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Ria Medicals",
+        "shop": "chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7174400486,
+      "lat": 9.9641097,
+      "lon": 76.2876738,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2026-11-03",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Kariath Medicals",
+        "shop": "chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7174400585,
+      "lat": 9.963984,
+      "lon": 76.2877464,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2023-10-03",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Ollapillil Medicals",
+        "shop": "chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7174436885,
+      "lat": 9.9729637,
+      "lon": 76.2813013,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2023-10-16",
+        "healthcare": "pharmacy",
+        "name": "KJ Mampilly Chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7174801185,
+      "lat": 9.9716239,
+      "lon": 76.2842526,
+      "tags": {
+        "check_date": "2023-11-08",
+        "healthcare": "alternative",
+        "name": "Sri Bhavani",
+        "phone": "+91 623559777"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7194831695,
+      "lat": 9.9779713,
+      "lon": 76.2832931,
+      "tags": {
+        "healthcare": "yes",
+        "level": "2",
+        "name": "Helth And Glow"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7227121781,
+      "lat": 9.9682804,
+      "lon": 76.3051767,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Mary Matha Medicals",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7331574367,
+      "lat": 9.9506143,
+      "lon": 76.3329017,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "SMC Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7331579798,
+      "lat": 9.9506803,
+      "lon": 76.3313255,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "M.D.M Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7331589087,
+      "lat": 9.9487643,
+      "lon": 76.3323935,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Neethi Medicals Store"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7331593440,
+      "lat": 9.9497257,
+      "lon": 76.3321123,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7331596452,
+      "lat": 9.9438468,
+      "lon": 76.3349579,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7331599117,
+      "lat": 9.9485422,
+      "lon": 76.3325604,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Welso Medicines and Welness Store"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7331604197,
+      "lat": 9.9467916,
+      "lon": 76.3331874,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Chetana Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7331607015,
+      "lat": 9.9462243,
+      "lon": 76.3338623,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Neethi Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7331633722,
+      "lat": 9.9414355,
+      "lon": 76.3326386,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Kripa Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335140255,
+      "lat": 9.9544308,
+      "lon": 76.3276624,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Nature Life Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335167808,
+      "lat": 9.9548416,
+      "lon": 76.3274185,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Mundassery Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335170860,
+      "lat": 9.9687737,
+      "lon": 76.3158535,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Benson Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335176060,
+      "lat": 9.9587888,
+      "lon": 76.3254156,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335189805,
+      "lat": 9.9778718,
+      "lon": 76.314372,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr.Shajis Homeopathic Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335196088,
+      "lat": 9.9687938,
+      "lon": 76.3175511,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Ashwas Community Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335197635,
+      "lat": 9.9686304,
+      "lon": 76.3171365,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Bindu Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335197837,
+      "lat": 9.9706156,
+      "lon": 76.3178026,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Ayurvedic Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335204172,
+      "lat": 9.9849468,
+      "lon": 76.3108123,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "New Health Point Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335205132,
+      "lat": 9.9734738,
+      "lon": 76.316017,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Amisha Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335205133,
+      "lat": 9.9734206,
+      "lon": 76.3160417,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Habees Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335221878,
+      "lat": 9.9791929,
+      "lon": 76.3150531,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Samson Medline Acedemy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335244434,
+      "lat": 10.0211303,
+      "lon": 76.3058509,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Ojus Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335253529,
+      "lat": 9.9968249,
+      "lon": 76.3080112,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Janamithra Medicine and Healthcare"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335257816,
+      "lat": 9.9872487,
+      "lon": 76.312411,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Cochin Clinical Homeo Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335268606,
+      "lat": 9.9883939,
+      "lon": 76.3091576,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Jeevaniyam"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335270890,
+      "lat": 10.0015916,
+      "lon": 76.3138432,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Al Mekha Skin Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335271913,
+      "lat": 10.0019484,
+      "lon": 76.3065377,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "C.K.K.M Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335277626,
+      "lat": 9.9992133,
+      "lon": 76.313691,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Sri Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335280125,
+      "lat": 9.9978642,
+      "lon": 76.3165134,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Eon Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335285346,
+      "lat": 10.0047683,
+      "lon": 76.3049736,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Akshaya Community Pharmacy And Healthcare"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335286013,
+      "lat": 10.0168366,
+      "lon": 76.3015133,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Gayathri Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335288088,
+      "lat": 10.0159711,
+      "lon": 76.3020428,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Shanti Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7335291763,
+      "lat": 10.0217489,
+      "lon": 76.3072393,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "We Cure Medicine"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7464774002,
+      "lat": 10.0162035,
+      "lon": 76.2848802,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Eye Specialist Dr. Shivaji Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7467907621,
+      "lat": 9.9721647,
+      "lon": 76.3022313,
+      "tags": {
+        "amenity": "dentist",
+        "check_date": "2026-09-26",
+        "description": "Dental Clinic",
+        "healthcare": "dentist",
+        "name": "Doctor Issac's Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7469575408,
+      "lat": 9.9616543,
+      "lon": 76.3015448,
+      "tags": {
+        "healthcare": "alternative",
+        "name": "Vaiga Ayurveda"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7469575513,
+      "lat": 9.9575777,
+      "lon": 76.3020122,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Thalliyakuzhi Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7469575709,
+      "lat": 9.9555651,
+      "lon": 76.2984257,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "hypnosis",
+        "name": "Art of Living"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7469576045,
+      "lat": 9.9450738,
+      "lon": 76.2935799,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Surya Medicals",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7469576081,
+      "lat": 9.9436377,
+      "lon": 76.2945296,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "MM Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7470419787,
+      "lat": 9.9429943,
+      "lon": 76.2946715,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Ben Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7470419925,
+      "lat": 9.9648922,
+      "lon": 76.2991817,
+      "tags": {
+        "healthcare": "speech_therapist",
+        "name": "Ephphatha"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7471881098,
+      "lat": 9.9669403,
+      "lon": 76.3045248,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "KJM Children's Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7471881111,
+      "lat": 9.96675,
+      "lon": 76.3039899,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "kjm children clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7471882163,
+      "lat": 9.9571881,
+      "lon": 76.2959175,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "V Care Medicals",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7473029219,
+      "lat": 10.0352082,
+      "lon": 76.3021539,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Corporation Homoeo Dispensary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7473229300,
+      "lat": 10.0388108,
+      "lon": 76.2998002,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Life Star Pharma"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7473714289,
+      "lat": 9.9014725,
+      "lon": 76.2936578,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "Homoeo",
+        "name": "Homoeo Clinic",
+        "operator": "Private",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7475235193,
+      "lat": 9.9780728,
+      "lon": 76.295989,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Care Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7475235194,
+      "lat": 9.9786285,
+      "lon": 76.2967773,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "king lab"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7475994987,
+      "lat": 10.0153665,
+      "lon": 76.3018552,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Vadavuparambil Medicals",
+        "opening_hours": "Mo-Su 11:00-23:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7490157412,
+      "lat": 10.0192312,
+      "lon": 76.3038944,
+      "tags": {
+        "addr:city": "Edappally",
+        "addr:postcode": "682024",
+        "addr:street": "NH-544",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr. Harish",
+        "opening_hours": "Mo-Sa 07:30-19:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7500481935,
+      "lat": 9.9453893,
+      "lon": 76.2554976,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Drniyaz Nazeer Dentofacial Orthopedics Dental Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7500481952,
+      "lat": 9.945496,
+      "lon": 76.2560028,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Medivison"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7500481954,
+      "lat": 9.9447406,
+      "lon": 76.2561923,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7500481957,
+      "lat": 9.9447406,
+      "lon": 76.2572569,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7500481964,
+      "lat": 9.9450694,
+      "lon": 76.2591695,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7500481977,
+      "lat": 9.9491532,
+      "lon": 76.2574773,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7500545492,
+      "lat": 9.9356997,
+      "lon": 76.2607303,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7503498039,
+      "lat": 10.0512687,
+      "lon": 76.2962954,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "cimar mom's hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7503498257,
+      "lat": 10.0517171,
+      "lon": 76.2968834,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "cimar infertility hospital cheranalloor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7514062503,
+      "lat": 10.015678,
+      "lon": 76.3025337,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Sahakarana Medical Store Edappally"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7522291475,
+      "lat": 10.0427079,
+      "lon": 76.2995582,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Paravur Drug Lines"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7528072673,
+      "lat": 10.0269055,
+      "lon": 76.3066287,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "raha ayurveda"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7635350786,
+      "lat": 9.9787154,
+      "lon": 76.2776342,
+      "tags": {
+        "healthcare": "alternative",
+        "name": "kottakkal arya vaidhya shaala",
+        "survey:date": "2020-06-19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235628,
+      "lat": 9.9674326,
+      "lon": 76.3012127,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Kadavanthra, Kochi",
+        "addr:postcode": "682020",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Lotus Eye Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235630,
+      "lat": 9.985363,
+      "lon": 76.280843,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Kacheripady, Kochi",
+        "addr:postcode": "682018",
+        "addr:state": "Kerala",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dental Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235631,
+      "lat": 10.0010909,
+      "lon": 76.303025,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Janatha, Palarivattom, Kochi",
+        "addr:postcode": "682017",
+        "addr:state": "Kerala",
+        "health_facility:type": "dispensary",
+        "healthcare": "centre",
+        "name": "ESI Dispensary",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235632,
+      "lat": 9.9646667,
+      "lon": 76.2898325,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Sahodaran Ayyappan Road, Valanjamblam, Perumanoor",
+        "addr:postcode": "682036",
+        "addr:state": "Kerala",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Scientific Dental Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235636,
+      "lat": 9.986819,
+      "lon": 76.285434,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "North Kaloor, Kacheripady, Ernakulam",
+        "addr:postcode": "682018",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Vathakat Orthopaedic Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235637,
+      "lat": 9.993222,
+      "lon": 76.285013,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Ernakulam, Ayyappankavu",
+        "addr:postcode": "682018",
+        "addr:state": "Kerala",
+        "health_facility:type": "dispensary",
+        "healthcare": "centre",
+        "name": "ESI Dispensary",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235640,
+      "lat": 9.965001,
+      "lon": 76.241904,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Fort Kochi",
+        "addr:postcode": "682001",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Dr. Elzas Ayurveda Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235641,
+      "lat": 9.96019,
+      "lon": 76.289054,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Telstar, Ravipuram, Perumanoor, Kochi",
+        "addr:postcode": "682016",
+        "addr:state": "Kerala",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Speciality Dental Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235643,
+      "lat": 9.9895399,
+      "lon": 76.2798959,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "K K Padmanabhan Road, Kacheripady",
+        "addr:postcode": "682018",
+        "addr:state": "Kerala",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "S M Dental Solutions",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235653,
+      "lat": 10.0196125,
+      "lon": 76.3046442,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Manimala Road, Edappally",
+        "addr:postcode": "682024",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "name": "Evershine Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235655,
+      "lat": 9.9409952,
+      "lon": 76.2554458,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Karuvelipady, Thoppumpady",
+        "addr:postcode": "682005",
+        "addr:state": "Kerala",
+        "amenity": "clinic",
+        "name": "Susan Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235658,
+      "lat": 9.9824178,
+      "lon": 76.3241707,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Chalikkavattom, Vennala, Kochi",
+        "addr:postcode": "682028",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "description": "Public Health Centre",
+        "healthcare": "hospital",
+        "name": "Urban Primary Health Centre, Chalikkavattom",
+        "operator": "National Urban Health Mission",
+        "operator:type": "government",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235660,
+      "lat": 9.978757,
+      "lon": 76.286691,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Rajaji Road, Shenoys",
+        "addr:postcode": "682035",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Dr. Hassan Ayurveda Brain and Spine Super Speciality Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235662,
+      "lat": 10.0146072,
+      "lon": 76.2933848,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Keerthi Nagar, Elamakkara",
+        "addr:postcode": "682026",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "name": "Alife Ayurvedam",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235663,
+      "lat": 10.0320122,
+      "lon": 76.304213,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Nethaji Nagar, Edappally",
+        "addr:postcode": "682024",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "name": "Futureace Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235664,
+      "lat": 9.9520045,
+      "lon": 76.2427929,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Veli Road, Jubilee Nagar, Veli",
+        "addr:postcode": "682001",
+        "addr:state": "Kerala",
+        "healthcare": "alternative",
+        "name": "Government Ayurveda Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235667,
+      "lat": 9.9885642,
+      "lon": 76.2950623,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Kaloor, Ernakulam",
+        "addr:postcode": "682017",
+        "addr:state": "Kerala",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Sreedhareeyam Ayurvedic Eye Clinic & Panchakarma Centre",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235672,
+      "lat": 9.9932055,
+      "lon": 76.3146743,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Chakkalakkal Junction, Kochi",
+        "addr:postcode": "682025",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "name": "Ahalia Foundation Eye Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235673,
+      "lat": 9.9368426,
+      "lon": 76.2485958,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Moolamkuzhi, Mundamveli",
+        "addr:postcode": "682507",
+        "addr:state": "Kerala",
+        "amenity": "dentist",
+        "name": "Shalom Dental Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235674,
+      "lat": 9.9689594,
+      "lon": 76.2932547,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Ernakulam South, Kochi",
+        "addr:postcode": "682016",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Focus Eye Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235679,
+      "lat": 9.9730963,
+      "lon": 76.2860427,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Iyyattil Junction, Karikkamuri, Ernakulam, Kochi",
+        "addr:postcode": "682018",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Santhigiri Ayurveda & Siddha Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235680,
+      "lat": 9.9802901,
+      "lon": 76.3201512,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Chalikkavattom, Vennala, Ernakulam",
+        "addr:postcode": "682028",
+        "addr:state": "Kerala",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "Primary Health Centre",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235683,
+      "lat": 9.988625,
+      "lon": 76.2815897,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Kacheripadi",
+        "addr:postcode": "682018",
+        "addr:state": "Kerala",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Recoup Physiotherapy Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235685,
+      "lat": 9.9413298,
+      "lon": 76.2557025,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Sambrikkal Road, Panayappilly, Thoppumpady",
+        "addr:postcode": "682005",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235688,
+      "lat": 9.9172926,
+      "lon": 76.2792219,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Janatha Nagar, Illath Nagar, Palluruthy, Kochi",
+        "addr:postcode": "682006",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "name": "Palluruthy Government Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235691,
+      "lat": 9.9658517,
+      "lon": 76.2878457,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "A M Thomas Road, Pallimukku",
+        "addr:postcode": "682016",
+        "addr:state": "Kerala",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Kerala Ayurvedic Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235692,
+      "lat": 9.9651653,
+      "lon": 76.3156016,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Vyttila",
+        "addr:postcode": "682019",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Medall Healthcare",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7726235693,
+      "lat": 10.0090884,
+      "lon": 76.3034525,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "Mamangalam, Palarivattom, Kochi",
+        "addr:postcode": "682025",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "name": "Arc Fertility Hospitals",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7736963130,
+      "lat": 10.0189016,
+      "lon": 76.2894405,
+      "tags": {
+        "addr:floor": "1",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Park Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7736963345,
+      "lat": 10.0190981,
+      "lon": 76.2907494,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Punnakal Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7743097506,
+      "lat": 10.0181369,
+      "lon": 76.2842889,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Optima Homeocare"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7749964406,
+      "lat": 10.0345153,
+      "lon": 76.301963,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Prasanth Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7920095114,
+      "lat": 9.9729704,
+      "lon": 76.280735,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Karunya Community pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8010120361,
+      "lat": 9.9686532,
+      "lon": 76.298231,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Prasanth Medicals",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8094646346,
+      "lat": 9.9062493,
+      "lon": 76.2950036,
+      "tags": {
+        "addr:city": "Edakoch, Ernakulam",
+        "addr:housenumber": "P.O.EDAKOCHI",
+        "addr:postcode": "682010",
+        "addr:street": "Old NH 47",
+        "amenity": "hospital",
+        "email": "edakochighd@gmail.com",
+        "healthcare": "hospital",
+        "name": "Government Homoeo Model Dispensary Edakochi"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8323411233,
+      "lat": 9.927906,
+      "lon": 76.2541889,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Hi-Tech"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8342590067,
+      "lat": 9.9639646,
+      "lon": 76.2456621,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Aju Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8342590068,
+      "lat": 9.9634654,
+      "lon": 76.2456297,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "ophthalmology",
+        "name": "Meera Eye Clinic",
+        "opening_hours": "Mo-Sa 18:30-20:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8356502481,
+      "lat": 9.9542828,
+      "lon": 76.3289044,
+      "tags": {
+        "addr:city": "Ernakulam",
+        "addr:housenumber": "chambakkara primary health centre",
+        "addr:postcode": "682308",
+        "addr:street": "chambakkara",
+        "amenity": "hospital",
+        "check_date": "2024-08-07",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general",
+        "name": "chambakkara primary health centre",
+        "source": "local knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8431652511,
+      "lat": 9.9639169,
+      "lon": 76.2455435,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Daniel's Cosmetic Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8431652514,
+      "lat": 9.9638915,
+      "lon": 76.2455542,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "life care"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8431672023,
+      "lat": 9.9633837,
+      "lon": 76.2455255,
+      "tags": {
+        "healthcare": "optometrist",
+        "name": "Eye and Lens"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8445742622,
+      "lat": 9.9639844,
+      "lon": 76.2461669,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Facets Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8445742623,
+      "lat": 9.96408,
+      "lon": 76.2455366,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Daniel's Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8454212463,
+      "lat": 9.9639438,
+      "lon": 76.2463522,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Skin and Hair Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8454212464,
+      "lat": 9.9639026,
+      "lon": 76.2465349,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Lissy's Clinical Labortary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8481753201,
+      "lat": 9.9471843,
+      "lon": 76.2561621,
+      "tags": {
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "orthopaedics;paediatrics",
+        "level": "0"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8688342736,
+      "lat": 9.9952236,
+      "lon": 76.3085194,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8721475829,
+      "lat": 9.9738196,
+      "lon": 76.2436858,
+      "tags": {
+        "addr:city": "ERNAKULAM",
+        "addr:postcode": "682510",
+        "addr:street": "Fort Vypeen-Fort kochi RoRo Service",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Kripa Ayurveda Marma Hospital",
+        "name:en": "Kripa Ayurveda Marma Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8844829313,
+      "lat": 10.0339882,
+      "lon": 76.2951756,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8897145783,
+      "lat": 10.0061874,
+      "lon": 76.2849195,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Government Dispensary High Court Ernakulam",
+        "ref": "1475",
+        "type": "8"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8938340549,
+      "lat": 9.9642981,
+      "lon": 76.288373,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "East Block, Medical Trust Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8950254178,
+      "lat": 9.9933803,
+      "lon": 76.3144506,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ahalia Eye Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8951925367,
+      "lat": 9.9635971,
+      "lon": 76.2882896,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Central Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8975993987,
+      "lat": 9.9704283,
+      "lon": 76.3005477,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "SLG Medical Care"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9001039925,
+      "lat": 9.9364863,
+      "lon": 76.2555454,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Jacobs Hospital",
+        "operator": "Department ofHealth and Family Welfare",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9081387967,
+      "lat": 9.9597832,
+      "lon": 76.2598371,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Mattancherry Government Hospital",
+        "name:ml": "മട്ടാഞ്ചേരി ഗവൺമെൻ്റ് ഹോസ്പിറ്റൽ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9093110457,
+      "lat": 10.0336894,
+      "lon": 76.2950547,
+      "tags": {
+        "amenity": "pharmacy",
+        "brand": "Pradhan Mantri Bharatiya Janaushadhi Pariyojana Kendra",
+        "brand:wikidata": "Q39058281",
+        "brand:wikipedia": "en:Pradhan Mantri Bharatiya Janaushadhi Pariyojana",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Jan Aushadhi",
+        "official_name": "Pradhan Mantri Bharatiya Janaushadhi Pariyojana Kendra"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9137303117,
+      "lat": 10.032003,
+      "lon": 76.304298,
+      "tags": {
+        "healthcare": "hospital",
+        "name": "Futureace",
+        "survey:date": "2021-10-01"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9137581717,
+      "lat": 10.0186696,
+      "lon": 76.3066363,
+      "tags": {
+        "healthcare": "hospice",
+        "name": "Vaiga ayirvedic clinic",
+        "survey:date": "2021-10-01"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9157403589,
+      "lat": 9.9559522,
+      "lon": 76.2928146,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dr Basil's Dental Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9168695518,
+      "lat": 9.9365511,
+      "lon": 76.2555654,
+      "tags": {
+        "healthcare": "hospital",
+        "name": "jacobs multispeciality hospital, laparoscopy centre kochi",
+        "phone": "+91-98951 88222",
+        "survey:date": "2021-10-13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9168741417,
+      "lat": 9.9365793,
+      "lon": 76.2555532,
+      "tags": {
+        "healthcare": "hospital",
+        "name": "Jacobs Multispeciality Hospital, Laparoscopy Centre Kochi",
+        "survey:date": "2021-10-13"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9178236801,
+      "lat": 9.9338058,
+      "lon": 76.2588377,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Amy clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9182402217,
+      "lat": 10.0064478,
+      "lon": 76.2775489,
+      "tags": {
+        "healthcare": "hospital",
+        "name": "Lourde hospital",
+        "survey:date": "2021-10-19"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9259561133,
+      "lat": 9.9835441,
+      "lon": 76.3139575,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Urban Primary Health Centre, Kuthapady",
+        "operator": "National Urban Health Mission",
+        "operator:type": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9259566864,
+      "lat": 9.979997,
+      "lon": 76.320338,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Urban Primary Health Centre, Ponnurunni",
+        "operator": "National Urban Health Mission",
+        "operator:type": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9259597848,
+      "lat": 9.9935425,
+      "lon": 76.2883583,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Urban Primary Health Centre, Kaloor",
+        "operator": "National Urban Health Mission",
+        "operator:type": "government",
+        "operator:wikidata": "Q13112734"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9259620499,
+      "lat": 9.989758,
+      "lon": 76.3065874,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Urban primary Health Centre, Thammanam",
+        "operator": "National Urban Health Mission",
+        "operator:type": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9259649772,
+      "lat": 9.9509907,
+      "lon": 76.2494468,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Urban Primary Health Cenre, Pandikudy",
+        "operator": "National Urban Health Centre",
+        "operator:type": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9259654101,
+      "lat": 9.954131,
+      "lon": 76.3287701,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Urban Primary Health Centre, Chambakkara",
+        "operator": "National Urban Health Centre",
+        "operator:type": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9259711761,
+      "lat": 9.9360022,
+      "lon": 76.2549759,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Urban Primary Health Centre, Moolamkuzhi",
+        "operator": "National Urban Health Mission",
+        "operator:type": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9259884962,
+      "lat": 9.9538492,
+      "lon": 76.2547957,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Urban Primary Health Centre, Mangattumukku",
+        "operator": "National Urban Primary Health Mission",
+        "operator:type": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9482751008,
+      "lat": 10.009032,
+      "lon": 76.2874926,
+      "tags": {
+        "healthcare": "alternative",
+        "name": "ARYA VAIDYA SHALA"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9482754598,
+      "lat": 10.0111007,
+      "lon": 76.2872002,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "NEDUMPARAMBIL CLINIC"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9599099819,
+      "lat": 9.9659454,
+      "lon": 76.2864045,
+      "tags": {
+        "addr:street": "M G road",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Spectrum Pharma"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9992625518,
+      "lat": 10.0026849,
+      "lon": 76.3068168,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Alappat Drug Store"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10269274027,
+      "lat": 9.9538342,
+      "lon": 76.244821,
+      "tags": {
+        "healthcare": "alternative",
+        "name": "Govenment Homeo Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10734223231,
+      "lat": 9.9242945,
+      "lon": 76.2677504,
+      "tags": {
+        "healthcare": "alternative",
+        "name": "Govt. Ayurveda Dispensary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10734223232,
+      "lat": 9.9294302,
+      "lon": 76.2702904,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "AMJ Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10753125191,
+      "lat": 9.9164928,
+      "lon": 76.252215,
+      "tags": {
+        "healthcare": "rehabilitation",
+        "name": "Rhima Deaddiction and Rehabilitation Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10758187579,
+      "lat": 9.9431005,
+      "lon": 76.246642,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "HOMEO CLINIC"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10760691831,
+      "lat": 9.9896091,
+      "lon": 76.3067297,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Primary Health Centre, Thammanam"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10760973226,
+      "lat": 9.9807774,
+      "lon": 76.3201955,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Cochin Corporation Homeo Dispensery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11054945398,
+      "lat": 9.9477385,
+      "lon": 76.2926485,
+      "tags": {
+        "amenity": "dentist",
+        "check_date": "2026-09-15",
+        "healthcare": "dentist",
+        "level": "1",
+        "name": "Mathews Dental Clinic",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11054945403,
+      "lat": 9.9477738,
+      "lon": 76.2923979,
+      "tags": {
+        "check_date": "2026-10-08",
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "level": "0",
+        "name": "Kottakkal Arya Vaidya Sala",
+        "name:ml": "കോട്ടക്കൽ ആര്യ വൈദ്യ ശാല",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11055103593,
+      "lat": 9.9466128,
+      "lon": 76.2929099,
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:state": "KL",
+        "addr:suburb": "Perumanoor",
+        "check_date": "2025-01-01",
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "level": "0",
+        "name": "Krishna Ayurveda Pharmacy",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11055103595,
+      "lat": 9.9471072,
+      "lon": 76.2927696,
+      "tags": {
+        "amenity": "dentist",
+        "check_date": "2026-10-29",
+        "healthcare": "dentist",
+        "level": "1",
+        "name": "Divine Dental Clinic",
+        "operator": "Dr Saju Raju",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11055103604,
+      "lat": 9.946787,
+      "lon": 76.2929094,
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:housename": "Aysha Manzil",
+        "addr:street": "Pandit Karuppan Road",
+        "addr:suburb": "Perumanoor",
+        "amenity": "pharmacy",
+        "check_date": "2025-01-01",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "level": "0",
+        "name": "Aster Pharmacy",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11055130180,
+      "lat": 9.9456623,
+      "lon": 76.2933636,
+      "tags": {
+        "healthcare": "laboratory",
+        "healthcare:speciality": "clinical_pathology",
+        "name": "DDRC Agilus",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11061477657,
+      "lat": 9.943639,
+      "lon": 76.2943453,
+      "tags": {
+        "check_date": "2025-09-06",
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "name": "Ayursowkhya Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11061495432,
+      "lat": 9.9429026,
+      "lon": 76.2948952,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Medivision"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11062885058,
+      "lat": 9.9490202,
+      "lon": 76.2922906,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2025-03-22",
+        "check_date:dispensing": "2025-03-22",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "level": "0",
+        "name": "Sevana Medicals",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11063046098,
+      "lat": 9.9487943,
+      "lon": 76.2911323,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2026-10-27",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "level": "0",
+        "name": "Shipyard Pharmacy",
+        "operator": "CSECC Society ",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11063371668,
+      "lat": 9.9496484,
+      "lon": 76.2920818,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "level": "0",
+        "name": "Sandip Drug House"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11071162522,
+      "lat": 9.9499713,
+      "lon": 76.2923994,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Caps 'n' Crowns Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11071162553,
+      "lat": 9.9550759,
+      "lon": 76.2926106,
+      "tags": {
+        "amenity": "dentist",
+        "check_date": "2025-09-02",
+        "healthcare": "dentist",
+        "level": "1",
+        "name": "International Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11072515931,
+      "lat": 9.9433546,
+      "lon": 76.2954397,
+      "tags": {
+        "healthcare": "laboratory",
+        "healthcare:speciality": "clinical_pathology",
+        "name": "Aster Labs"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11120408522,
+      "lat": 9.9557322,
+      "lon": 76.2952809,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Bharat Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11126280609,
+      "lat": 9.9591142,
+      "lon": 76.3019181,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Dr Sujata Murali"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11126280628,
+      "lat": 9.9625173,
+      "lon": 76.3006593,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Kolath Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11126280632,
+      "lat": 9.9600651,
+      "lon": 76.301584,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Star Dental"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11126280636,
+      "lat": 9.9589868,
+      "lon": 76.3017099,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Powath Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11127301099,
+      "lat": 9.9545669,
+      "lon": 76.3025012,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr Mathew Dominic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11127312209,
+      "lat": 9.9544936,
+      "lon": 76.3022265,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Starcare Polyclinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11127312213,
+      "lat": 9.9580375,
+      "lon": 76.3021655,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "psychiatry",
+        "name": "Unarva"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11127312237,
+      "lat": 9.957729,
+      "lon": 76.302192,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dr Bobby's"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11127312240,
+      "lat": 9.9543174,
+      "lon": 76.3025058,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Hi Tech Diagnostics"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11127312241,
+      "lat": 9.9544494,
+      "lon": 76.3024928,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Saras Medical Stores"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11127312242,
+      "lat": 9.9548242,
+      "lon": 76.3024257,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "name": "Jananya Ayurveda"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11129292391,
+      "lat": 9.9536982,
+      "lon": 76.3023323,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Aster Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11129292394,
+      "lat": 9.9527512,
+      "lon": 76.3027516,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "DDRC SRL"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11129316822,
+      "lat": 9.9536997,
+      "lon": 76.3022828,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Smile Zone"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11132025722,
+      "lat": 9.9640532,
+      "lon": 76.3005837,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dr Dinu's Dental Care"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11132025774,
+      "lat": 9.9640505,
+      "lon": 76.3005578,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Med 25"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11132624171,
+      "lat": 9.9684935,
+      "lon": 76.2853509,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "The Homeo Home"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11134265961,
+      "lat": 9.9681596,
+      "lon": 76.284957,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Aster Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11142730935,
+      "lat": 9.9490542,
+      "lon": 76.2919111,
+      "tags": {
+        "check_date": "2024-12-11",
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "level": "0",
+        "name": "Arya Vaidya Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11143326458,
+      "lat": 9.9469179,
+      "lon": 76.2927551,
+      "tags": {
+        "check_date": "2025-01-01",
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "level": "1",
+        "name": "Challenge",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11166386162,
+      "lat": 9.967422,
+      "lon": 76.3051757,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Niyo Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11166386198,
+      "lat": 9.9660294,
+      "lon": 76.3059002,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "psychiatry",
+        "name": "Dr Mariam Cherry"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11216170993,
+      "lat": 9.9651437,
+      "lon": 76.2973151,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr Elsie Oommen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11216188189,
+      "lat": 9.9648929,
+      "lon": 76.295843,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Mirari"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11220240547,
+      "lat": 9.9643846,
+      "lon": 76.2925786,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr Deenu Jacob"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11222222796,
+      "lat": 9.962967,
+      "lon": 76.3017359,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr Radha Unnikrishnan"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11222225253,
+      "lat": 9.9642309,
+      "lon": 76.3059033,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Homoeo Care"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11222243653,
+      "lat": 9.9634283,
+      "lon": 76.3032923,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Medha Dental Care"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11222251585,
+      "lat": 9.9643146,
+      "lon": 76.3060209,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Facets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11228079131,
+      "lat": 9.96759,
+      "lon": 76.2984341,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2026-11-20",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Usha Medicals",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11229663548,
+      "lat": 9.9556562,
+      "lon": 76.2928418,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Dr KK Kamalam"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11229679421,
+      "lat": 9.9558033,
+      "lon": 76.2925867,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Atlantis Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11234068290,
+      "lat": 9.9691657,
+      "lon": 76.2894195,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Paulson Dental Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11237070898,
+      "lat": 9.9569298,
+      "lon": 76.2959645,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "dermatology",
+        "name": "SkinLab"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11239842205,
+      "lat": 9.9410006,
+      "lon": 76.2956753,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "PH Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11239843634,
+      "lat": 9.9416345,
+      "lon": 76.2952519,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Aster Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11239887836,
+      "lat": 9.9407379,
+      "lon": 76.295581,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "St Sebastian"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11240634183,
+      "lat": 9.9582882,
+      "lon": 76.295017,
+      "tags": {
+        "amenity": "clinic",
+        "check_date": "2026-10-10",
+        "healthcare": "clinic",
+        "name": "Dr Mathew Abraham"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11241021656,
+      "lat": 9.9592056,
+      "lon": 76.2953632,
+      "tags": {
+        "healthcare": "laboratory",
+        "healthcare:speciality": "clinical_pathology",
+        "name": "Amma Scans"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11241021663,
+      "lat": 9.9608627,
+      "lon": 76.2952932,
+      "tags": {
+        "amenity": "clinic",
+        "check_date": "2024-10-03",
+        "healthcare": "clinic",
+        "healthcare:speciality": "psychiatry",
+        "name": "Mysterious Minds",
+        "name:ml": "മിസ്റ്റിറിയസ് മൈൻഡ്സ്"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11242014797,
+      "lat": 9.9638155,
+      "lon": 76.295333,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Kalarickal Dental Care"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11242022836,
+      "lat": 9.96418,
+      "lon": 76.2953658,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Elite Dental Studio"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11242032272,
+      "lat": 9.964205,
+      "lon": 76.2953158,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "fertility",
+        "name": "Lifeline"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11242128547,
+      "lat": 9.9628332,
+      "lon": 76.2950747,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Facets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11242128557,
+      "lat": 9.9627127,
+      "lon": 76.2955659,
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:postcode": "682036",
+        "addr:state": "KL",
+        "addr:suburb": "Panampilly Nagar",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Berinnov"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11242128559,
+      "lat": 9.9632942,
+      "lon": 76.2950103,
+      "tags": {
+        "amenity": "clinic",
+        "check_date": "2026-10-24",
+        "healthcare": "clinic",
+        "healthcare:speciality": "fertility;gynaecology",
+        "name": "Dr Vijaya's"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11242128563,
+      "lat": 9.9627999,
+      "lon": 76.295539,
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:postcode": "682036",
+        "addr:state": "KL",
+        "addr:suburb": "Panampilly Nagar",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Avenue Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11242128569,
+      "lat": 9.9627457,
+      "lon": 76.2955523,
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:postcode": "682036",
+        "addr:state": "KL",
+        "addr:suburb": "Panampilly Nagar",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Doctors"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11242128573,
+      "lat": 9.962644,
+      "lon": 76.2955699,
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:postcode": "682036",
+        "addr:state": "KL",
+        "addr:suburb": "Panampilly Nagar",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "cardiology",
+        "name": "Dr George Thomas",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11244131601,
+      "lat": 9.9680582,
+      "lon": 76.300134,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dr Sachin's"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11248234578,
+      "lat": 9.9720093,
+      "lon": 76.3106496,
+      "tags": {
+        "healthcare": "alternative",
+        "name": "Sitaram"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11252237397,
+      "lat": 9.9671616,
+      "lon": 76.2884723,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Vivitra"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11253432487,
+      "lat": 9.9460734,
+      "lon": 76.2944881,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Sharon Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11253432521,
+      "lat": 9.9431312,
+      "lon": 76.2944849,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "name": "Vaidyarathnam"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11257267130,
+      "lat": 9.9456016,
+      "lon": 76.2956072,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Cosmo Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11257299543,
+      "lat": 9.9462196,
+      "lon": 76.2955783,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr Gigy Varghese"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11257430540,
+      "lat": 9.9457296,
+      "lon": 76.2940612,
+      "tags": {
+        "healthcare": "alternative",
+        "name": "Vedanta"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11276902019,
+      "lat": 10.0079415,
+      "lon": 76.3035506,
+      "tags": {
+        "amenity": "hospital",
+        "name": "Renai Medicity",
+        "website": "https://www.renaimedicity.org/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11289565575,
+      "lat": 9.9615032,
+      "lon": 76.2924756,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Homoeo Dispensary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11289667683,
+      "lat": 9.9663598,
+      "lon": 76.2987271,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Medilab"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11292791695,
+      "lat": 9.9666645,
+      "lon": 76.2991351,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Joy's Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11292791704,
+      "lat": 9.9666062,
+      "lon": 76.299119,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Royal Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11292791707,
+      "lat": 9.9663072,
+      "lon": 76.2994059,
+      "tags": {
+        "healthcare": "alternative",
+        "name": "Vaidyaratnam Oushadashala"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11297517909,
+      "lat": 9.9520953,
+      "lon": 76.3024713,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Elenjikal Dental Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11298017951,
+      "lat": 9.9485531,
+      "lon": 76.3028493,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Hope Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11298017952,
+      "lat": 9.9484112,
+      "lon": 76.3006594,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "name": "Raha Ayurveda Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11298033663,
+      "lat": 9.9483446,
+      "lon": 76.3006777,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "name": "Centre for Advanced Ayurveda and Research"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11305085429,
+      "lat": 9.9584384,
+      "lon": 76.2891523,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Medivision"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11328937663,
+      "lat": 9.9686524,
+      "lon": 76.3113022,
+      "tags": {
+        "contact:mobile": "+91 94959 68787",
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Life Homeo",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11331180331,
+      "lat": 9.9618287,
+      "lon": 76.2963613,
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:postcode": "682036",
+        "addr:state": "KL",
+        "addr:suburb": "Panampilly Nagar",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr Abraham K Paul"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11331728273,
+      "lat": 9.9722394,
+      "lon": 76.2829559,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Medicops"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11342067447,
+      "lat": 9.945016,
+      "lon": 76.293597,
+      "tags": {
+        "brand": "Dr Lal Path Labs",
+        "brand:wikidata": "Q23198401",
+        "healthcare": "laboratory",
+        "name": "Dr Lal Path Labs",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11351431080,
+      "lat": 9.976156,
+      "lon": 76.2973929,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dr Bijoy's"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11351431085,
+      "lat": 9.9778494,
+      "lon": 76.2966153,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dr Navanith"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11384148384,
+      "lat": 9.9685486,
+      "lon": 76.3049163,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Shravan ENT"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11408070033,
+      "lat": 9.9679525,
+      "lon": 76.283961,
+      "tags": {
+        "healthcare": "alternative",
+        "name": "Ayushyam"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11408084296,
+      "lat": 9.9635039,
+      "lon": 76.2877341,
+      "tags": {
+        "amenity": "pharmacy",
+        "brand": "Supplyco Medical Store",
+        "brand:wikidata": "Q99614176",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Supplyco Medical Store"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11415390257,
+      "lat": 9.9832645,
+      "lon": 76.2752354,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Dr Sait's"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11514012736,
+      "lat": 9.9629437,
+      "lon": 76.2433837,
+      "tags": {
+        "check_date": "2026-02-12",
+        "check_date:opening_hours": "2026-02-12",
+        "healthcare": "pharmacy",
+        "name": "QLife",
+        "opening_hours:signed": "no",
+        "payment:american_express": "yes",
+        "payment:cash": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "payment:visa_debit": "yes",
+        "shop": "chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11521425248,
+      "lat": 9.9458515,
+      "lon": 76.2936747,
+      "tags": {
+        "amenity": "pharmacy",
+        "brand": "Pradhan Mantri Bharatiya Janaushadhi Pariyojana Kendra",
+        "brand:wikidata": "Q39058281",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Jan Aushadhi",
+        "official_name": "Pradhan Mantri Bharatiya Janaushadhi Pariyojana Kendra",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11806528489,
+      "lat": 9.9515488,
+      "lon": 76.296796,
+      "tags": {
+        "amenity": "dentist",
+        "check_date": "2026-10-08",
+        "healthcare": "dentist",
+        "name": "Koithara Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11941605193,
+      "lat": 9.9708336,
+      "lon": 76.2990156,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "name": "NKP Vaidyar's Liver Speciality Ayurvedic Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12012860192,
+      "lat": 9.9937451,
+      "lon": 76.2809791,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2024-06-26",
+        "healthcare": "pharmacy",
+        "name": "Appollo Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12012860194,
+      "lat": 9.9937799,
+      "lon": 76.281254,
+      "tags": {
+        "amenity": "doctors",
+        "check_date": "2024-06-26",
+        "healthcare": "doctor",
+        "name": "Dr.Joggy's Eye Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12012860199,
+      "lat": 9.9933424,
+      "lon": 76.2812296,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2024-06-26",
+        "healthcare": "pharmacy",
+        "name": "Aster Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12012891285,
+      "lat": 9.9913651,
+      "lon": 76.2849698,
+      "tags": {
+        "amenity": "pharmacy",
+        "brand": "Apollo Pharmacy",
+        "brand:wikidata": "Q62562612",
+        "check_date": "2024-06-26",
+        "healthcare": "pharmacy",
+        "name": "Apollo Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12016472984,
+      "lat": 9.9635637,
+      "lon": 76.297574,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Insight Derma Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12016474446,
+      "lat": 9.9632528,
+      "lon": 76.2973108,
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:postcode": "682036",
+        "addr:state": "KL",
+        "addr:suburb": "Panampilly Nagar",
+        "healthcare": "alternative",
+        "name": "Pathanjali"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12016485600,
+      "lat": 9.9634327,
+      "lon": 76.297011,
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:postcode": "682036",
+        "addr:state": "KL",
+        "addr:suburb": "Panampilly Nagar",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "The Dental Boutique"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12023068530,
+      "lat": 9.9636942,
+      "lon": 76.2976594,
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:postcode": "682036",
+        "addr:state": "KL",
+        "addr:street": "Elders Forum Road",
+        "addr:suburb": "Panampilly Nagar",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dr Thampy's"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12026473266,
+      "lat": 9.966447,
+      "lon": 76.2972915,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Adonai"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12026483085,
+      "lat": 9.9655764,
+      "lon": 76.2929456,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "name": "Vijaya Ayurvedic Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12029506892,
+      "lat": 9.9559453,
+      "lon": 76.3006441,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr Prasanna Jose"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12033327819,
+      "lat": 9.9740892,
+      "lon": 76.2830913,
+      "tags": {
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "dermatology",
+        "name": "Dr Ullal's"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12033355004,
+      "lat": 9.9746376,
+      "lon": 76.2829479,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Micro Health Laboratories"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12049528685,
+      "lat": 9.9593631,
+      "lon": 76.2999869,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dental Care Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12055237263,
+      "lat": 9.9729949,
+      "lon": 76.3068288,
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:parentstreet": "Subhash Chandra Bose Road",
+        "addr:place": "Ponnurunni",
+        "addr:postcode": "682019",
+        "addr:suburb": "Vyttila",
+        "amenity": "dentist",
+        "contact:phone": "+91 99954 63527",
+        "healthcare": "dentist",
+        "name": "Dr Skariah's Dental Clinic & Implant Centre",
+        "opening_hours": "Mo-Su 09:30-19:00",
+        "operator": "Prof Dr KS Skariah, MDS"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12055326134,
+      "lat": 9.9729651,
+      "lon": 76.3069696,
+      "tags": {
+        "healthcare": "laboratory",
+        "healthcare:speciality": "haematology;biochemistry;hormones;microbiology;histopathology;genomics;cardiac_investigation;ecg;echo;tmt;radiography;xray;ultrasound;mammography;health_checkup;blood_check;blood_home_collection",
+        "name": "Health Partners Diagnostics"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12055621619,
+      "lat": 9.9941898,
+      "lon": 76.2908478,
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:housenumber": "44/488",
+        "addr:postcode": "682017",
+        "addr:street": "Penta Towers, Banerji Rd, Opp, Kaloor",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Sevana Medicines"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12057127586,
+      "lat": 9.9934446,
+      "lon": 76.2927461,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Sevana Medicines"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12105670352,
+      "lat": 9.9727304,
+      "lon": 76.297972,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2026-09-26",
+        "check_date:dispensing": "2026-09-26",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Mohan Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12112378264,
+      "lat": 9.952043,
+      "lon": 76.3302005,
+      "tags": {
+        "addr:city": "Ernakulam",
+        "addr:district": "Ernakulam",
+        "addr:postcode": "682038",
+        "healthcare": "laboratory",
+        "name": "DDC Laboratory Petta"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12118754894,
+      "lat": 9.967429,
+      "lon": 76.29974,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Spectrum Pharma"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12119244795,
+      "lat": 9.9676185,
+      "lon": 76.3059894,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Sanjeevini"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12121029895,
+      "lat": 9.9715752,
+      "lon": 76.2823789,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Primedical Diagnostics",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12121555877,
+      "lat": 9.9719455,
+      "lon": 76.282711,
+      "tags": {
+        "healthcare": "alternative",
+        "name": "Patanjali Mega Store"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12122265859,
+      "lat": 9.9706466,
+      "lon": 76.283111,
+      "tags": {
+        "healthcare": "blood_donation",
+        "name": "IMA Blood Centre",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12122324648,
+      "lat": 9.9709107,
+      "lon": 76.2831267,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr Thomas Mammen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12122327708,
+      "lat": 9.9708553,
+      "lon": 76.2831317,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr Stanley George"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12122567099,
+      "lat": 9.9735789,
+      "lon": 76.2831384,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dr Nirupama's Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12123784083,
+      "lat": 9.9726487,
+      "lon": 76.2825033,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "GAMCA Centre",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12123784084,
+      "lat": 9.9727114,
+      "lon": 76.2826786,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12146005599,
+      "lat": 9.963242,
+      "lon": 76.2947936,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dr James"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12147476629,
+      "lat": 9.9710461,
+      "lon": 76.2996536,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Aster Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12151273245,
+      "lat": 9.9769058,
+      "lon": 76.287288,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr Paul Jayan"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12151283839,
+      "lat": 9.9770573,
+      "lon": 76.2868898,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Geodent"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12156358384,
+      "lat": 9.9828529,
+      "lon": 76.2823196,
+      "tags": {
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "ophthalmology",
+        "name": "Dr Agarwal's Eye Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12172292574,
+      "lat": 9.9875627,
+      "lon": 76.2769455,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Hahnemann Homoeopathic Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12179942456,
+      "lat": 9.9647504,
+      "lon": 76.2882705,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Sevana Medicines"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12180041418,
+      "lat": 9.9643974,
+      "lon": 76.2885344,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Oncology, Renal & Ophthalmology Block, Medical Trust Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12181502774,
+      "lat": 9.9495047,
+      "lon": 76.2925251,
+      "tags": {
+        "check_date": "2024-12-11",
+        "healthcare": "counselling",
+        "level": "1",
+        "name": "Zoechea",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12188807558,
+      "lat": 9.9480765,
+      "lon": 76.291049,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12198548154,
+      "lat": 9.961907,
+      "lon": 76.2918125,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Reshmi A Jayan"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12198548542,
+      "lat": 9.9617126,
+      "lon": 76.2915516,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr CG Balakrishnan"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12198910359,
+      "lat": 9.9599458,
+      "lon": 76.2901013,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Vettickattil Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12207091594,
+      "lat": 9.9628418,
+      "lon": 76.2950995,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "D4K"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12208980923,
+      "lat": 9.9670848,
+      "lon": 76.286644,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Dr Batra's"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12214056401,
+      "lat": 10.0239248,
+      "lon": 76.2992417,
+      "tags": {
+        "amenity": "dentist",
+        "name": "Dr RK’s Pediatric & Family Dental Clinic",
+        "opening_hours": "Mo-Su 09:30-19:00",
+        "phone": "0484 233 2330"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12269267326,
+      "lat": 9.9550964,
+      "lon": 76.2985331,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Medicare"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12307001101,
+      "lat": 9.9675444,
+      "lon": 76.3018344,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Olivia Skin & Hair Care Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12359887217,
+      "lat": 9.9573279,
+      "lon": 76.2968639,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Therefore I'm"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12364551609,
+      "lat": 9.9693647,
+      "lon": 76.2989506,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "True Life Medical Company"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12364558039,
+      "lat": 9.9698913,
+      "lon": 76.2987956,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Medivision"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12364570175,
+      "lat": 9.9701207,
+      "lon": 76.2985582,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Global Hearing Aid Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12378157696,
+      "lat": 9.977898,
+      "lon": 76.2776665,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Mampilly Dispensary"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12385329453,
+      "lat": 9.9433258,
+      "lon": 76.294507,
+      "tags": {
+        "amenity": "pharmacy",
+        "brand": "MedPlus",
+        "brand:wikidata": "Q65684234",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "MedPlus"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12388312080,
+      "lat": 9.9449108,
+      "lon": 76.2932465,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Starcare Polyclinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12390852387,
+      "lat": 10.0183568,
+      "lon": 76.3057118,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Care Homoeo Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12390948378,
+      "lat": 9.9727248,
+      "lon": 76.3072826,
+      "tags": {
+        "addr:housename": "Sid's Arcade",
+        "addr:street": "Subhash Chandra Bose Road",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Le Regain"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12390954029,
+      "lat": 9.972444,
+      "lon": 76.3040237,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Skinessence"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12395752543,
+      "lat": 9.9774944,
+      "lon": 76.2773967,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "name": "Cochin Arya Vaidya Sala"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12404228293,
+      "lat": 9.9678606,
+      "lon": 76.2996879,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Cochin Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12404433796,
+      "lat": 9.9292264,
+      "lon": 76.3017447,
+      "tags": {
+        "amenity": "hospital",
+        "branch": "Thevara",
+        "healthcare": "hospital",
+        "name": "Urban Community Health Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12409978187,
+      "lat": 9.9646202,
+      "lon": 76.2943495,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "gastroenterology",
+        "name": "M&M Gastro Care"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12409978196,
+      "lat": 9.9648803,
+      "lon": 76.2941063,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "oncology",
+        "name": "Sri Krishna Clinic & Cancer Research"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12410010403,
+      "lat": 9.965112,
+      "lon": 76.2940389,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2024-12-11",
+        "healthcare": "pharmacy",
+        "level": "0",
+        "name": "Life Care Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12410240461,
+      "lat": 9.9619995,
+      "lon": 76.2977535,
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:postcode": "682036",
+        "addr:state": "KL",
+        "addr:suburb": "Panampilly Nagar",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr B Venugopal"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12418253836,
+      "lat": 10.0169457,
+      "lon": 76.303057,
+      "tags": {
+        "addr:city": "Edappally",
+        "addr:district": "Ernakulam",
+        "addr:postcode": "682024",
+        "addr:street": "Changampuzha Park Walkway",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "dermatology",
+        "name": "Skinsecrets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12419320679,
+      "lat": 9.9687831,
+      "lon": 76.3155252,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Trinity Dental Clinic & Lab"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12423582138,
+      "lat": 9.9764063,
+      "lon": 76.297667,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Apollo Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12434433060,
+      "lat": 9.9649019,
+      "lon": 76.2932912,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "name": "Dr Deepthi"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12444885689,
+      "lat": 9.9342849,
+      "lon": 76.2984182,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "healthcare:speciality": "implantology",
+        "name": "Dr Pradeepa"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12452722834,
+      "lat": 9.9727545,
+      "lon": 76.3062502,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Diabridge Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12455654444,
+      "lat": 9.9599771,
+      "lon": 76.2991185,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Dr Saritha Ramesh"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12455667252,
+      "lat": 9.9604605,
+      "lon": 76.2990659,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr Rupa Koshy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12481585556,
+      "lat": 9.9414255,
+      "lon": 76.2958572,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Hahnemanns' Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12505343710,
+      "lat": 9.9501772,
+      "lon": 76.2986794,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Medicare Homoeopathic Speciality Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12511861663,
+      "lat": 9.9715289,
+      "lon": 76.2842974,
+      "tags": {
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "ophthalmology",
+        "name": "Dr Krishna K"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12548985119,
+      "lat": 9.9680778,
+      "lon": 76.3012394,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Shalom Speech & Hearing Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12550935031,
+      "lat": 9.9655665,
+      "lon": 76.2420098,
+      "tags": {
+        "check_date": "2025-02-02",
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "name": "Niraamaya"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12550935032,
+      "lat": 9.9655881,
+      "lon": 76.2420179,
+      "tags": {
+        "check_date": "2025-02-02",
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "name": "Tamara"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12615287721,
+      "lat": 9.9859745,
+      "lon": 76.2813739,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Spectrum Pharma"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12615291349,
+      "lat": 9.9861021,
+      "lon": 76.2815438,
+      "tags": {
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "dermatology",
+        "name": "Cosmo Derma Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12615296539,
+      "lat": 9.9860104,
+      "lon": 76.2814335,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "PNVM Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12732687440,
+      "lat": 10.0074266,
+      "lon": 76.315843,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Neethi Diagnostic Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13122180514,
+      "lat": 9.9437108,
+      "lon": 76.2945987,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Our Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13122831483,
+      "lat": 9.9431989,
+      "lon": 76.2949384,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Janatha Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13183399216,
+      "lat": 9.9996211,
+      "lon": 76.3150396,
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Tidewater MRI"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13304897765,
+      "lat": 9.9691401,
+      "lon": 76.3192868,
+      "tags": {
+        "amenity": "pharmacy",
+        "brand": "Apollo Pharmacy",
+        "brand:wikidata": "Q62562612",
+        "check_date": "2025-11-14",
+        "healthcare": "pharmacy",
+        "name": "Apollo Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13321396301,
+      "lat": 9.9686669,
+      "lon": 76.3166099,
+      "tags": {
+        "addr:postcode": "682019",
+        "addr:street": "Sahodaran Ayyappan Road",
+        "healthcare": "laboratory",
+        "name": "മെട്രോപൊളിസ് ലബോറട്ടറി",
+        "name:en": "Metropolis Laboratory",
+        "opening_hours": "Mo-Sa 07:00-18:00; Su 07:00-14:00",
+        "phone": "04842305924"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13357691528,
+      "lat": 9.9492101,
+      "lon": 76.2923696,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Nanoneo Homoeopathy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13394379201,
+      "lat": 9.9565212,
+      "lon": 76.2917541,
+      "tags": {
+        "addr:housename": "Bab Chambers",
+        "addr:postcode": "682015",
+        "addr:state": "KL",
+        "addr:street": "Mahatma Gandhi Road",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "level": "1",
+        "name": "Delmon Clinic and Diagnostic Centre",
+        "name:ml": "ഡെൽമൺ ക്ലിനിക് ആൻഡ് ഡയഗ്നോസ്റ്റിക് സെൻ്റർ",
+        "opening_hours": "Su-Fr 09:30-13:00; Sa 09:30-12:30",
+        "phone": "+91 97465 43777"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13430379648,
+      "lat": 9.9605493,
+      "lon": 76.2430447,
+      "tags": {
+        "amenity": "pharmacy",
+        "brand": "Davaindia",
+        "brand:wikidata": "Q126740400",
+        "healthcare": "pharmacy",
+        "name": "Davaindia Generic Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13430379659,
+      "lat": 9.9627284,
+      "lon": 76.2430002,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date:opening_hours": "2026-02-12",
+        "healthcare": "pharmacy",
+        "name": "Grace Medicals",
+        "opening_hours:signed": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13446132201,
+      "lat": 10.0286796,
+      "lon": 76.305708,
+      "tags": {
+        "amenity": "dentist",
+        "name": "Smile kochi dental clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13649893361,
+      "lat": 9.9757315,
+      "lon": 76.3167354,
+      "tags": {
+        "healthcare": "psychotherapist",
+        "name": "Team Glimmer",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "phone": "6238498853",
+        "website": "https://www.teamglimmercares.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14302344546,
+      "lat": 9.9458384,
+      "lon": 76.2935624,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Apollo Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14302477196,
+      "lat": 9.9949372,
+      "lon": 76.2923724,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Kerala Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14302491545,
+      "lat": 9.9934404,
+      "lon": 76.2927564,
+      "tags": {
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Sevana Medicines"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14302502873,
+      "lat": 9.9948476,
+      "lon": 76.292391,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "name": "Vaidyaratnam"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14315039916,
+      "lat": 9.9906304,
+      "lon": 76.2887324,
+      "tags": {
+        "addr:state": "KL",
+        "addr:street": "Sauhrutha Lane",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Balamuralikrishna K S"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14315039917,
+      "lat": 9.9890735,
+      "lon": 76.2884988,
+      "tags": {
+        "addr:housenumber": "4683",
+        "addr:state": "KL",
+        "addr:street": "Lisie Hospital Road",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Medical Emporium English Medicines"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14315211560,
+      "lat": 9.9904061,
+      "lon": 76.2882234,
+      "tags": {
+        "addr:floor": "G",
+        "addr:housenumber": "1561-A",
+        "addr:street": "Lisie Hospital Road",
+        "amenity": "pharmacy",
+        "check_date": "2026-10-24",
+        "healthcare": "pharmacy",
+        "level": "0",
+        "name": "Devaindia Generic Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14315225816,
+      "lat": 9.9903273,
+      "lon": 76.2880403,
+      "tags": {
+        "addr:floor": "G",
+        "amenity": "pharmacy",
+        "check_date": "2026-10-24",
+        "healthcare": "pharmacy",
+        "level": "0",
+        "name": "Babu Medicals"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14315241682,
+      "lat": 9.9799809,
+      "lon": 76.2765252,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Chethana homeo Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14315252173,
+      "lat": 9.9891925,
+      "lon": 76.2886711,
+      "tags": {
+        "addr:floor": "G;1;;4",
+        "amenity": "hospital",
+        "check_date": "2026-10-24",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "level": "0;1;2;3",
+        "name": "Lisie Cancer Center",
+        "opening_hours": "24/7",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14315273864,
+      "lat": 9.9969723,
+      "lon": 76.2859954,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2026-10-24",
+        "healthcare": "pharmacy",
+        "name": "Jan Aushadhi",
+        "phone": "+91 94957 15540",
+        "website": "https://janaushadhi.gov.in"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14315273872,
+      "lat": 10.0009241,
+      "lon": 76.2832048,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2026-10-24",
+        "healthcare": "pharmacy",
+        "name": "Davaindia Generic Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14315928591,
+      "lat": 9.9940331,
+      "lon": 76.290803,
+      "tags": {
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "level": "1",
+        "name": "Dr Sunny's Dental Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14401591638,
+      "lat": 9.9481104,
+      "lon": 76.292167,
+      "tags": {
+        "healthcare": "alternative",
+        "healthcare:speciality": "homeopathy",
+        "name": "Dr Mini G"
+      }
+    },
+    {
+      "type": "way",
+      "id": 133980401,
+      "center": {
+        "lat": 10.0326403,
+        "lon": 76.2925041
+      },
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:postcode": "682041",
+        "addr:state": "Kerala",
+        "addr:street": "Ponekkara",
+        "addr:subdistrict": "Kochi",
+        "amenity": "hospital",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "mobile": "+9104846681234",
+        "name": "Amrita Hospital, Kochi",
+        "operator:type": "private_non_profit",
+        "source": "OpenGovernmentData",
+        "website": "https://www.amritahospitals.org/kochi",
+        "wikidata": "Q4748675",
+        "wikimedia_commons": "Category:Amrita Institute of Medical Sciences and Research Centre",
+        "wikipedia": "en:Amrita Hospital, Kochi"
+      }
+    },
+    {
+      "type": "way",
+      "id": 230636056,
+      "center": {
+        "lat": 9.9573652,
+        "lon": 76.2508184
+      },
+      "tags": {
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "Sangeetha Nursing Home"
+      }
+    },
+    {
+      "type": "way",
+      "id": 273199376,
+      "center": {
+        "lat": 10.0066809,
+        "lon": 76.2774219
+      },
+      "tags": {
+        "CovidVaccineCenterId": "631986",
+        "addr:city": "Ernakulam",
+        "addr:district": "Ernakulam",
+        "addr:full": "Lourde Hospital Road",
+        "addr:postcode": "682012",
+        "addr:state": "Kerala",
+        "addr:street": "Lourdes Hospital Road",
+        "addr:subdistrict": "Kochi",
+        "amenity": "hospital",
+        "email": "lourdeshospital@vsnl.com",
+        "emergency": "yes",
+        "health_facility:type": "Laboratory EEG EMG NCV TMT",
+        "healthcare": "hospital",
+        "healthcare:speciality": "Anesthesiology Cardiology Cardiothoracic Surgery Dentistry Dermatology ENT Gastroenterology General Medicine General Surgery Gynaecology Neonatology Nephrology Neuro Surgery Neurology Ophthalmology Orthopedics Pediatrics Radiology",
+        "name": "Lourdes Hospital",
+        "name:ml": "ലൂർദ് ഹോസ്പിറ്റൽ",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "https://www.lourdeshospital.in/",
+        "wheelchair": "yes",
+        "wikidata": "Q6689771"
+      }
+    },
+    {
+      "type": "way",
+      "id": 273199780,
+      "center": {
+        "lat": 9.9880913,
+        "lon": 76.2882344
+      },
+      "tags": {
+        "addr:city": "Ernakulam",
+        "addr:neighbourhood": "Kacheripady",
+        "addr:postcode": "682018",
+        "addr:street": "Lisie Hospital Road",
+        "alt_name": "Mar Augustine Kandathil Memorial Lisie Hospital",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Lisie Hospital",
+        "name:ml": "ലിസി ഹോസ്പിറ്റൽ",
+        "website": "https://www.lisiehospital.org",
+        "wheelchair": "yes",
+        "wikidata": "Q6754374",
+        "wikipedia": "en:Lisie Hospital, Kochi"
+      }
+    },
+    {
+      "type": "way",
+      "id": 342660736,
+      "center": {
+        "lat": 9.9933342,
+        "lon": 76.2913342
+      },
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:full": "Kaloor, Near Railway Station",
+        "addr:postcode": "682017",
+        "addr:state": "Kerala",
+        "addr:street": "Banerji Road",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Lisie Medicity",
+        "source": "OpenGovernmentData",
+        "wikidata": "Q30280479"
+      }
+    },
+    {
+      "type": "way",
+      "id": 407943794,
+      "center": {
+        "lat": 9.9593629,
+        "lon": 76.2599549
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Women and Children Hospital, Mattancherry",
+        "operator": "Department of Health and Family Welfare",
+        "operator:type": "government",
+        "ref": "1503"
+      }
+    },
+    {
+      "type": "way",
+      "id": 408242710,
+      "center": {
+        "lat": 9.9607555,
+        "lon": 76.2695962
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Kochi Port Trust Hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 409957938,
+      "center": {
+        "lat": 9.9535658,
+        "lon": 76.2448065
+      },
+      "tags": {
+        "building": "yes",
+        "healthcare": "alternative",
+        "name": "Corporation Homeo Dispensary"
+      }
+    },
+    {
+      "type": "way",
+      "id": 490287942,
+      "center": {
+        "lat": 10.0328142,
+        "lon": 76.2918572
+      },
+      "tags": {
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "AIMS B Block",
+        "operator": "Amrita Hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 618221594,
+      "center": {
+        "lat": 9.971842,
+        "lon": 76.2840685
+      },
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:street": "Hospital Road",
+        "addr:suburb": "Ernakulam",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "KPM Eye Hospital",
+        "nohousenumber": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 624637349,
+      "center": {
+        "lat": 9.9470284,
+        "lon": 76.2825142
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "INHS Sanjivani Hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 631779660,
+      "center": {
+        "lat": 9.9680068,
+        "lon": 76.3153834
+      },
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:postcode": "682019",
+        "addr:state": "Kerala",
+        "addr:street": "Sahodaran Ayyappan Road",
+        "addr:suburb": "Vyttila",
+        "amenity": "hospital",
+        "barrier": "wall",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general",
+        "name": "Welcare Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "way",
+      "id": 722671045,
+      "center": {
+        "lat": 9.9572454,
+        "lon": 76.2401122
+      },
+      "tags": {
+        "amenity": "hospital",
+        "name": "ESI Dispensary , Fort Kochi"
+      }
+    },
+    {
+      "type": "way",
+      "id": 742624145,
+      "center": {
+        "lat": 9.961631,
+        "lon": 76.2877838
+      },
+      "tags": {
+        "building": "yes",
+        "healthcare": "hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 743214904,
+      "center": {
+        "lat": 9.9648215,
+        "lon": 76.2873632
+      },
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "M G Road, Kochi",
+        "addr:housename": "Cochin Hospital",
+        "addr:postcode": "682016",
+        "addr:state": "Kerala",
+        "addr:street": "Mahatma Gandhi Road",
+        "amenity": "hospital",
+        "branch": "North Block",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "Medical Trust Hospital",
+        "source": "OpenGovernmentData",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 744287179,
+      "center": {
+        "lat": 9.9547151,
+        "lon": 76.2928847
+      },
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "27/3215, Opp: Shipyard M G Road, Kochi",
+        "addr:postcode": "682015",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "building": "office",
+        "building:use": "medical",
+        "healthcare": "hospital",
+        "name": "Vasan Eye Care Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "way",
+      "id": 744300359,
+      "center": {
+        "lat": 9.9664176,
+        "lon": 76.2968938
+      },
+      "tags": {
+        "addr:district": "Ernakulam",
+        "addr:full": "38/685A, Sahodharan Ayyappan Road, Kadavanthra",
+        "addr:postcode": "682016",
+        "addr:state": "Kerala",
+        "amenity": "hospital",
+        "building": "commercial",
+        "building:levels": "6",
+        "healthcare": "hospital",
+        "name": "Chaithanya ENT Hospital",
+        "nohousenumber": "yes",
+        "roof:shape": "flat",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "way",
+      "id": 755600802,
+      "center": {
+        "lat": 9.9720127,
+        "lon": 76.2810367
+      },
+      "tags": {
+        "CovidVaccineCenterId": "155287",
+        "addr:district": "Ernakulam",
+        "addr:postcode": "682011",
+        "addr:state": "Kerala",
+        "alt_name": "Ernakulam General Hospital",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "General Hospital Ernakulam",
+        "operator": "Department of Health Services",
+        "operator:type": "government",
+        "ref": "1473",
+        "source": "OpenGovernmentData",
+        "wheelchair": "yes",
+        "wikidata": "Q5531947",
+        "wikipedia": "en:General Hospital, Ernakulam"
+      }
+    },
+    {
+      "type": "way",
+      "id": 756455062,
+      "center": {
+        "lat": 9.9688313,
+        "lon": 76.2985894
+      },
+      "tags": {
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Indira Gandhi Co-operative Hospital",
+        "name:etymology:wikidata": "Q1149",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 756929577,
+      "center": {
+        "lat": 9.994072,
+        "lon": 76.2853802
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "ESI Hospital",
+        "operator": "Employees' State Insurance",
+        "operator:short": "ESI",
+        "operator:type": "public",
+        "operator:wikidata": "Q3595726"
+      }
+    },
+    {
+      "type": "way",
+      "id": 757509940,
+      "center": {
+        "lat": 9.9615207,
+        "lon": 76.2877981
+      },
+      "tags": {
+        "addr:city": "Ernakulam",
+        "addr:district": "Ernakulam",
+        "addr:full": "39 /4603, Sreekandath Road, Ravipuram",
+        "addr:postcode": "682016",
+        "addr:state": "Kerala",
+        "addr:street": "Sreekandath Road",
+        "amenity": "hospital",
+        "email": "vgsarafhospital@gmail.com",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "orthopaedics;surgery;general;gynaecology;plastic;paediatrics;dentistry;ENT;Urology;Laparoscopic;Plastic_Surgery;ophthalmology;Anesthesiology;Maxillo-facial_surgery",
+        "name": "Saraf Hospital",
+        "operator": "private",
+        "operator:type": "private",
+        "phone": "+91-484 238 0452",
+        "source": "OpenGovernmentData",
+        "website": "https://vgsarafhospital.com/",
+        "wikidata": "Q16916004",
+        "wikipedia": "en:Saraf Hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 757513032,
+      "center": {
+        "lat": 9.9664259,
+        "lon": 76.2836918
+      },
+      "tags": {
+        "CovidVaccineCenterId": "579218",
+        "addr:city": "Kochi",
+        "addr:postcode": "682016",
+        "addr:state": "KL",
+        "addr:street": "Diwans Road",
+        "alt_name": "Lakshmi Hospital Ernakulam",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "cardiology;general;gynaecology",
+        "name": "Lakshmi Hospital",
+        "name:ml": "ലക്ഷ്മി ഹോസ്പിറ്റൽ",
+        "phone": "+91 484 238 2111",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 757897600,
+      "center": {
+        "lat": 9.9750574,
+        "lon": 76.2852227
+      },
+      "tags": {
+        "addr:city": "Ernakulam",
+        "addr:postcode": "682011",
+        "addr:street": "Chittoor Road",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Krishna Hospital",
+        "name:ml": "കൃഷ്ണ ഹോസ്പിറ്റൽ",
+        "phone": "+91-484 409 5888"
+      }
+    },
+    {
+      "type": "way",
+      "id": 797548166,
+      "center": {
+        "lat": 9.963605,
+        "lon": 76.2954831
+      },
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:postcode": "682036",
+        "addr:state": "KL",
+        "addr:suburb": "Panampilly Nagar",
+        "building": "office",
+        "building:colour": "white",
+        "healthcare": "laboratory",
+        "name": "DDRC Agilus",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 797802929,
+      "center": {
+        "lat": 9.9620464,
+        "lon": 76.2978825
+      },
+      "tags": {
+        "addr:block": "KV",
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:housenumber": "54",
+        "addr:place": "Krishna Vihar Colony",
+        "addr:postcode": "682036",
+        "addr:state": "KL",
+        "addr:suburb": "Panampilly Nagar",
+        "building": "commercial",
+        "building:levels": "5",
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "name": "The Radiance",
+        "roof:levels": "0",
+        "roof:shape": "flat"
+      }
+    },
+    {
+      "type": "way",
+      "id": 798365120,
+      "center": {
+        "lat": 9.9139602,
+        "lon": 76.2773456
+      },
+      "tags": {
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Ajanta Clinic"
+      }
+    },
+    {
+      "type": "way",
+      "id": 799280208,
+      "center": {
+        "lat": 9.9707107,
+        "lon": 76.3129928
+      },
+      "tags": {
+        "addr:city": "Cochin",
+        "addr:postcode": "682019",
+        "addr:street": "Kavalampallil Lane, Paradise Road , Vytilla",
+        "amenity": "dentist",
+        "building": "yes",
+        "healthcare": "dentist",
+        "healthcare:speciality": "dentistry;implant;general;paediatrics",
+        "name": "Nikhil's Dental Clinic",
+        "opening_hours": "Mo-Sa 09:30-19:30",
+        "operator": "Dr. Jose Julian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 799422830,
+      "center": {
+        "lat": 10.0293211,
+        "lon": 76.3055401
+      },
+      "tags": {
+        "amenity": "pharmacy",
+        "building": "yes",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "New Care N Cure Medicals"
+      }
+    },
+    {
+      "type": "way",
+      "id": 799815127,
+      "center": {
+        "lat": 10.0154618,
+        "lon": 76.2992502
+      },
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Edappally Sahakarana Laboratory"
+      }
+    },
+    {
+      "type": "way",
+      "id": 799842667,
+      "center": {
+        "lat": 9.909005,
+        "lon": 76.2946443
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Urban Primary Health Centre, Edakochi",
+        "operator": "National Urban Health Mission",
+        "operator:type": "government"
+      }
+    },
+    {
+      "type": "way",
+      "id": 800039488,
+      "center": {
+        "lat": 9.9062593,
+        "lon": 76.2949838
+      },
+      "tags": {
+        "addr:city": "Edakoch, Ernakulam",
+        "addr:housenumber": "P.O.Edakochi",
+        "addr:postcode": "682010",
+        "addr:street": "Old NH 47",
+        "amenity": "hospital",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "name": "Government Homoeo Model Dispensary Edakochi",
+        "operator": "kochi taluk",
+        "operator:type": "government"
+      }
+    },
+    {
+      "type": "way",
+      "id": 800604240,
+      "center": {
+        "lat": 10.0172527,
+        "lon": 76.2760601
+      },
+      "tags": {
+        "addr:city": "Vaduthala Kochi",
+        "addr:postcode": "682023",
+        "addr:street": "Chittoor Road",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "healthcare:speciality": "general;paediatrics",
+        "layer": "-1",
+        "location": "surface",
+        "name": "Ours Family Clinic"
+      }
+    },
+    {
+      "type": "way",
+      "id": 800792345,
+      "center": {
+        "lat": 10.0065732,
+        "lon": 76.2779853
+      },
+      "tags": {
+        "addr:city": "pachalam",
+        "addr:postcode": "682012",
+        "addr:street": "Lourdes Hospital Road",
+        "amenity": "doctors",
+        "building": "yes",
+        "healthcare": "doctor",
+        "healthcare:speciality": "otolaryngology",
+        "layer": "-1",
+        "location": "surface",
+        "name": "Dr.George Kuruvilla Thamarapally"
+      }
+    },
+    {
+      "type": "way",
+      "id": 801641066,
+      "center": {
+        "lat": 10.0246027,
+        "lon": 76.3072703
+      },
+      "tags": {
+        "addr:city": "Edappally",
+        "amenity": "clinic",
+        "building": "yes",
+        "description": "Edappally sation kavala",
+        "healthcare": "clinic",
+        "name": "Dr.Rajeev's clinic"
+      }
+    },
+    {
+      "type": "way",
+      "id": 802097095,
+      "center": {
+        "lat": 10.0176239,
+        "lon": 76.2765807
+      },
+      "tags": {
+        "addr:city": "Vaduthala Kochi",
+        "addr:postcode": "682023",
+        "addr:street": "Shastri Road",
+        "building": "yes",
+        "healthcare": "physiotherapist",
+        "name": "Healthplus Cerebral Palsy Treatment Centre"
+      }
+    },
+    {
+      "type": "way",
+      "id": 803382640,
+      "center": {
+        "lat": 10.0177501,
+        "lon": 76.3027079
+      },
+      "tags": {
+        "CovidVaccineCenterId": "155203",
+        "addr:city": "Edappally",
+        "addr:postcode": "682024",
+        "addr:street": "Elamakkara Road",
+        "alt_name": "Edappally CHC",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Community Health Center,Edappally",
+        "operator": "Department of Health and Family Welfare",
+        "operator:type": "government",
+        "ref": "1470",
+        "type": "15",
+        "wikidata": "Q130570102"
+      }
+    },
+    {
+      "type": "way",
+      "id": 804287815,
+      "center": {
+        "lat": 10.0480224,
+        "lon": 76.2960992
+      },
+      "tags": {
+        "healthcare": "laboratory"
+      }
+    },
+    {
+      "type": "way",
+      "id": 827587548,
+      "center": {
+        "lat": 9.9419341,
+        "lon": 76.2602654
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "District TB Centre Karuvelipady",
+        "operator": "Department of Health and Family Welfare",
+        "operator:type": "government",
+        "ref": "1518",
+        "type": "19"
+      }
+    },
+    {
+      "type": "way",
+      "id": 827587571,
+      "center": {
+        "lat": 9.9363674,
+        "lon": 76.2977801
+      },
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:full": "Kochi",
+        "addr:postcode": "682013",
+        "addr:state": "Kerala",
+        "addr:street": "Maliekal Road",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Life Care Centre",
+        "operator": "Dr Jolly Thomson",
+        "operator:type": "private",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "way",
+      "id": 829563139,
+      "center": {
+        "lat": 10.0188962,
+        "lon": 76.2892419
+      },
+      "tags": {
+        "building": "yes",
+        "healthcare": "laboratory",
+        "name": "Bio-Tech Diagnostic Centre"
+      }
+    },
+    {
+      "type": "way",
+      "id": 831328184,
+      "center": {
+        "lat": 9.95522,
+        "lon": 76.2963161
+      },
+      "tags": {
+        "addr:block": "G",
+        "addr:housenumber": "543",
+        "addr:street": "Panampilly Nagar Avenue",
+        "amenity": "clinic",
+        "building": "detached",
+        "healthcare": "clinic",
+        "name": "Skin Affairs"
+      }
+    },
+    {
+      "type": "way",
+      "id": 863532226,
+      "center": {
+        "lat": 9.911405,
+        "lon": 76.273739
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Taluk Hospital Palluruthy",
+        "ref": "1504",
+        "type": "16"
+      }
+    },
+    {
+      "type": "way",
+      "id": 934242652,
+      "center": {
+        "lat": 9.9432699,
+        "lon": 76.2605664
+      },
+      "tags": {
+        "CovidVaccineCenterId": "569943",
+        "alt_name": "GMTH Karuvelipadi Hospital",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Taluk Headquarters Maharajas Hospital Karuvelippad",
+        "operator": "Department of Health and Family Welfare",
+        "operator:type": "government",
+        "ref": "1517"
+      }
+    },
+    {
+      "type": "way",
+      "id": 934249735,
+      "center": {
+        "lat": 9.965665,
+        "lon": 76.2456966
+      },
+      "tags": {
+        "CovidVaccineCenterId": "155363",
+        "alt_name": "Fortkochi THQH",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Taluk Head Quarters Hospital Fort Kochi",
+        "operator": "Department of Health and Family Welfare",
+        "operator:type": "government",
+        "ref": "1489"
+      }
+    },
+    {
+      "type": "way",
+      "id": 942297105,
+      "center": {
+        "lat": 9.9783804,
+        "lon": 76.2405728
+      },
+      "tags": {
+        "addr:city": "Ernakulam",
+        "addr:place": "Panikkarupady Vypin",
+        "addr:postcode": "682510",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Primary Health Centre"
+      }
+    },
+    {
+      "type": "way",
+      "id": 948068479,
+      "center": {
+        "lat": 9.9764446,
+        "lon": 76.2819908
+      },
+      "tags": {
+        "building": "yes",
+        "healthcare": "laboratory",
+        "name": "Regional Public Health Laboratory"
+      }
+    },
+    {
+      "type": "way",
+      "id": 955680268,
+      "center": {
+        "lat": 10.0337439,
+        "lon": 76.2952447
+      },
+      "tags": {
+        "amenity": "pharmacy",
+        "building": "yes",
+        "healthcare": "pharmacy",
+        "name": "GOVERMEMNT HOMOEO DISPENSARY PEELIYAD"
+      }
+    },
+    {
+      "type": "way",
+      "id": 995515470,
+      "center": {
+        "lat": 9.9889992,
+        "lon": 76.3101419
+      },
+      "tags": {
+        "addr:city": "Ernakulam",
+        "building": "yes",
+        "healthcare": "alternative",
+        "healthcare:speciality": "general",
+        "is_in:district": "COCHIN",
+        "name": "District Medical Office, Ernakulam",
+        "operator": "Government",
+        "operator:en": "Indian Systems Of Medicine",
+        "phone": "+91-4842335592",
+        "ref": "11020034"
+      }
+    },
+    {
+      "type": "way",
+      "id": 995518977,
+      "center": {
+        "lat": 9.9792151,
+        "lon": 76.325761
+      },
+      "tags": {
+        "addr:city": "Ernakulam",
+        "building": "yes",
+        "healthcare": "alternative",
+        "healthcare:speciality": "general",
+        "is_in:district": "KOCHI",
+        "name": "Government Ayurveda Dispensary, Vennala",
+        "operator": "Government",
+        "operator:en": "Indian Systems Of Medicine",
+        "ref": "071102320035"
+      }
+    },
+    {
+      "type": "way",
+      "id": 996769388,
+      "center": {
+        "lat": 9.9089058,
+        "lon": 76.2946903
+      },
+      "tags": {
+        "addr:city": "Edakochi, Mattanchery, Ernakulam",
+        "building": "yes",
+        "healthcare": "alternative",
+        "healthcare:speciality": "general",
+        "is_in:district": "Edakochi",
+        "name": "Government Ayurveda Dispensary Edakochi",
+        "operator": "Government",
+        "operator:en": "Indian System of Medicine",
+        "ref": "071112320057"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1008810575,
+      "center": {
+        "lat": 9.9162731,
+        "lon": 76.2524174
+      },
+      "tags": {
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "primary health center"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1066855113,
+      "center": {
+        "lat": 9.9134539,
+        "lon": 76.2766576
+      },
+      "tags": {
+        "addr:parish": "Kochi",
+        "building": "yes",
+        "healthcare": "alternative",
+        "healthcare:speciality": "general",
+        "name": "Government Ayurved  Dispensary palluruthy",
+        "operator": "Government",
+        "operator:en": "Indian sytems Of Medicine",
+        "ref": "071112320040"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1072917697,
+      "center": {
+        "lat": 9.9597994,
+        "lon": 76.2597909
+      },
+      "tags": {
+        "building": "yes",
+        "check_date": "2024-09-03",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general",
+        "name": "Government Hospital Mattancherry",
+        "operator": "Government",
+        "operator:en": "Indian Systems Of Medicine",
+        "panchayath": "kochi",
+        "ref": "071105320045"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1177276537,
+      "center": {
+        "lat": 9.9743173,
+        "lon": 76.3126434
+      },
+      "tags": {
+        "amenity": "dentist",
+        "building": "yes",
+        "healthcare": "dentist",
+        "name": "Smile Plus Super Speciality Dental Centre"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1177276929,
+      "center": {
+        "lat": 9.9754581,
+        "lon": 76.3080367
+      },
+      "tags": {
+        "amenity": "dentist",
+        "building": "yes",
+        "healthcare": "dentist",
+        "name": "Smile Centre India"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1192920653,
+      "center": {
+        "lat": 9.9543246,
+        "lon": 76.292839
+      },
+      "tags": {
+        "addr:housename": "Vadapambil",
+        "addr:street": "Mahatma Gandhi Road",
+        "building": "house",
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "name": "Santhideepam"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1203373666,
+      "center": {
+        "lat": 9.9720939,
+        "lon": 76.3019514
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Akshaya Hospital",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1217283726,
+      "center": {
+        "lat": 9.9552593,
+        "lon": 76.292582
+      },
+      "tags": {
+        "amenity": "clinic",
+        "building": "commercial",
+        "healthcare": "clinic",
+        "healthcare:speciality": "dermatology",
+        "level": "0",
+        "name": "Skin Clinic",
+        "operator": "Dr Sony Varkey",
+        "source": "microsoft/BuildingFootprints"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1218453349,
+      "center": {
+        "lat": 9.9349483,
+        "lon": 76.2607737
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Neethi Lab",
+        "source": "microsoft/BuildingFootprints"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1296334250,
+      "center": {
+        "lat": 9.9680663,
+        "lon": 76.3140019
+      },
+      "tags": {
+        "amenity": "dentist",
+        "building": "yes",
+        "building:colour": "#85552e",
+        "check_date": "2023-11-07",
+        "healthcare": "dentist",
+        "name": "Kiran's Dental Clinic"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1300156438,
+      "center": {
+        "lat": 9.9658163,
+        "lon": 76.2895516
+      },
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:state": "KL",
+        "addr:street": "Kannanthodath Lane",
+        "addr:suburb": "Ernakulam South",
+        "building": "detached",
+        "healthcare": "alternative",
+        "healthcare:speciality": "ayurveda",
+        "name": "She Veda"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1300209660,
+      "center": {
+        "lat": 9.9646344,
+        "lon": 76.2873277
+      },
+      "tags": {
+        "amenity": "pharmacy",
+        "building": "yes",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "MG Medicals"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1300417132,
+      "center": {
+        "lat": 9.9640042,
+        "lon": 76.2888545
+      },
+      "tags": {
+        "healthcare": "laboratory",
+        "name": "Trust Diagnostics"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1303387106,
+      "center": {
+        "lat": 9.9612635,
+        "lon": 76.3182091
+      },
+      "tags": {
+        "addr:city": "Vytila",
+        "addr:district": "Ernakulam",
+        "addr:postcode": "682019",
+        "addr:street": "Kannadi Kadu Service Road, NH Bypass",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "healthcare:speciality": "otolaryngology",
+        "mobile": "+919633361976",
+        "name": "Dhwani Hearing - Multispecialty Hearing Aid Center",
+        "opening_hours": "Mo-Sa 10:00-17:00",
+        "website": "https://dhwanihearing.com/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1309235653,
+      "center": {
+        "lat": 9.972716,
+        "lon": 76.2825357
+      },
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:state": "KL",
+        "addr:street": "TD Road",
+        "addr:suburb": "Ernakulam South",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Kunhalu's Nursing Home",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333433765,
+      "center": {
+        "lat": 9.96172,
+        "lon": 76.2889572
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Medical Trust Hospital",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1340489823,
+      "center": {
+        "lat": 9.9331116,
+        "lon": 76.2989654
+      },
+      "tags": {
+        "amenity": "dentist",
+        "building": "commercial",
+        "healthcare": "dentist",
+        "name": "Radiant Smiles"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1341354245,
+      "center": {
+        "lat": 9.9450455,
+        "lon": 76.2957507
+      },
+      "tags": {
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "operator": "Department of Health Services",
+        "operator:short": "DHS",
+        "operator:type": "government"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1344493455,
+      "center": {
+        "lat": 9.9663856,
+        "lon": 76.2989963
+      },
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:housenumber": "1",
+        "addr:place": "Girinagar",
+        "addr:state": "KL",
+        "addr:suburb": "Kadavanthra",
+        "amenity": "dentist",
+        "building": "detached",
+        "building:levels": "1",
+        "building:use": "medical",
+        "check_date": "2024-10-03",
+        "healthcare": "dentist",
+        "name": "Dental Point",
+        "name:ml": "ഡെൻ്റൽ പോയിൻ്റ്"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1349845735,
+      "center": {
+        "lat": 9.9555038,
+        "lon": 76.298298
+      },
+      "tags": {
+        "building": "kiosk",
+        "healthcare": "alternative",
+        "name": "Sri Sri Tattva Store",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1350340465,
+      "center": {
+        "lat": 9.9282151,
+        "lon": 76.3016951
+      },
+      "tags": {
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "BCF Medical Centre"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1350605294,
+      "center": {
+        "lat": 9.9586232,
+        "lon": 76.2943675
+      },
+      "tags": {
+        "addr:block": "G",
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:housenumber": "341",
+        "addr:postcode": "682036",
+        "addr:state": "KL",
+        "addr:street": "10th Cross Street B",
+        "addr:suburb": "Panampilly Nagar",
+        "amenity": "clinic",
+        "building": "detached",
+        "healthcare": "clinic",
+        "name": "Lorem Wellness Care"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1354627320,
+      "center": {
+        "lat": 9.9675803,
+        "lon": 76.303673
+      },
+      "tags": {
+        "building": "commercial",
+        "healthcare": "laboratory",
+        "name": "Sandor"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1355906108,
+      "center": {
+        "lat": 9.9649247,
+        "lon": 76.3083481
+      },
+      "tags": {
+        "amenity": "hospital",
+        "branch": "Kadavanthra",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "Urban Primary Health Centre",
+        "operator": "National Urban Health Mission",
+        "operator:type": "government",
+        "operator:wikidata": "Q13112734"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1355935188,
+      "center": {
+        "lat": 9.9713047,
+        "lon": 76.3008725
+      },
+      "tags": {
+        "addr:housenumber": "108",
+        "addr:place": "Jawahar Nagar",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Krishna Hospital Outpatient Clinic"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1457672393,
+      "center": {
+        "lat": 9.9893433,
+        "lon": 76.2890543
+      },
+      "tags": {
+        "addr:city": "Kochi",
+        "addr:housenumber": "1561-A",
+        "addr:postcode": "682018",
+        "addr:state": "KL",
+        "addr:street": "Lisie Hospital Road",
+        "amenity": "hospital",
+        "building": "hospital",
+        "check_date": "2026-10-24",
+        "healthcare": "hospital",
+        "healthcare:speciality": "oncology",
+        "name": "Lisie Cancer Centre",
+        "name:en": "Lisie Cancer Centre",
+        "name:ml": "ലിസി കാൻസർ സെന്റർ",
+        "opening_hours": "Mo-Sa 07:00-17:00",
+        "operator": "Lisie Hospital",
+        "operator:type": "private",
+        "website": "https://www.lisiehospital.org/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1570974674,
+      "center": {
+        "lat": 9.9939579,
+        "lon": 76.2914615
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Early Cancer Detention Centre"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1573560887,
+      "center": {
+        "lat": 9.9631642,
+        "lon": 76.2957524
+      },
+      "tags": {
+        "addr:block": "G",
+        "addr:city": "Kochi",
+        "addr:district": "Ernakulam",
+        "addr:housenumber": "136",
+        "addr:postcode": "682036",
+        "addr:state": "KL",
+        "addr:suburb": "Panampilly Nagar",
+        "amenity": "clinic",
+        "building": "detached",
+        "building:use": "retail",
+        "healthcare": "clinic",
+        "healthcare:speciality": "dermatology",
+        "name": "Niara Aesthetics"
+      }
+    }
+  ]
+}

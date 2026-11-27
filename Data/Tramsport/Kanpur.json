@@ -1,0 +1,1569 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-26T16:43:51Z",
+    "timestamp_areas_base": "2026-11-26T09:18:13Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 559148148,
+      "lat": 26.5032517,
+      "lon": 80.2526863,
+      "tags": {
+        "name": "Kalianpur",
+        "operator": "NER",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KAP",
+        "wikidata": "Q30593363"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1162987924,
+      "lat": 26.6035552,
+      "lon": 80.2724288,
+      "tags": {
+        "alt_name": "Brahmavart",
+        "name": "Bithoor",
+        "name:en": "Bithoor",
+        "name:hi": "बिठूर",
+        "operator": "NER",
+        "railway": "station",
+        "ref": "BRT"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1168873929,
+      "lat": 26.2958321,
+      "lon": 80.464136,
+      "tags": {
+        "name": "Sirsaul",
+        "network": "IR",
+        "operator": "NCR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SSL",
+        "train": "yes",
+        "wikidata": "Q63355820"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1229583046,
+      "lat": 26.4558434,
+      "lon": 80.3281028,
+      "tags": {
+        "name": "Kanpur Anwarganj",
+        "operator": "NCR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CPA",
+        "wikidata": "Q13640954",
+        "wikipedia": "en:Kanpur Anwarganj railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2087355466,
+      "lat": 26.1979388,
+      "lon": 80.5060277,
+      "tags": {
+        "name": "Karbigwan",
+        "network": "IR",
+        "operator": "NCR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KBN",
+        "wikidata": "Q63355233"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2669094331,
+      "lat": 26.4538613,
+      "lon": 80.3512433,
+      "tags": {
+        "ele": "126.630",
+        "internet_access": "wlan",
+        "name": "Kanpur Central",
+        "network": "IR",
+        "operator": "NCR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CNB",
+        "train": "yes",
+        "wheelchair": "limited",
+        "wikidata": "Q3633977",
+        "wikimedia_commons": "File:Kanpur-Central-Railway-Station-Uttar-Pradesh-India.jpg",
+        "wikipedia": "en:Kanpur Central railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4278820527,
+      "lat": 26.4203669,
+      "lon": 80.2192921,
+      "tags": {
+        "internet_access": "no",
+        "name": "Bhimsen Junction",
+        "network": "IR",
+        "operator": "NCR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "BZM",
+        "train": "yes",
+        "wikidata": "Q25549357"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4318644191,
+      "lat": 26.4064694,
+      "lon": 80.3750409,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4922027286,
+      "lat": 26.3796093,
+      "lon": 80.4086151,
+      "tags": {
+        "name": "Chakeri",
+        "name:hi": "चकेरी",
+        "operator": "NCR",
+        "railway": "station",
+        "ref": "CHK",
+        "wikidata": "Q5068317"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4963729306,
+      "lat": 26.5570563,
+      "lon": 80.2227554,
+      "tags": {
+        "name": "Mandhana Junction",
+        "network": "IR",
+        "operator": "NER",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MDA",
+        "train": "yes",
+        "wikidata": "Q6748017"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4963731089,
+      "lat": 26.4832496,
+      "lon": 80.2982095,
+      "tags": {
+        "name": "Rawatpur",
+        "network": "IR",
+        "operator": "NER",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "RPO",
+        "train": "yes",
+        "wikidata": "Q30593374"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4963731868,
+      "lat": 26.4595614,
+      "lon": 80.2390699,
+      "tags": {
+        "alt_ref": "PNKD",
+        "name": "Panki",
+        "name:de": "Panki Dham",
+        "network": "IR",
+        "operator": "NCR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PNK",
+        "train": "yes",
+        "wikidata": "Q24947810",
+        "wikipedia": "en:Panki railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4963731878,
+      "lat": 26.4536771,
+      "lon": 80.312879,
+      "tags": {
+        "internet_access": "no",
+        "name": "Govindpuri",
+        "network": "IR",
+        "operator": "NCR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "GOY",
+        "train": "yes",
+        "wikidata": "Q5589935"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5444247521,
+      "lat": 26.3834431,
+      "lon": 80.4141214,
+      "tags": {
+        "highway": "bus_stop",
+        "name:en": "Chakeri mod"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5444247522,
+      "lat": 26.4115015,
+      "lon": 80.3867506,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ramadevi Chouraha",
+        "name:en": "Rama devi chauraha",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5444247621,
+      "lat": 26.4161907,
+      "lon": 80.392299,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "lal bangla bus stand",
+        "name:en": "Harjinder nagar chauraha"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6237041171,
+      "lat": 26.3951941,
+      "lon": 80.1621254,
+      "tags": {
+        "internet_access": "no",
+        "name": "Binaur",
+        "network": "IR",
+        "operator": "NCR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "BNAR",
+        "train": "yes",
+        "wikidata": "Q25549424"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6237041184,
+      "lat": 26.3673103,
+      "lon": 80.2156186,
+      "tags": {
+        "internet_access": "no",
+        "name": "Sirhi Itara",
+        "network": "IR",
+        "operator": "NCR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SIRA",
+        "train": "yes",
+        "wikidata": "Q63358263"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6257215129,
+      "lat": 26.3099052,
+      "lon": 80.2285769,
+      "tags": {
+        "internet_access": "no",
+        "name": "Kathara Road",
+        "network": "IR",
+        "operator": "NCR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KTRR",
+        "train": "yes",
+        "wikidata": "Q63358084"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7666557117,
+      "lat": 26.4773865,
+      "lon": 80.2831942,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944298542,
+      "lat": 26.4915749,
+      "lon": 80.2843697,
+      "tags": {
+        "colour": "orange",
+        "name": "Gurudev Chauraha",
+        "name:hi": "गुरुदेव चौराहा",
+        "network": "Kanpur Metro",
+        "network:wikidata": "Q17063873",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Uttar Pradesh Metro Rail Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q110300584",
+        "wikipedia": "en:Gurudev Chauraha metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944298553,
+      "lat": 26.4726897,
+      "lon": 80.3523972,
+      "tags": {
+        "name": "Bada Chauraha",
+        "name:en": "Bada Chauraha",
+        "name:hi": "बड़ा चौराहा",
+        "network": "Kanpur Metro",
+        "network:wikidata": "Q17063873",
+        "operator": "Uttar Pradesh Metro Rail Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944298554,
+      "lat": 26.496489,
+      "lon": 80.267272,
+      "tags": {
+        "alt_name": "CSJM University",
+        "colour": "orange",
+        "name": "Vishwavidyalaya",
+        "name:hi": "विश्वविद्यालय",
+        "network": "Kanpur Metro",
+        "network:wikidata": "Q17063873",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Uttar Pradesh Metro Rail Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q110300583",
+        "wikipedia": "en:Vishwavidyalaya Kanpur metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944298567,
+      "lat": 26.4828664,
+      "lon": 80.3000734,
+      "tags": {
+        "colour": "orange",
+        "name": "Rawatpur",
+        "name:hi": "रावतपुर",
+        "network": "Kanpur Metro",
+        "network:wikidata": "Q17063873",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Uttar Pradesh Metro Rail Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q110300586",
+        "wikipedia": "en:Rawatpur metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944298577,
+      "lat": 26.4740673,
+      "lon": 80.3454472,
+      "tags": {
+        "name": "Naveen Market",
+        "name:en": "Naveen Market",
+        "name:hi": "नवीन मार्किट",
+        "network": "Kanpur Metro",
+        "network:wikidata": "Q17063873",
+        "operator": "Uttar Pradesh Metro Rail Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944298578,
+      "lat": 26.4870224,
+      "lon": 80.2921052,
+      "tags": {
+        "colour": "orange",
+        "name": "Geeta Nagar",
+        "name:hi": "गीता नगर",
+        "network": "Kanpur Metro",
+        "network:wikidata": "Q17063873",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Uttar Pradesh Metro Rail Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q110300585",
+        "wikipedia": "en:Geeta Nagar metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944298579,
+      "lat": 26.4988957,
+      "lon": 80.2589004,
+      "tags": {
+        "colour": "orange",
+        "name": "SPM Hospital",
+        "name:hi": "एस पी एम हाॅस्पिटल",
+        "network": "Kanpur Metro",
+        "network:wikidata": "Q17063873",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Uttar Pradesh Metro Rail Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q110300582",
+        "wikipedia": "en:SPM Hospital metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944317792,
+      "lat": 26.5092071,
+      "lon": 80.2483111,
+      "tags": {
+        "colour": "orange",
+        "name": "IIT Kanpur",
+        "name:hi": "आई आई टी कानपुर",
+        "network": "Kanpur Metro",
+        "network:wikidata": "Q17063873",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Uttar Pradesh Metro Rail Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q110300579",
+        "wikipedia": "en:IIT Kanpur metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944317797,
+      "lat": 26.4770395,
+      "lon": 80.3370699,
+      "tags": {
+        "name": "Chunniganj",
+        "name:en": "Chunniganj",
+        "name:hi": "चुन्नीगंज",
+        "network": "Kanpur Metro",
+        "network:wikidata": "Q17063873",
+        "operator": "Uttar Pradesh Metro Rail Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944317804,
+      "lat": 26.4641599,
+      "lon": 80.3595041,
+      "tags": {
+        "name": "Nayaganj",
+        "name:en": "Nayaganj",
+        "name:hi": "नयागंज",
+        "network": "Kanpur Metro",
+        "network:wikidata": "Q17063873",
+        "operator": "Uttar Pradesh Metro Rail Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944317805,
+      "lat": 26.4792656,
+      "lon": 80.311601,
+      "tags": {
+        "alt_name": "Lala Lajpat Rai Hospital",
+        "colour": "orange",
+        "name": "LLR Hospital",
+        "name:hi": "एल एल आर हाॅस्पिटल",
+        "network": "Kanpur Metro",
+        "network:wikidata": "Q17063873",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Uttar Pradesh Metro Rail Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q110300587",
+        "wikipedia": "en:LLR Hospital metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10892625300,
+      "lat": 26.5084304,
+      "lon": 80.2487418,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12893756176,
+      "lat": 26.5037242,
+      "lon": 80.2525656,
+      "tags": {
+        "alt_name": "Kalyanpur Railway Station",
+        "colour": "orange",
+        "name": "Kalyanpur",
+        "name:hi": "कल्याणपुर",
+        "network": "Kanpur Metro",
+        "network:wikidata": "Q17063873",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Uttar Pradesh Metro Rail Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12893829305,
+      "lat": 26.4791286,
+      "lon": 80.3178935,
+      "tags": {
+        "colour": "orange",
+        "name": "Moti Jheel",
+        "name:hi": "मोती झील",
+        "network": "Kanpur Metro",
+        "network:wikidata": "Q17063873",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Uttar Pradesh Metro Rail Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q110300588",
+        "wikipedia": "en:Moti Jheel metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12893829469,
+      "lat": 26.4538778,
+      "lon": 80.3517886,
+      "tags": {
+        "name": "Kanpur Central",
+        "network": "Kanpur Metro",
+        "network:wikidata": "Q17063873",
+        "operator": "Uttar Pradesh Metro Rail Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13284594285,
+      "lat": 26.4477015,
+      "lon": 80.1913337,
+      "tags": {
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14006605530,
+      "lat": 26.4624757,
+      "lon": 80.3084225,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Zingbus Pickup Stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 428687607,
+      "center": {
+        "lat": 26.4538163,
+        "lon": 80.3140686
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 2-3",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2;3",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 428687608,
+      "center": {
+        "lat": 26.4536414,
+        "lon": 80.3139274
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Platform 1",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 756112272,
+      "center": {
+        "lat": 26.4535663,
+        "lon": 80.3490234
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "10",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 809952036,
+      "center": {
+        "lat": 26.454404,
+        "lon": 80.3518544
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "lit": "yes",
+        "name": "Platform 1",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 809952038,
+      "center": {
+        "lat": 26.4542263,
+        "lon": 80.3511829
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "lit": "yes",
+        "name": "Platform 2-3",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2;3",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 809952040,
+      "center": {
+        "lat": 26.4546379,
+        "lon": 80.3509696
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "lit": "yes",
+        "name": "Platform 8-9",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "8;9",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 809952041,
+      "center": {
+        "lat": 26.4545085,
+        "lon": 80.3509194
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "lit": "yes",
+        "name": "Platform 6-7",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "6;7",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 809952042,
+      "center": {
+        "lat": 26.4544818,
+        "lon": 80.3513308
+      },
+      "tags": {
+        "area": "yes",
+        "bench": "yes",
+        "bin": "yes",
+        "lit": "yes",
+        "name": "Platform 4-5",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "4;5",
+        "shelter": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 826309625,
+      "center": {
+        "lat": 26.4195966,
+        "lon": 80.2175375
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 826439429,
+      "center": {
+        "lat": 26.4598352,
+        "lon": 80.2379648
+      },
+      "tags": {
+        "area": "yes",
+        "name": "Panki",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "1",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 826439430,
+      "center": {
+        "lat": 26.4596755,
+        "lon": 80.2378368
+      },
+      "tags": {
+        "area": "yes",
+        "public_transport": "platform",
+        "railway": "platform",
+        "ref": "2;3",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1171482150,
+      "center": {
+        "lat": 26.482963,
+        "lon": 80.2366532
+      },
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform",
+        "surface": "concrete"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1456806710,
+      "center": {
+        "lat": 26.4534731,
+        "lon": 80.3240799
+      },
+      "tags": {
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 2765996,
+      "center": {
+        "lat": 25.6206186,
+        "lon": 82.8074302
+      },
+      "tags": {
+        "from": "Sealdah",
+        "name": "Train 12313: Sealdah Rajdhani Express",
+        "operator": "Eastern Railways",
+        "public_transport:version": "2",
+        "ref": "12313",
+        "route": "train",
+        "to": "New Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 6271875,
+      "center": {
+        "lat": 25.852791,
+        "lon": 81.6691158
+      },
+      "tags": {
+        "from": "Varanasi Junction",
+        "name": "Varanasi - Kanpur line",
+        "operator": "Indian Railway",
+        "public_transport:version": "2",
+        "route": "train",
+        "to": "Kanpur Central",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 10422457,
+      "center": {
+        "lat": 25.604946,
+        "lon": 82.7964273
+      },
+      "tags": {
+        "from": "New Delhi",
+        "name": "Duronto Express: New Delhi -> Sealdah",
+        "operator": "Eastern Railways",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12260",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Sealdah",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 10422458,
+      "center": {
+        "lat": 25.604946,
+        "lon": 82.7964273
+      },
+      "tags": {
+        "from": "Sealdah",
+        "name": "Duronto Express: Sealdah -> New Delhi",
+        "operator": "Eastern Railways",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12259",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11160449,
+      "center": {
+        "lat": 25.6288744,
+        "lon": 82.781416
+      },
+      "tags": {
+        "alt_name": "Howrah Rajdhani Express (via Patna);Kolkata Rajdhani Express (via Patna)",
+        "check_date": "2024-08-26",
+        "duration": "19:25",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 12306: New Delhi → Howrah (via Patna)",
+        "network": "Rajdhani Express",
+        "operator": "Eastern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12306",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Howrah Junction",
+        "type": "route",
+        "via": "Patna Junction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11160959,
+      "center": {
+        "lat": 25.6287038,
+        "lon": 82.7808514
+      },
+      "tags": {
+        "alt_name": "Howrah Rajdhani Express (via Gaya);Kolkata Rajdhani Express (via Gaya)",
+        "check_date": "2024-08-26",
+        "duration": "17:15",
+        "from": "Howrah Junction",
+        "name": "Train Rajdhani Express 12301: Howrah → New Delhi (via Gaya)",
+        "network": "Rajdhani Express",
+        "operator": "Eastern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12301",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Gaya Junction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 12325628,
+      "center": {
+        "lat": 26.8399608,
+        "lon": 79.4688678
+      },
+      "tags": {
+        "name": "Agra Fort - Lucknow Junction InterCity Semifast Express",
+        "operator": "Eastern Railways",
+        "public_transport:version": "1",
+        "ref": "12180",
+        "route": "train",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 12326168,
+      "center": {
+        "lat": 26.8398928,
+        "lon": 79.4688678
+      },
+      "tags": {
+        "name": "Lucknow Junction - Agra Fort InterCity Semifast Express",
+        "operator": "Eastern Railways",
+        "public_transport:version": "1",
+        "ref": "12179",
+        "route": "train",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13010811,
+      "center": {
+        "lat": 24.4689635,
+        "lon": 82.3035584
+      },
+      "tags": {
+        "alt_name": "Bhubaneswar Tejas Rajdhani Express (via Adra)",
+        "check_date": "2024-09-24",
+        "duration": "23:20",
+        "from": "Bhubaneshwar",
+        "name": "Train Rajdhani Express 22811: Bhubaneswar → New Delhi (via Adra)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "East Coast Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "22811",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Adra"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13011099,
+      "center": {
+        "lat": 26.8860491,
+        "lon": 86.286517
+      },
+      "tags": {
+        "from": "Dibrugarh Town",
+        "name": "Dibrugarh Town Rajdhani Express (via Danapur)",
+        "operator": "Indian Railway",
+        "public_transport:version": "2",
+        "ref": "12423",
+        "route": "train",
+        "to": "New Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13014128,
+      "center": {
+        "lat": 26.0114734,
+        "lon": 81.6925975
+      },
+      "tags": {
+        "alt_name": "Ranchi Rajdhani Express (via Bokaro Steel City)",
+        "check_date": "2024-09-23",
+        "duration": "17:00",
+        "from": "Ranchi Junction",
+        "name": "Train Rajdhani Express 20839: Ranchi → New Delhi (via Bokaro Steel City)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "South Eastern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20839",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Bokaro Steel City"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13014939,
+      "center": {
+        "lat": 24.4689635,
+        "lon": 82.3036606
+      },
+      "tags": {
+        "alt_name": "Bhubaneswar Tejas Rajdhani Express (via Tatanagar)",
+        "check_date": "2024-09-24",
+        "duration": "24:25",
+        "from": "Bhubaneshwar",
+        "name": "Train Rajdhani Express 22823: Bhubaneswar → New Delhi (via Tatanagar)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "East Coast Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "22823",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Tatanagar"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13015011,
+      "center": {
+        "lat": 24.4689635,
+        "lon": 81.8935362
+      },
+      "tags": {
+        "alt_name": "Bhubaneswar Tejas Rajdhani Express (via Sambalpur City)",
+        "check_date": "2024-09-24",
+        "duration": "26:40",
+        "from": "Bhubaneshwar",
+        "name": "Train Rajdhani Express 20817: Bhubaneswar → New Delhi (via Sambalpur City)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "East Coast Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20817",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Sambalpur City"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13015358,
+      "center": {
+        "lat": 26.0010225,
+        "lon": 81.2800665
+      },
+      "tags": {
+        "alt_name": "Ranchi Rajdhani Express (via Chopan)",
+        "check_date": "2024-09-23",
+        "duration": "17:55",
+        "from": "Ranchi Junction",
+        "name": "Train Rajdhani Express 12453: Ranchi → New Delhi (via Chopan)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12453",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Chopan"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13015426,
+      "center": {
+        "lat": 26.2318062,
+        "lon": 85.2455366
+      },
+      "tags": {
+        "alt_name": "Agartala Tejas Rajdhani Express",
+        "check_date": "2024-09-25",
+        "duration": "43:40",
+        "from": "Agartala",
+        "name": "Train Rajdhani Express 20501: Agartala → Anand Vihar Terminal",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northeast Frontier Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20501",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Anand Vihar Terminal",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13615304,
+      "center": {
+        "lat": 26.4818731,
+        "lon": 80.3038509
+      },
+      "tags": {
+        "alt_name": "Line 1 – Naubasta to IIT Kanpur",
+        "colour": "orange",
+        "from": "IIT Kanpur",
+        "interval": "5",
+        "name": "Orange Line (IIT Kanpur -> Kanpur Central)",
+        "name:hi": "ऑरेंज लाइन (आई आई टी कानपुर -> मोती झील)",
+        "network": "Kanpur Metro",
+        "network:wikidata": "Q17063873",
+        "opening_hours": "06:00-22:00",
+        "operator": "Uttar Pradesh Metro Rail Corporation",
+        "public_transport:version": "2",
+        "ref": "1",
+        "route": "subway",
+        "to": "Kanpur Central",
+        "type": "route",
+        "via": "Rawatpur",
+        "wikidata": "Q110419397",
+        "wikipedia": "en:Orange Line (Kanpur Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 13615312,
+      "center": {
+        "lat": 26.4818513,
+        "lon": 80.3038988
+      },
+      "tags": {
+        "alt_name": "Line 1 – IIT Kanpur to Naubasta",
+        "colour": "orange",
+        "from": "Kanpur Central",
+        "interval": "5",
+        "name": "Orange Line (Kanpur Central -> IIT Kanpur)",
+        "name:hi": "ऑरेंज लाइन (मोती झील -> आई आई टी कानपुर)",
+        "network": "Kanpur Metro",
+        "network:wikidata": "Q17063873",
+        "opening_hours": "06:00-22:00",
+        "operator": "Uttar Pradesh Metro Rail Corporation",
+        "public_transport:version": "2",
+        "ref": "1",
+        "route": "subway",
+        "to": "IIT Kanpur",
+        "type": "route",
+        "via": "Rawatpur",
+        "wikidata": "Q110419397",
+        "wikipedia": "en:Orange Line (Kanpur Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 16035568,
+      "center": {
+        "lat": 25.6206926,
+        "lon": 82.8076502
+      },
+      "tags": {
+        "from": "New Delhi",
+        "name": "Train 12314: Sealdah Rajdhani Express",
+        "note": "Route is incomplete",
+        "operator": "Eastern Railways",
+        "public_transport:version": "2",
+        "ref": "12314",
+        "route": "train",
+        "to": "Sealdah",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17977458,
+      "center": {
+        "lat": 25.6288744,
+        "lon": 82.781416
+      },
+      "tags": {
+        "alt_name": "Howrah Rajdhani Express (via Gaya);Kolkata Rajdhani Express (via Gaya)",
+        "check_date": "2024-08-26",
+        "duration": "17:05",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 12302: New Delhi → Howrah (via Gaya)",
+        "network": "Rajdhani Express",
+        "operator": "Eastern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12302",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Howrah Junction",
+        "type": "route",
+        "via": "Gaya Junction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17977459,
+      "center": {
+        "lat": 25.6288004,
+        "lon": 82.7808922
+      },
+      "tags": {
+        "alt_name": "Howrah Rajdhani Express (via Patna);Kolkata Rajdhani Express (via Patna)",
+        "check_date": "2024-08-26",
+        "duration": "20:00",
+        "from": "Howrah Junction",
+        "name": "Train Rajdhani Express 12305: Howrah → New Delhi (via Patna)",
+        "network": "Rajdhani Express",
+        "operator": "Eastern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12305",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Patna Junction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18056863,
+      "center": {
+        "lat": 27.5626648,
+        "lon": 79.0710464
+      },
+      "tags": {
+        "check_date": "2024-09-18",
+        "duration": "06:45",
+        "from": "New Delhi",
+        "name": "Shatabdi Express 12004: New Delhi → Lucknow",
+        "network": "Shatabdi Express",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12004",
+        "route": "train",
+        "sleeping_car": "no",
+        "to": "Lucknow Junction",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18056864,
+      "center": {
+        "lat": 27.5625244,
+        "lon": 79.0708834
+      },
+      "tags": {
+        "check_date": "2024-09-18",
+        "duration": "06:55",
+        "from": "Lucknow Junction",
+        "name": "Shatabdi Express 12003: Lucknow → New Delhi",
+        "network": "Shatabdi Express",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12003",
+        "route": "train",
+        "sleeping_car": "no",
+        "to": "New Delhi",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18082494,
+      "center": {
+        "lat": 26.0090768,
+        "lon": 81.6925676
+      },
+      "tags": {
+        "alt_name": "Ranchi Rajdhani Express (via Bokaro Steel City)",
+        "check_date": "2024-09-23",
+        "duration": "16:55",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 20840: New Delhi → Ranchi (via Bokaro Steel City)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "South Eastern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20840",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Ranchi Junction",
+        "type": "route",
+        "via": "Bokaro Steel City"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18082495,
+      "center": {
+        "lat": 26.0010964,
+        "lon": 81.2795401
+      },
+      "tags": {
+        "alt_name": "Ranchi Rajdhani Express (via Japla)",
+        "check_date": "2024-09-23",
+        "duration": "16:00",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 20408: New Delhi → Ranchi (via Japla)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20408",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Ranchi Junction",
+        "type": "route",
+        "via": "Japla"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18082496,
+      "center": {
+        "lat": 26.0010964,
+        "lon": 81.2795401
+      },
+      "tags": {
+        "alt_name": "Ranchi Rajdhani Express (via Chopan)",
+        "check_date": "2024-09-23",
+        "duration": "17:35",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 12454: New Delhi → Ranchi (via Chopan)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12454",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Ranchi Junction",
+        "type": "route",
+        "via": "Chopan"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18082497,
+      "center": {
+        "lat": 26.0010225,
+        "lon": 81.2800665
+      },
+      "tags": {
+        "alt_name": "Ranchi Rajdhani Express (via Japla)",
+        "check_date": "2024-09-23",
+        "duration": "16:45",
+        "from": "Ranchi Junction",
+        "name": "Train Rajdhani Express 20407: Ranchi → New Delhi (via Japla)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20407",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "New Delhi",
+        "type": "route",
+        "via": "Japla"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18084235,
+      "center": {
+        "lat": 24.4681913,
+        "lon": 82.3035952
+      },
+      "tags": {
+        "alt_name": "Bhubaneswar Tejas Rajdhani Express (via Tatanagar)",
+        "check_date": "2024-09-24",
+        "duration": "24:30",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 22824: New Delhi → Bhubaneswar (via Tatanagar)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "East Coast Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "22824",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Bhubaneshwar",
+        "type": "route",
+        "via": "Tatanagar"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18084236,
+      "center": {
+        "lat": 24.4681913,
+        "lon": 82.3035952
+      },
+      "tags": {
+        "alt_name": "Bhubaneswar Tejas Rajdhani Express (via Adra)",
+        "check_date": "2024-09-24",
+        "duration": "23:15",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 22812: New Delhi → Bhubaneswar (via Adra)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "East Coast Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "22812",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Bhubaneshwar",
+        "type": "route",
+        "via": "Adra"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18084237,
+      "center": {
+        "lat": 24.4683128,
+        "lon": 81.8935362
+      },
+      "tags": {
+        "alt_name": "Bhubaneswar Tejas Rajdhani Express (via Sambalpur City)",
+        "check_date": "2024-09-24",
+        "duration": "27:10",
+        "from": "New Delhi",
+        "name": "Train Rajdhani Express 20818: New Delhi → Bhubaneswar (via Sambalpur City)",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "East Coast Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20818",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Bhubaneshwar",
+        "type": "route",
+        "via": "Sambalpur City"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 18087010,
+      "center": {
+        "lat": 26.2318802,
+        "lon": 85.2454761
+      },
+      "tags": {
+        "alt_name": "Agartala Tejas Rajdhani Express",
+        "check_date": "2024-09-25",
+        "duration": "43:50",
+        "from": "Anand Vihar Terminal",
+        "name": "Train Rajdhani Express 20502: Anand Vihar Terminal → Agartala",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northeast Frontier Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "20502",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Agartala",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 19930474,
+      "center": {
+        "lat": 27.0289385,
+        "lon": 85.5899635
+      },
+      "tags": {
+        "from": "Naharlagun",
+        "name": "Train 22411: Arunachal Express",
+        "operator": "Northern Railway",
+        "public_transport:version": "2",
+        "ref": "12411",
+        "route": "train",
+        "to": "Anand Vihar Terminal",
+        "type": "route"
+      }
+    }
+  ]
+}
